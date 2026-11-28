@@ -5,7 +5,10 @@
 // only; the note in Obsidian keeps its template.
 //
 // Runs at order 25: before obsidian-flavored-markdown (30) turns callouts into
-// HTML, and before table-of-contents (50) collects headings.
+// HTML, and before table-of-contents (50) collects headings. With
+// obsidian-flavored-markdown 2.x the parser (remark-obsidian's legacy preset)
+// already emits callouts as `callout` nodes (`calloutTitle` + paragraphs);
+// older versions left them as blockquotes.
 
 // Match on the placeholder text alone: by this stage the `[!question]` marker
 // may already be reshaped (reference link, callout transform).
@@ -21,8 +24,8 @@ const text = (node) =>
 
 // The callout's title and body lines may arrive as one paragraph or two.
 const isPlaceholderCallout = (node) =>
-  node.type === "blockquote" &&
-  (node.children ?? []).every((c) => c.type === "paragraph") &&
+  (node.type === "blockquote" || node.type === "callout") &&
+  (node.children ?? []).every((c) => c.type === "paragraph" || c.type === "calloutTitle") &&
   PLACEHOLDER.test(node.children.map(text).join("\n").trim())
 
 // The FAQ template's other placeholder: a paragraph of just "🙋 ✨" between rules.

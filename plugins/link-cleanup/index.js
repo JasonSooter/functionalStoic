@@ -14,8 +14,16 @@ import { simplifySlug } from "@quartz-community/utils"
 //   query (every item a single link) as `folder-index`, for custom.scss to lay out.
 
 const isWhitespace = (n) => n.type === "text" && !n.value.trim()
+// obsidian-flavored-markdown 2.x renders lists with Obsidian's markup: each <li> starts
+// with an empty `span.list-bullet` (and a `list-collapse-indicator` when it has a sublist).
+// They're decoration, not content, so they don't count against "only child".
+const DECORATION = ["list-bullet", "list-collapse-indicator"]
+const isDecoration = (n) =>
+  n.type === "element" &&
+  n.tagName === "span" &&
+  (n.properties?.className ?? []).some((c) => DECORATION.includes(c))
 const onlyChild = (node) => {
-  const kids = (node.children ?? []).filter((n) => !isWhitespace(n))
+  const kids = (node.children ?? []).filter((n) => !isWhitespace(n) && !isDecoration(n))
   return kids.length === 1 ? kids[0] : undefined
 }
 // The link an <li> consists of, directly or inside a lone <p> (loose lists).
