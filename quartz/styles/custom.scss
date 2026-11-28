@@ -268,6 +268,13 @@ article.photo-led p:has(> img, > .image-embed) {
     transform: none;
   }
 
+  // The caption sits on the line below the image in the note, and Obsidian's
+  // (non-strict) line breaks turn that newline into a <br>. The caption is
+  // already its own block, so the <br> would only add an empty line.
+  :is(img, .image-embed) + br {
+    display: none;
+  }
+
   em {
     display: block;
     margin-top: 0.5rem;

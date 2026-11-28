@@ -113,9 +113,6 @@ plugins:
       # 2.x wraps each block in Obsidian's `div.el-*` for Obsidian themes; this site
       # has none, so keep the plain markup custom.scss was written against.
       blockWrappers: false
-      # 2.x's legacy preset turns every single newline into <br> (Obsidian's default).
-      # The site has always rendered a single newline as a space, as hard-wrapped posts expect.
-      strictLineBreaks: true
     order: 30
   # Repairs tag links after the built-in link crawling (configuration.links, order 60):
   # points date tags with two equal segments (🗓️/2023/11/11) back at their own tag
