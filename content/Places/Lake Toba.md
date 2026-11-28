@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Lake Toba
-created: 2026-11-21
-modified: 2026-11-22T14:18:02.705Z
-published: 2026-11-22T14:18:02.705Z
 aliases:
   - Toba
+title: Lake Toba
+created: 2026-11-21
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Toba.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 2.68
   - 98.88
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 image: Attachments/Places/Lake Toba.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Lake Toba.svg
 Crater lake in northern Sumatra, [[Indonesia]], left by a supervolcano. In _A Short History of Nearly Everything_ it is the last supervolcano eruption, which may have nearly wiped out humans.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | backdrop | The last supervolcano eruption, 74,000 years ago, brought years of volcanic winter and may have nearly ended humanity. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=2.68&mlon=98.88#map=16/2.68/98.88) · [Google Maps](https://www.google.com/maps/search/?api=1&query=2.68,98.88)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=2.68\&mlon=98.88#map=16/2.68/98.88) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=2.68,98.88)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

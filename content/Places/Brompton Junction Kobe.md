@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Brompton Junction Kobe
-created: 2026-11-21
-modified: 2026-11-26T17:17:34.634Z
-published: 2026-11-26T17:17:34.634Z
 aliases:
   - Brompton Concept Store Kobe Loro
+title: Brompton Junction Kobe
+created: 2026-11-21
+modified: 2026-11-26T17:17:35.000Z
+published: 2026-11-26T17:17:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Brompton Junction Kobe.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 34.69
   - 135.1956
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Japan]]"
 image: Attachments/Places/Brompton Junction Kobe.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Brompton Junction Kobe.svg
 Brompton's first concept store, opened in 2011 in Kobe, [[Japan]], with its distributor Loro Cycles. In _The Brompton_ it opened weeks after the Fukushima disaster and started the company's flagship-store strategy.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | turning point | The first Junction store; Will keeps his trip after Fukushima, and its success starts the flagship stores. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8cdhmrac0s62mt751ck6vkg)
 
 > Three weeks before the scheduled opening of Brompton Junction in Kobe, the Fukushima nuclear power station was struck by the 2011 earthquake and tsunami.

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Mount Unzen
-created: 2026-11-21
-modified: 2026-11-22T14:19:57.061Z
-published: 2026-11-22T14:19:57.061Z
 aliases:
   - Unzen
+title: Mount Unzen
+created: 2026-11-21
+modified: 2026-11-22T14:19:57.000Z
+published: 2026-11-22T14:19:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Unzen.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 32.7614
   - 130.2986
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Japan]]"
 image: Attachments/Places/Mount Unzen.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Mount Unzen.svg
 Volcano on the Shimabara Peninsula in western [[Japan]]. In _A Short History of Nearly Everything_ it is where a pyroclastic flow killed Harry Glicken and 42 others.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Harry Glicken, spared at Mount St Helens, dies here eleven years later in a pyroclastic flow with 42 others. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=32.7614&mlon=130.2986#map=16/32.7614/130.2986) · [Google Maps](https://www.google.com/maps/search/?api=1&query=32.7614,130.2986)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=32.7614\&mlon=130.2986#map=16/32.7614/130.2986) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=32.7614,130.2986)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

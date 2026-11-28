@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Crystal Palace Dinosaurs
-created: 2026-11-21
-modified: 2026-11-22T02:23:59.590Z
-published: 2026-11-22T02:23:59.590Z
 aliases:
   - Crystal Palace Park dinosaurs
+title: Crystal Palace Dinosaurs
+created: 2026-11-21
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Crystal Palace Dinosaurs.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.4175
   - -0.0672
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Crystal Palace Dinosaurs.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Crystal Palace Dinosaurs.svg
 Victorian concrete dinosaur models in Crystal Palace Park, Sydenham, south [[London]]. In _A Short History of Nearly Everything_ they are the world's first life-size dinosaurs, and the stage for Richard Owen's rivalry with Gideon Mantell.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | The world's first life-size dinosaur models, anatomically wrong, once London's great attraction and a monument to Owen's feud with Mantell. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.4175&mlon=-0.0672#map=16/51.4175/-0.0672) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.4175,-0.0672)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.4175\&mlon=-0.0672#map=16/51.4175/-0.0672) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.4175,-0.0672)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

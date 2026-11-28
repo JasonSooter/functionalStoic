@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Bald Butte (Montana)
-created: 2026-11-21
-modified: 2026-11-26T08:18:20.572Z
-published: 2026-11-26T08:18:20.572Z
 aliases:
   - Bald Butte
+title: Bald Butte (Montana)
+created: 2026-11-21
+modified: 2026-11-26T08:18:21.000Z
+published: 2026-11-26T08:18:21.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bald Butte (Montana).svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Bald Butte (Montana).svg
 location:
   - 46.7205
   - -112.3422
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -36,6 +37,7 @@ Peak near the Continental Divide northwest of Helena, Montana, beside Roundtop M
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | setting | Camped between Roundtop Mountain and Bald Butte, Tim rebuilds a prospector's sluice and shrieks "Gold!"; the fleck turns out to be stone. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bert427e17xg999vvzz13t)
 
 > The next morning we headed south toward Greenhorn Mountain, leaving our dreams of gold at the base of Bald Butte.

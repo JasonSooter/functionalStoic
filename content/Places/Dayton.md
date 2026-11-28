@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Dayton
-created: 2026-11-21
-modified: 2026-11-22T05:23:41.450Z
-published: 2026-11-22T05:23:41.450Z
 aliases:
   - Dayton, Ohio
+title: Dayton
+created: 2026-11-21
+modified: 2026-11-22T05:23:41.000Z
+published: 2026-11-22T05:23:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Dayton.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 39.7594
   - -84.1917
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Ohio]]"
 image: Attachments/Places/Dayton.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Dayton.svg
 City in south-western [[Ohio]]. In _A Short History of Nearly Everything_ Thomas Midgley discovers there, at General Motors Research, that tetraethyl lead stops engine knock.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Midgley, at GM Research in 1921, finds tetraethyl lead cures engine knock: the start of leaded gasoline. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.7594&mlon=-84.1917#map=16/39.7594/-84.1917) · [Google Maps](https://www.google.com/maps/search/?api=1&query=39.7594,-84.1917)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.7594\&mlon=-84.1917#map=16/39.7594/-84.1917) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=39.7594,-84.1917)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

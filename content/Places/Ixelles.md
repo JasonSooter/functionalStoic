@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Ixelles
-created: 2026-11-17
-modified: 2026-11-24T02:20:50.942Z
-published: 2026-11-24T02:20:50.942Z
 aliases:
   - Elsene
+title: Ixelles
+created: 2026-11-17
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ixelles.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 50.8333
   - 4.3667
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Brussels]]"
 image: Attachments/Places/Ixelles.svg
 ---
@@ -36,6 +37,7 @@ French-speaking municipality in the south of [[Brussels]]. In _The Son and Heir_
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Cousin Kurt's Ixelles flat shelters the deserter Frans, who meets Mimousse and is on her doorstep before his planned flight to South America. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9se5hj1pcb9pe2yz279f)
 
 > On December 1, 1946, he found himself standing on Mimousse’s doorstep in Ixelles.

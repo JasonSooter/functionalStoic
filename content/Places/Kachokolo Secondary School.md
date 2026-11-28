@@ -1,12 +1,16 @@
 ---
 publish: true
-title: Kachokolo Secondary School
-created: 2026-11-24
-modified: 2026-11-27T11:17:22.534Z
-published: 2026-11-27T11:17:22.534Z
 aliases:
   - Kachokolo
   - Estate 24 scrapyard
+title: Kachokolo Secondary School
+created: 2026-11-24
+modified: 2026-11-27T11:17:23.000Z
+published: 2026-11-27T11:17:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -14,10 +18,6 @@ categories:
 color: purple
 geo_status: needs-pin
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Kasungu]]"
 ---
 
@@ -26,6 +26,7 @@ within: "[[Kasungu]]"
 Village secondary school in Kasungu District, central Malawi, about five kilometres from [[Wimbe]], with a tobacco estate's scrapyard across the road. In _The Boy Who Harnessed the Wind_ it is the school Kamkwamba is forced to leave, and the scrapyard opposite supplies the parts for his windmill.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | turning point | The school William loses for unpaid fees, and the Estate 24 scrapyard opposite where he digs out his windmill parts. |

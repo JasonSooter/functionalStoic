@@ -1,28 +1,28 @@
 ---
 publish: true
-title: Von Lomani
-created: 2026-11-17
-modified: 2026-11-23T23:19:23.350Z
-published: 2026-11-23T23:19:23.350Z
 aliases:
   - Von Lomani estate
+title: Von Lomani
+created: 2026-11-17
+modified: 2026-11-23T23:19:23.000Z
+published: 2026-11-23T23:19:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Von Lomani.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 56.9667,24.0667
-geo_note: approximate (Ilguciems neighbourhood point; the estate's exact site is not
-  given)
+geo_note: approximate (Ilguciems neighbourhood point; the estate's exact site is not given)
 geo_source: Wikipedia (en), Ilguciems
 icon: book
 location:
   - 56.9667
   - 24.0667
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Riga]]"
 image: Attachments/Places/Von Lomani.svg
 ---
@@ -38,6 +38,7 @@ A small estate in Ilguciems, across the Daugava from central [[Riga]], pinned at
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | The Old Boss's villa estate near his factories, with pool, tennis court and stables, and legendary parties for Baltic German youth. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85azyensvdd99y82cez5kbx)
 
 > Von Lomani was the center of Riga’s high society in the 1930s.

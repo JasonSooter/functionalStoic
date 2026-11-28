@@ -2,8 +2,13 @@
 publish: true
 title: Lost Trail Pass
 created: 2026-11-21
-modified: 2026-11-26T08:18:40.549Z
-published: 2026-11-26T08:18:40.549Z
+modified: 2026-11-26T08:18:41.000Z
+published: 2026-11-26T08:18:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lost Trail Pass.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Lost Trail Pass.svg
 location:
   - 45.6933
   - -113.9483
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -35,6 +36,7 @@ Pass on the Montana–Idaho border in the Bitterroot Mountains. The Ryback broth
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | First camp out of Sula, near the pass where, as Eric tells it, Lewis and Clark lost their trail. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bes1w23w2hr305r22vxse4)
 
 > The pass was also an historic site, a place where Lewis and Clark had stopped because they had lost the trail they were following to the Pacific Coast.

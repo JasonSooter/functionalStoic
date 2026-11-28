@@ -2,8 +2,13 @@
 publish: true
 title: Lake Isabelle
 created: 2026-11-21
-modified: 2026-11-26T11:16:38.352Z
-published: 2026-11-26T11:16:38.352Z
+modified: 2026-11-26T11:16:38.000Z
+published: 2026-11-26T11:16:38.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Isabelle.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Lake Isabelle.svg
 location:
   - 40.069
   - -105.6188
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Colorado]]"
 ---
 
@@ -35,6 +36,7 @@ Glacial lake in the Indian Peaks Wilderness, Colorado. In The Ultimate Journey E
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | A drained 'bomb crater' of a lake that makes Eric photograph ugliness for the first time. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2ctt6f5seqgshv5eqv16)
 
 > The radiant Lake Isabelle looked like a bomb crater.

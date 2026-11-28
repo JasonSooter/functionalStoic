@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Meteor Crater
-created: 2026-11-21
-modified: 2026-11-22T05:27:18.790Z
-published: 2026-11-22T05:27:18.790Z
 aliases:
   - Barringer Crater
+title: Meteor Crater
+created: 2026-11-21
+modified: 2026-11-22T05:27:19.000Z
+published: 2026-11-22T05:27:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Meteor Crater.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 35.0281
   - -111.0233
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Arizona]]"
 image: Attachments/Places/Meteor Crater.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Meteor Crater.svg
 A meteorite crater in the desert east of Flagstaff, [[Arizona]]. In _A Short History of Nearly Everything_ Eugene Shoemaker proves there that it was made by an impact.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Shoemaker's visit in the early 1950s shows the crater is an impact; Barringer had mined it in vain. Part of his ashes end up here. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.0281&mlon=-111.0233#map=16/35.0281/-111.0233) · [Google Maps](https://www.google.com/maps/search/?api=1&query=35.0281,-111.0233)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.0281\&mlon=-111.0233#map=16/35.0281/-111.0233) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=35.0281,-111.0233)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

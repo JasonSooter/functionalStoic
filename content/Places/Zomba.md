@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Zomba
-created: 2026-11-24
-modified: 2026-11-27T11:20:05.218Z
-published: 2026-11-27T11:20:05.218Z
 aliases:
   - Hotel Masongola
   - Peter's Lodge
+title: Zomba
+created: 2026-11-24
+modified: 2026-11-27T11:20:05.000Z
+published: 2026-11-27T11:20:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Zomba.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -15.3869
   - 35.3192
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Malawi]]"
 image: Attachments/Places/Zomba.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Zomba.svg
 University city and former colonial capital in southern Malawi. In _The Boy Who Harnessed the Wind_ it is where William Kamkwamba spends his first night in a hotel, rehearsing for his trip abroad.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | journey waypoint | Dr. Mchazime's crash course in travel: the Hotel Masongola and William's first real mattress at Peter's Lodge. |
 
 ## The Boy Who Harnessed the Wind — William Kamkwamba and Bryan Mealer (2009)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/314792/the-boy-who-harnessed-the-wind-by-william-kamkwamba-and-bryan-mealer/9780593866894) · [Readwise highlight](https://read.readwise.io/read/01m8ebday5h531pcac4mf27pkp)
 
 > I took a minibus six hours to Zomba, and we visited the Hotel Masongola, where many tourists stay.

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Wilton International
-created: 2026-11-21
-modified: 2026-11-26T14:20:58.440Z
-published: 2026-11-26T14:20:58.440Z
 aliases:
   - ICI Wilton
   - Melinar 2/4
+title: Wilton International
+created: 2026-11-21
+modified: 2026-11-26T14:20:58.000Z
+published: 2026-11-26T14:20:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Wilton International.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 54.5877
   - -1.1176
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 image: Attachments/Places/Wilton International.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Wilton International.svg
 Chemical-industry complex on the outskirts of Redcar, near Middlesbrough, built by ICI. Will Butler-Adams ran the maintenance of a plastics plant here before he joined Brompton.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | backdrop | The huge ICI chemical plant where the author learned engineering, the opposite of Brompton's small factory. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c390etq19z6y55t0sc18ct)
 
 > My experience at that time was based on having been thrown into running the maintenance of a massive chemical plant at ICI Wilton, on the outskirts of Redcar near Middlesbrough.

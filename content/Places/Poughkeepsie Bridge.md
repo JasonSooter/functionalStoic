@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Poughkeepsie Bridge
-created: 2026-11-17
-modified: 2026-11-24T20:17:53.948Z
-published: 2026-11-24T20:17:53.948Z
 aliases:
   - Walkway over the Hudson
   - Poughkeepsie Regatta course
+title: Poughkeepsie Bridge
+created: 2026-11-17
+modified: 2026-11-24T20:17:54.000Z
+published: 2026-11-24T20:17:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Poughkeepsie Bridge.svg
 books:
   - The Boys in the Boat
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Poughkeepsie Bridge.svg
 location:
   - 41.7106
   - -73.9444
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New York State]]"
 ---
 
@@ -36,7 +37,7 @@ The 1889 railroad bridge over the Hudson River at Poughkeepsie, New York, now th
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | turning point | Freshman title in 1934, defeat in 1935; in 1936 Joe's varsity comes from far behind under the bridge to win at dusk. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.7106&mlon=-73.9444#map=14/41.7106/-73.9444) · [Google Maps](https://www.google.com/maps/search/?api=1&query=41.7106,-73.9444)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.7106\&mlon=-73.9444#map=14/41.7106/-73.9444) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=41.7106,-73.9444)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

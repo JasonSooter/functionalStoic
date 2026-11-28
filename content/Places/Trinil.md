@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Trinil
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.751Z
-published: 2026-11-23T02:27:45.751Z
 aliases:
   - Java Man site
+title: Trinil
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Trinil.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -7.3743
   - 111.3578
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 image: Attachments/Places/Trinil.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Trinil.svg
 Site on the Solo River in Java, [[Indonesia]]. In _A Short History of Nearly Everything_ Eugène Dubois's team finds the Java Man skullcap here in 1891.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | In 1891 Dubois's convict labourers find the Trinil skullcap, soon popularised as Java Man. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-7.3743&mlon=111.3578#map=13/-7.3743/111.3578) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-7.3743,111.3578)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-7.3743\&mlon=111.3578#map=13/-7.3743/111.3578) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-7.3743,111.3578)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m83325fjd3xgancgjdkvewy9)
 
 > found a section of ancient human cranium now known as the Trinil skullcap. Though only part of a skull, it showed that the owner had had distinctly nonhuman features but a much larger brain than any ape.

@@ -2,8 +2,13 @@
 publish: true
 title: Lower East Side
 created: 2024-05-18
-modified: 2026-11-28T11:14:14.057Z
-published: 2026-11-28T11:14:14.057Z
+modified: 2026-11-28T11:14:14.000Z
+published: 2026-11-28T11:14:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lower East Side.svg
 aliases: []
 books:
   - "[[Four Thousand Weeks]]"
@@ -19,10 +24,6 @@ image: Attachments/Places/Lower East Side.svg
 location:
   - 40.715
   - -73.985
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New York City]]"
 ---
 
@@ -38,7 +39,7 @@ Lower East Side is a historically Jewish neighborhood in Manhattan. It turns up 
 | [[Quiet]] | Susan Cain | turning point | Eleanor Roosevelt shows young Franklin the poverty she sees at a settlement house here. |
 | [[How to Know a Person]] | David Brooks | subject | Brooks's home ground: the mile south of Fourteenth Street on the East Side where five generations of his family lived, worked and went to school. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.715&mlon=-73.985#map=16/40.715/-73.985) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.715,-73.985)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.715\&mlon=-73.985#map=16/40.715/-73.985) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.715,-73.985)
 
 ## Sub-places
 
@@ -47,6 +48,7 @@ Lower East Side is a historically Jewish neighborhood in Manhattan. It turns up 
 - [[Whole Foods Market (East Houston Street)]]
 
 ## Four Thousand Weeks — Oliver Burkeman (2021)
+
 Source: [[Four Thousand Weeks]] · [Original](https://openlibrary.org/works/OL22355777W) · [Readwise highlight](https://read.readwise.io/read/01m5fcqky32gk5b569xkdg3x3r)
 
 > Friends of mine live in an apartment building on the historically Jewish Lower East Side
@@ -56,6 +58,7 @@ Source: [[Four Thousand Weeks]] · [Original](https://openlibrary.org/works/OL22
 - **Why it matters:** A minor illustration of how religious rules make rest happen. Little depends on the location beyond its Jewish heritage.
 
 ## Quiet — Susan Cain (2012)
+
 Source: [[Quiet]] · [Original](https://www.penguin.co.uk/books/55983/quiet-by-cain-susan/9780141970172) · [Readwise highlight](https://read.readwise.io/read/01m5g8wjjwqef3detjqsgcz6k9)
 
 > As a volunteer at a settlement house on Manhattan’s impoverished Lower East Side, she had met children who were forced to sew artificial flowers in windowless factories to the point of exhaustion.
@@ -65,6 +68,7 @@ Source: [[Quiet]] · [Original](https://www.penguin.co.uk/books/55983/quiet-by-c
 - **Why it matters:** The visit shows Eleanor's conscience and starts the partnership the chapter is about.
 
 ## How to Know a Person — David Brooks (2023)
+
 Source: [[How to Know a Person]] · [Original](https://www.penguinrandomhouse.com/books/652822/how-to-know-a-person-by-david-brooks/) · [Readwise highlight](https://read.readwise.io/read/01m8gxrbr5qeczqewjafxtdxm1)
 
 > I grew up in Manhattan. If you start around Fourteenth Street on the East Side and walk south for a mile or so, you’ll pass where my great-grandfather had his butcher shop, where my grandfather worked at a law firm, where my father, on the other side of my family, grew up, where I went to elementary school, and where my son, for a time, went to college.

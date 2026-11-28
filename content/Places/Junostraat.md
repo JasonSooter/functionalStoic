@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Junostraat
-created: 2026-11-17
-modified: 2026-11-24T02:20:51.022Z
-published: 2026-11-24T02:20:51.022Z
 aliases:
   - Juno (houseboat)
   - Poortensdijk refinery
+title: Junostraat
+created: 2026-11-17
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Junostraat.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 52.064
   - 4.3407
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[The Hague]]"
 image: Attachments/Places/Junostraat.svg
 ---
@@ -38,6 +39,7 @@ Street in the Binckhorst industrial area of [[The Hague]]. In _The Son and Heir_
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Barred from Briva Latvija with Mimousse, Frans lives on the houseboat Juno, looking out at the factory he will one day inherit. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85na07yhdwgk7t98jazdyj9)
 
 > which was anchored in the harbor of the Poortensdijk oil refinery on Junostraat in The Hague.

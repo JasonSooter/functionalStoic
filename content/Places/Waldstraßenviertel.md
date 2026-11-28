@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Waldstraßenviertel
-created: 2026-11-15
-modified: 2026-11-17T02:19:14.062Z
-published: 2026-11-17T02:19:14.062Z
 aliases:
   - Leipzig-Waldstraßenviertel
+title: Waldstraßenviertel
+created: 2026-11-15
+modified: 2026-11-17T02:19:14.000Z
+published: 2026-11-17T02:19:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Waldstraßenviertel.svg
 books:
   - "[[Die Stadt Der Viertelstunde]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.346
   - 12.3569
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Leipzig]]"
 image: Attachments/Places/Waldstraßenviertel.svg
 ---
@@ -30,12 +31,14 @@ image: Attachments/Places/Waldstraßenviertel.svg
 Gründerzeit quarter north-west of central [[Leipzig]]. In the BBSR's 15-minute-city report it is one of the two best case-study quarters: almost everything is within a five-minute walk or ride.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Die Stadt Der Viertelstunde]] | Björn Schwarze et al. (BBSR) | subject | Germany's largest surviving Gründerzeit quarter scores as a 5-minute city, and its residents rate it among the best. |
 
 ## Die Stadt Der Viertelstunde — Björn Schwarze et al. (BBSR) (2025)
-Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmhy6pj4qp5fxmyvjecs7f)
+
+Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile\&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmhy6pj4qp5fxmyvjecs7f)
 
 > Das Waldstraßenviertel im Nordwesten der Innenstadt gilt als größtes erhalten gebliebenes Gründerzeitviertel in Deutschland.
 

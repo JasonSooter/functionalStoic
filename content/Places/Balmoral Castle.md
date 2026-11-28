@@ -2,8 +2,13 @@
 publish: true
 title: Balmoral Castle
 created: 2026-11-15
-modified: 2026-11-21T02:23:28.631Z
-published: 2026-11-21T02:23:28.631Z
+modified: 2026-11-21T02:23:29.000Z
+published: 2026-11-21T02:23:29.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Balmoral Castle.svg
 books:
   - The Spy and the Traitor
 categories:
@@ -15,10 +20,6 @@ icon: book
 location:
   - 57.0408
   - -3.23
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Scotland]]"
 image: Attachments/Places/Balmoral Castle.svg
 ---
@@ -28,13 +29,15 @@ image: Attachments/Places/Balmoral Castle.svg
 Royal summer residence on the Scottish moors of Aberdeenshire, [[Scotland]]. In _The Spy and the Traitor_ it is where Margaret Thatcher gives the go-ahead for Gordievsky's exfiltration.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | turning point | Powell finds Thatcher in bed in a garden cabin at Balmoral, and she authorizes the PIMLICO escape on the spot. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=57.0408&mlon=-3.23#map=17/57.0408/-3.23) · [Google Maps](https://www.google.com/maps/search/?api=1&query=57.0408,-3.23)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=57.0408\&mlon=-3.23#map=17/57.0408/-3.23) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=57.0408,-3.23)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m7xy5nw5kbddwaa4kp14fb6h)
 
 > Balmoral Castle, the royal family’s summer residence since 1852, is a vast granite pile adorned with turrets and set on 50,000 acres of Scottish moors; on a gloomy and damp Scottish evening, it was quite hard to find.

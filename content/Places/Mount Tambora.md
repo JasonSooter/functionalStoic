@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Mount Tambora
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.631Z
-published: 2026-11-23T02:27:45.631Z
 aliases:
   - Tambora
+title: Mount Tambora
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Tambora.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -8.25
   - 118
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 image: Attachments/Places/Mount Tambora.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Mount Tambora.svg
 Volcano on the island of Sumbawa, [[Indonesia]]. In _A Short History of Nearly Everything_ its 1815 eruption opens the ice-age chapter and brings the year without summer.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Its 1815 eruption kills a hundred thousand people and cools the world into the year without summer. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-8.25&mlon=118.0#map=11/-8.25/118.0) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-8.25,118.0)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-8.25\&mlon=118.0#map=11/-8.25/118.0) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-8.25,118.0)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m8331e3ssxjaxxyxqxwavf7a)
 
 > IN 1815 on the island of Sumbawa in Indonesia, a handsome and long-quiescent mountain named Tambora exploded spectacularly, killing a hundred thousand people with its blast and associated tsunamis.

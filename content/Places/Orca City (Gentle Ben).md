@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Orca City (Gentle Ben)
-created: 2026-11-23
-modified: 2026-11-27T02:13:57.691Z
-published: 2026-11-27T02:13:57.691Z
 aliases:
   - Orca City
+title: Orca City (Gentle Ben)
+created: 2026-11-23
+modified: 2026-11-27T02:13:58.000Z
+published: 2026-11-27T02:13:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Orca City (Gentle Ben).svg
 books:
   - Gentle Ben
 categories:
@@ -13,20 +18,13 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 60.5436,-145.7519
-geo_note: "inferred: the text puts Orca City on 'the Sound' among real Prince William\
-  \ Sound places (Valdez, Chenega, Latouche, Hinchinbrook), on 'Orca City Bay' between\
-  \ sea and steep mountain, with a floatplane lake a mile out of town; this matches\
-  \ Cordova on Orca Inlet (re-pinned from a Kenai best guess on 2026-11-27)"
+geo_note: "inferred: the text puts Orca City on 'the Sound' among real Prince William Sound places (Valdez, Chenega, Latouche, Hinchinbrook), on 'Orca City Bay' between sea and steep mountain, with a floatplane lake a mile out of town; this matches Cordova on Orca Inlet (re-pinned from a Kenai best guess on 2026-11-27)"
 geo_source: Wikipedia (en)
 icon: book
 image: Attachments/Places/Orca City (Gentle Ben).svg
 location:
   - 60.5436
   - -145.7519
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cordova, Alaska]]"
 ---
 
@@ -35,11 +33,13 @@ within: "[[Cordova, Alaska]]"
 Fictional salmon-fishing town on Prince William Sound in territorial Alaska, pinned at Cordova, which the book's clues point to. It is the home of Mark Andersen and the brown bear Ben in Walt Morey's _Gentle Ben_.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Gentle Ben | Walt Morey | setting | Mark's one-street fishing town on the Sound, where he befriends Fog Benson's chained bear and the town later turns against Ben. |
 
 ## Gentle Ben — Walt Morey (1965)
+
 Source: [Original](https://openlibrary.org/books/OL9347710M/Gentle_Ben) · [Readwise highlight](https://read.readwise.io/read/01m8d25wytj5sbse5cx89e824p)
 
 > Below, on his right, lay the uneven roofs of homes and stores of the fishing village of Orca City. Its one mud street, black and drying under the warm sun, slashed straight through the center of town to the bay and the sea, which stretched away, flat and endless, to the distant horizon.

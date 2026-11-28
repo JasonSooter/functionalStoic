@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Sheffield
-created: 2026-11-21
-modified: 2026-11-26T14:20:58.544Z
-published: 2026-11-26T14:20:58.544Z
 aliases:
   - CW Fletcher
+title: Sheffield
+created: 2026-11-21
+modified: 2026-11-26T14:20:59.000Z
+published: 2026-11-26T14:20:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sheffield.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 53.3808
   - -1.4703
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 image: Attachments/Places/Sheffield.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Sheffield.svg
 Steel city in South Yorkshire. Brompton's titanium frames are now made here, by a joint venture with the nuclear and aerospace engineers CW Fletcher.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | turning point | A 2015 visit to a university hub led to titanium Brompton frames being made in Sheffield with CW Fletcher. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c39b4v08dzrxsg1v1d88nr)
 
 > When I asked Steve if he could help us to find a way to make titanium bicycle frames in Sheffield, he looked at me as if I had gone mad.

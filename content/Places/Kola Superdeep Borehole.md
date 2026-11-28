@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Kola Superdeep Borehole
-created: 2026-11-21
-modified: 2026-11-22T14:19:57.181Z
-published: 2026-11-22T14:19:57.181Z
 aliases:
   - Kola borehole
+title: Kola Superdeep Borehole
+created: 2026-11-21
+modified: 2026-11-22T14:19:57.000Z
+published: 2026-11-22T14:19:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Kola Superdeep Borehole.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 69.3965
   - 30.61
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Russia]]"
 image: Attachments/Places/Kola Superdeep Borehole.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Kola Superdeep Borehole.svg
 Soviet scientific borehole on the Kola Peninsula in north-west [[Russia]], near the Finnish border. In _A Short History of Nearly Everything_ it is humanity's deepest attempt to drill into the Earth.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Nineteen years of Soviet drilling reach 12,262 metres, under a third of the way through the crust, and upend predictions. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=69.3965&mlon=30.61#map=16/69.3965/30.61) · [Google Maps](https://www.google.com/maps/search/?api=1&query=69.3965,30.61)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=69.3965\&mlon=30.61#map=16/69.3965/30.61) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=69.3965,30.61)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

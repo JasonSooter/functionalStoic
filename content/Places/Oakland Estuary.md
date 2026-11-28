@@ -2,8 +2,13 @@
 publish: true
 title: Oakland Estuary
 created: 2026-11-17
-modified: 2026-11-24T14:15:51.729Z
-published: 2026-11-24T14:15:51.729Z
+modified: 2026-11-24T14:15:52.000Z
+published: 2026-11-24T14:15:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Oakland Estuary.svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -16,10 +21,6 @@ icon: book
 location:
   - 37.7947
   - -122.3153
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Oakland]]"
 image: Attachments/Places/Oakland Estuary.svg
 ---
@@ -34,7 +35,7 @@ Tidal channel between Oakland and Alameda on San Francisco Bay. In _The Boys in 
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | turning point | Cal's calm home water, where in April 1935 Washington sweeps all three races, the varsity by six feet at the Fruitvale Bridge. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.7947&mlon=-122.3153#map=14/37.7947/-122.3153) · [Google Maps](https://www.google.com/maps/search/?api=1&query=37.7947,-122.3153)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.7947\&mlon=-122.3153#map=14/37.7947/-122.3153) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=37.7947,-122.3153)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

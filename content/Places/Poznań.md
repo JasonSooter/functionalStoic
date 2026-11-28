@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Poznań
-created: 2026-11-17
-modified: 2026-11-24T02:16:19.475Z
-published: 2026-11-24T02:16:19.475Z
 aliases:
   - Posen
   - Café Schwan
+title: Poznań
+created: 2026-11-17
+modified: 2026-11-24T02:16:19.000Z
+published: 2026-11-24T02:16:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Poznań.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.4083
   - 16.9336
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Poland]]"
 image: Attachments/Places/Poznań.svg
 ---

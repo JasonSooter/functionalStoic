@@ -1,14 +1,19 @@
 ---
 publish: true
-title: Sparta
-created: 2026-11-21
-modified: 2026-11-25T20:14:10.470Z
-published: 2026-11-25T20:14:10.470Z
 aliases:
   - Lakedaemon
   - Lacedaemon
   - Pitana
   - Limnai
+title: Sparta
+created: 2026-11-21
+modified: 2026-11-25T20:14:10.000Z
+published: 2026-11-25T20:14:10.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sparta.svg
 books:
   - Gates of Fire
 categories:
@@ -21,10 +26,6 @@ image: Attachments/Places/Sparta.svg
 location:
   - 37.0819
   - 22.4236
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 ---
 
@@ -39,6 +40,7 @@ City-state of ancient Greece in the Eurotas valley of Laconia, in the southern P
 | Gates of Fire | Steven Pressfield | setting | Lakedaemon as Xeones knows it: the training groves and messes, Dienekes's house in Pitana, and the Three Hundred's march-out. |
 
 ## Sub-places
+
 - [[Sanctuary of Artemis Orthia]]
 
 ## Gates of Fire — Steven Pressfield (1998)

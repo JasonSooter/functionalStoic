@@ -2,8 +2,13 @@
 publish: true
 title: Bad Segeberg
 created: 2026-11-15
-modified: 2026-11-17T02:19:14.138Z
-published: 2026-11-17T02:19:14.138Z
+modified: 2026-11-17T02:19:14.000Z
+published: 2026-11-17T02:19:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bad Segeberg.svg
 aliases: []
 books:
   - "[[Die Stadt Der Viertelstunde]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 53.9167
   - 10.3167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Schleswig-Holstein]]"
 image: Attachments/Places/Bad Segeberg.svg
 ---
@@ -29,12 +30,14 @@ image: Attachments/Places/Bad Segeberg.svg
 Small spa town in [[Schleswig-Holstein]], between Hamburg, Lübeck, Neumünster and Kiel. The BBSR's 15-minute-city report uses it as a small-town case study whose core works but whose best addresses do not.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Die Stadt Der Viertelstunde]] | Björn Schwarze et al. (BBSR) | subject | A walkable small-town core, while the upscale lakeside homes at the Ihlsee fall outside the 15-minute city. |
 
 ## Die Stadt Der Viertelstunde — Björn Schwarze et al. (BBSR) (2025)
-Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmj4vfpe9fj1aff33jatv3)
+
+Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile\&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmj4vfpe9fj1aff33jatv3)
 
 > Besonders niedrige Erreichbarkeitsqualitäten im Sinne der 15-Minuten-Stadt weisen die gehobenen Wohnlagen am Ihlsee im Norden der Stadt auf.
 

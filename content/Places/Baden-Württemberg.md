@@ -2,18 +2,18 @@
 publish: true
 title: Baden-Württemberg
 created: 2026-10-20T01:36:30.000Z
-modified: 2026-11-24T05:18:37.108Z
-published: 2026-11-24T05:18:37.108Z
+modified: 2026-11-24T05:18:37.000Z
+published: 2026-11-24T05:18:37.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Baden-Württemberg

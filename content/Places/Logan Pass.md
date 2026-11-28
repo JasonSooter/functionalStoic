@@ -2,8 +2,13 @@
 publish: true
 title: Logan Pass
 created: 2026-11-21
-modified: 2026-11-26T08:18:00.436Z
-published: 2026-11-26T08:18:00.436Z
+modified: 2026-11-26T08:18:00.000Z
+published: 2026-11-26T08:18:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Logan Pass.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Logan Pass.svg
 location:
   - 48.6966
   - -113.7183
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Glacier National Park]]"
 ---
 
@@ -35,6 +36,7 @@ Pass on the Continental Divide in Glacier National Park, Montana, crossed by the
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | On a later attempt they reach Logan Pass, but a ranger closes the Cut Bank route for grizzly sightings and they turn back again. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berh429k1pbzasnts6jvnw)
 
 > We managed a foothold at Logan Pass this time and were prepared to continue along the Cut Bank River route through the high mountains when we encountered a ranger who squelched our plan.

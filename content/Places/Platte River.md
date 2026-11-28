@@ -1,28 +1,28 @@
 ---
 publish: true
-title: Platte River
-created: 2026-09-25
-modified: 2026-11-28T05:17:05.821Z
-published: 2026-11-28T05:17:05.821Z
 aliases:
   - Platte
+title: Platte River
+created: 2026-09-25
+modified: 2026-11-28T05:17:06.000Z
+published: 2026-11-28T05:17:06.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Platte River.svg
 books:
   - "[[How to Know a Person]]"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 41.1139,-100.6758
-geo_note: approximate (confluence of the North and South Platte, where the Platte
-  begins; the text doesn't say where Eiseley floated)
+geo_note: approximate (confluence of the North and South Platte, where the Platte begins; the text doesn't say where Eiseley floated)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 41.1139
   - -100.6758
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Nebraska]]"
 image: Attachments/Places/Platte River.svg
 ---
@@ -32,6 +32,7 @@ image: Attachments/Places/Platte River.svg
 Broad, shallow river across Nebraska, flowing into the Missouri. In _How to Know a Person_, David Brooks retells Loren Eiseley's float down it as his model of "accompaniment".
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[How to Know a Person]] | David Brooks | subject | Eiseley, who can't swim, lies back in the knee-deep Platte and feels part of the whole North American watershed. |

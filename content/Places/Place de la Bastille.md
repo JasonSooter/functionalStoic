@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Place de la Bastille
-created: 2026-11-15
-modified: 2026-11-23T14:27:48.018Z
-published: 2026-11-23T14:27:48.018Z
 aliases:
   - Bastille
+title: Place de la Bastille
+created: 2026-11-15
+modified: 2026-11-23T14:27:48.000Z
+published: 2026-11-23T14:27:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Place de la Bastille.svg
 books:
   - Happy City
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 48.8531
   - 2.3692
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Paris]]"
 image: Attachments/Places/Place de la Bastille.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Place de la Bastille.svg
 Square in eastern central [[Paris]], France, around the July Column. In _Happy City_ it is where Charles Montgomery's exhilarating, nerve-racking Vélib' ride through Paris traffic ends.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | journey waypoint | End point of the author's solo Vélib' ride down Rue Monge and across the Seine, thrilling but only for the brave. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.8531&mlon=2.3692#map=16/48.8531/2.3692) · [Google Maps](https://www.google.com/maps/search/?api=1&query=48.8531,2.3692)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.8531\&mlon=2.3692#map=16/48.8531/2.3692) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=48.8531,2.3692)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84c7kgx8shds1yqrj4kv4tz)
 
 > I barreled toward Bastille and the monument to the Revolution of 1830.

@@ -1,19 +1,20 @@
 ---
 publish: true
 title: You are the local source for 'Gratitude Reminders'
-created: 2018-02-28
-modified: 2026-11-28T18:07:28.000Z
-published: 2026-11-28T18:07:28.000Z
-linter-yaml-title-alias: You are the local source for 'Gratitude Reminders'
-date created: 2026-10-16T21:17:04+02:00
-date modified: 2026-10-16T21:17:04+02:00
-date: 2018-02-28
 description: Reflection upon 8 years in the Photography Industry
+created: 2018-02-28
+modified: 2018-02-28
+published: 2018-02-28
 tags:
   - blog
   - gratitude
 cssclasses:
   - photo-led
+socialImage: Attachments/Blog/Sooter Family Header.jpg
+linter-yaml-title-alias: You are the local source for 'Gratitude Reminders'
+date created: 2026-10-16T21:17:04+02:00
+date modified: 2026-10-16T21:17:04+02:00
+date: 2018-02-28
 image: Attachments/Blog/Sooter Family Header.jpg
 ---
 
@@ -79,7 +80,7 @@ But we all know this isn't as easy and straightforward as it should be. You'll g
 
 I'm obviously biased toward picture frames since I own a company that makes them, but I don't care how photos get up on a wall. There are many other nice photography options. Helping your clients figure out the print options available is great and a service you should definitely be knowledgeable about. In the end, any printing method is better than them never being hung and remaining on a flash drive (See the atrocity mentioned above).
 
-_*So make the following a Non-Negotiable:*_
+__So make the following a Non-Negotiable:__
 
 > "Clients end up with something they will see on a regular basis on their wall"
 

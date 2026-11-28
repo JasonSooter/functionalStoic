@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Magdalen College, Oxford
-created: 2026-11-27
-modified: 2026-11-27T14:16:52.237Z
-published: 2026-11-27T14:16:52.237Z
 aliases:
   - Magdalen College
   - Magdalen
+title: Magdalen College, Oxford
+created: 2026-11-27
+modified: 2026-11-27T14:16:52.000Z
+published: 2026-11-27T14:16:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Magdalen College, Oxford.svg
 books:
   - "[[The Pleasures of Reading in an Age of Distraction]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 51.7524
   - -1.2471
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Oxford]]"
 image: Attachments/Places/Magdalen College, Oxford.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Magdalen College, Oxford.svg
 College of the University of Oxford, on the High Street by the Cherwell. In Alan Jacobs's _The Pleasures of Reading in an Age of Distraction_ it is where the young Edward Gibbon idled through his "most idle and unprofitable" months, the book's cautionary case of reading by unguided whim.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Pleasures of Reading in an Age of Distraction]] | Alan Jacobs | backdrop | Gibbon, sent here at fourteen with neglectful tutors, reads almost nothing and flees the "monastic space" whenever he can. |
 
 ## The Pleasures of Reading in an Age of Distraction — Alan Jacobs (2011)
+
 Source: [[The Pleasures of Reading in an Age of Distraction]] · [Readwise highlight](https://read.readwise.io/read/01m8enny6jrmg4ytjb743jv4kw)
 
 > He read almost nothing while he was resident at Magdalen, chiefly because he had a strong sense of confinement in that (to him) monastic space, and since his “chief pleasure was that of travelling,” he got out of town whenever possible.

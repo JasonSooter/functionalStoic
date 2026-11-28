@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Case Western Reserve University
-created: 2026-11-21
-modified: 2026-11-22T02:23:59.726Z
-published: 2026-11-22T02:23:59.726Z
 aliases:
   - Case School of Applied Science
+title: Case Western Reserve University
+created: 2026-11-21
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Case Western Reserve University.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 41.5027
   - -81.608
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cleveland]]"
 image: Attachments/Places/Case Western Reserve University.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Case Western Reserve University.svg
 University in [[Cleveland]], Ohio, formerly the Case School of Applied Science. In _A Short History of Nearly Everything_ it is where Michelson and Morley searched for the ether in the 1880s.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Michelson and Morley's 1880s interferometer experiments here find no ether drift: "probably the most famous negative result" in physics. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.5027&mlon=-81.608#map=16/41.5027/-81.608) · [Google Maps](https://www.google.com/maps/search/?api=1&query=41.5027,-81.608)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.5027\&mlon=-81.608#map=16/41.5027/-81.608) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=41.5027,-81.608)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

@@ -1,28 +1,28 @@
 ---
 publish: true
-title: Freemasons' Tavern
-created: 2026-11-21
-modified: 2026-11-22T02:23:59.650Z
-published: 2026-11-22T02:23:59.650Z
 aliases:
   - Freemasons Tavern
+title: Freemasons' Tavern
+created: 2026-11-21
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Freemasons' Tavern.svg
 books:
   - A Short History of Nearly Everything
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 51.5156,-0.1205
-geo_note: approximate (the tavern's documented site in Great Queen Street; the book
-  says Long Acre)
+geo_note: approximate (the tavern's documented site in Great Queen Street; the book says Long Acre)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 51.5156
   - -0.1205
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Freemasons' Tavern.svg
 ---
@@ -32,11 +32,12 @@ image: Attachments/Places/Freemasons' Tavern.svg
 Former tavern in Covent Garden, [[London]]. In _A Short History of Nearly Everything_ it is where thirteen gentlemen founded the Geological Society as a dining club in 1807.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Thirteen men found the Geological Society here in 1807 over Madeira and a deliberately pricey fifteen-shilling dinner. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5156&mlon=-0.1205#map=16/51.5156/-0.1205) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.5156,-0.1205)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5156\&mlon=-0.1205#map=16/51.5156/-0.1205) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.5156,-0.1205)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

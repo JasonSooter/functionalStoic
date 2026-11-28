@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Cherkasy
-created: 2026-11-17
-modified: 2026-11-24T02:21:29.881Z
-published: 2026-11-24T02:21:29.881Z
 aliases:
   - Cherkassy
   - Tscherkassy
+title: Cherkasy
+created: 2026-11-17
+modified: 2026-11-24T02:21:30.000Z
+published: 2026-11-24T02:21:30.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Cherkasy.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 49.4444
   - 32.0597
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Ukraine]]"
 image: Attachments/Places/Cherkasy.svg
 ---
@@ -37,6 +38,7 @@ City on the Dnieper in central [[Ukraine]]. In _The Son and Heir_ it is the scen
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | In 1943 Frans, an SS interpreter, learns prisoners are shot in a ditch outside the city and frees one; it nearly costs him a court-martial. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9hjevpcjfqb5w9p44ebs)
 
 > The last time I worked as an interpreter was in 1943, in Cherkasy on the Dnieper River.

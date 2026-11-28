@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Henley-on-Thames
-created: 2025-04-19
-modified: 2026-11-26T14:16:08.403Z
-published: 2026-11-26T14:16:08.403Z
 aliases:
   - Henley
+title: Henley-on-Thames
+created: 2025-04-19
+modified: 2026-11-26T14:16:08.000Z
+published: 2026-11-26T14:16:08.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Henley-on-Thames.svg
 books:
   - "[[Exploration of Three Men in a Boat]]"
   - "[[The Brompton - Engineering for Change]]"
@@ -19,10 +24,6 @@ image: Attachments/Places/Henley-on-Thames.svg
 location:
   - 51.5357
   - -0.903
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Oxfordshire]]"
 ---
 
@@ -31,14 +32,16 @@ within: "[[Oxfordshire]]"
 Thames town in [[Oxfordshire]], home of the Henley Royal Regatta. It is a regatta-time backdrop in Three Men in a Boat, and in The Brompton a chance bus ride from its station brought the author to the company.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Exploration of Three Men in a Boat\|Three Men in a Boat]] | Jerome K. Jerome | backdrop | 'Getting ready for the regatta, and full of bustle'; the start of the rainy late walk back to the boat. |
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | turning point | On a bus from Henley station, Brompton's chairman met the young engineer who would become its CEO. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5357&mlon=-0.903#map=16/51.5357/-0.903) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.5357,-0.903)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5357\&mlon=-0.903#map=16/51.5357/-0.903) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.5357,-0.903)
 
 ## Three Men in a Boat — Jerome K. Jerome (1889)
+
 Source: [[Exploration of Three Men in a Boat]] · [[Three Men in a Boat]] · [Original](https://openlibrary.org/works/OL1793164W) · [Readwise highlight](https://read.readwise.io/read/01m5gkymqd1bew1v48qq46r6pb)
 
 > Henley was getting ready for the regatta, and was full of bustle.
@@ -48,6 +51,7 @@ Source: [[Exploration of Three Men in a Boat]] · [[Three Men in a Boat]] · [Or
 - **Why it matters:** Mostly a backdrop for the lost-boat episode, though the regatta bustle fixes the season and the crowds.
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c38ypjkt84ktx48844crky)
 
 > Sitting next to Tim on the bus from Henley train station to the reception was a young engineer looking for something interesting to do in life.

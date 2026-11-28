@@ -1,20 +1,20 @@
 ---
 publish: true
-title: Glacier National Park
-created: 2026-11-26T08:17:40.721Z
-modified: 2026-11-26T08:17:40.721Z
-published: 2026-11-26T08:17:40.721Z
 aliases:
   - Glacier Park
+title: Glacier National Park
+created: 2026-11-26T08:17:41.000Z
+modified: 2026-11-26T08:17:41.000Z
+published: 2026-11-26T08:17:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 

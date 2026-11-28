@@ -2,26 +2,26 @@
 publish: true
 title: Grand Teton National Park
 created: 2024-05-11
-modified: 2026-11-22T08:23:34.621Z
-published: 2026-11-22T08:23:34.621Z
+modified: 2026-11-22T08:23:35.000Z
+published: 2026-11-22T08:23:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Grand Teton National Park.svg
 aliases: []
 books:
   - How to poop in the backcountry
   - Meet The Most Famous Grizzly In The World
-  - A Short History of Nearly Everything
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 43.8333,-110.7008
 geo_source: Wikipedia (en)
-icon: book
+icon: newspaper
 location:
   - 43.8333
   - -110.7008
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Wyoming]]"
 image: Attachments/Places/Grand Teton National Park.svg
 ---
@@ -38,9 +38,10 @@ National park in north-west [[Wyoming]], USA. It is the second study site in an 
 | Meet The Most Famous Grizzly In The World | NATURE on PBS | setting | The newsletter promotes a NATURE documentary on Grizzly 399, billed as the most famous bear in Grand Teton National Park, and calls her… |
 | A Short History of Nearly Everything | Bill Bryson | backdrop | A 40-mile fault raised the Tetons in nine million years; they may be Earth's most overdue earthquake zone. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.8333&mlon=-110.7008#map=16/43.8333/-110.7008) · [Google Maps](https://www.google.com/maps/search/?api=1&query=43.8333,-110.7008)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.8333\&mlon=-110.7008#map=16/43.8333/-110.7008) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=43.8333,-110.7008)
 
 ## How to poop in the backcountry — B. Derrick Taff (2025)
+
 Source: [Original](https://theconversation.com/how-to-poop-outdoors-in-a-way-that-wont-harm-the-environment-and-other-hikers-262426) · [Readwise highlight](https://read.readwise.io/read/01m5dcm1bre96pegwvea29eyde)
 
 > In our soon-to-be-published study of Grand Teton hikers, 66% of backcountry trail visitors reported that they had not received any information on how to dispose of human waste in the park.
@@ -50,6 +51,7 @@ Source: [Original](https://theconversation.com/how-to-poop-outdoors-in-a-way-tha
 - **Why it matters:** Supports the argument that poor information, more than unwillingness, drives the problem.
 
 ## Meet The Most Famous Grizzly In The World — NATURE on PBS (2024)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m5fcpmtfzc7tvssxjv38kcd8)
 
 > Crowds await the arrival of Grizzly 399, the most famous bear in Grand Teton National Park and beyond.

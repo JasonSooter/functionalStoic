@@ -2,8 +2,13 @@
 publish: true
 title: Mammoth Hot Springs
 created: 2026-11-21
-modified: 2026-11-22T14:18:02.725Z
-published: 2026-11-22T14:18:02.725Z
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mammoth Hot Springs.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 44.9669
   - -110.7122
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Yellowstone National Park]]"
 image: Attachments/Places/Mammoth Hot Springs.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Mammoth Hot Springs.svg
 Hot-spring terraces and the park headquarters in the north of [[Yellowstone National Park]]. In _A Short History of Nearly Everything_ Bryson starts and ends his day with the park geologist Paul Doss here.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Bryson meets park geologist Paul Doss at the headquarters here for a day touring Yellowstone's volcanic hazards. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.9669&mlon=-110.7122#map=16/44.9669/-110.7122) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.9669,-110.7122)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.9669\&mlon=-110.7122#map=16/44.9669/-110.7122) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.9669,-110.7122)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

@@ -2,8 +2,13 @@
 publish: true
 title: Ternate
 created: 2026-11-22
-modified: 2026-11-22T20:27:25.741Z
-published: 2026-11-22T20:27:25.741Z
+modified: 2026-11-22T20:27:26.000Z
+published: 2026-11-22T20:27:26.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ternate.svg
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 0.78
   - 127.3819
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 image: Attachments/Places/Ternate.svg
 ---

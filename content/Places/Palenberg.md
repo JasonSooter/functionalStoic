@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Palenberg
-created: 2026-11-17
-modified: 2026-11-24T05:16:18.509Z
-published: 2026-11-24T05:16:18.509Z
 aliases:
   - Übach-Palenberg
+title: Palenberg
+created: 2026-11-17
+modified: 2026-11-24T05:16:19.000Z
+published: 2026-11-24T05:16:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Palenberg.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Palenberg.svg
 location:
   - 50.9256
   - 6.1036
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[North Rhine-Westphalia]]"
 ---
 
@@ -36,6 +37,7 @@ Former mining village on the Dutch border, now part of Übach-Palenberg in [[Nor
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | A few months at grandmother Nadia's house on Aachenerstrasse: a friend, tin-soldier wars, and an abduction from the woods. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zmn4589c0nvvcwn8qmrft)
 
 > “To Palenberg,” Wera replied. “My mother lives there.” It was the first I’d heard of our destination.

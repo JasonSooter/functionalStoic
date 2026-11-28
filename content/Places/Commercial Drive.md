@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Commercial Drive
-created: 2026-11-15
-modified: 2026-11-23T17:18:49.001Z
-published: 2026-11-23T17:18:49.001Z
 aliases:
   - The Drive
+title: Commercial Drive
+created: 2026-11-15
+modified: 2026-11-23T17:18:49.000Z
+published: 2026-11-23T17:18:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Commercial Drive.svg
 books:
   - Happy City
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 49.2694
   - -123.0696
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vancouver]]"
 image: Attachments/Places/Commercial Drive.svg
 ---
@@ -36,7 +37,7 @@ Main street of East [[Vancouver]]'s Grandview-Woodland neighbourhood, laid out a
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | The author's own market street, and where Conrad Schmidt trades his car commute for a slower, richer life. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.2694&mlon=-123.0696#map=16/49.2694/-123.0696) · [Google Maps](https://www.google.com/maps/search/?api=1&query=49.2694,-123.0696)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.2694\&mlon=-123.0696#map=16/49.2694/-123.0696) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=49.2694,-123.0696)
 
 ## Happy City — Charles Montgomery (2013)
 

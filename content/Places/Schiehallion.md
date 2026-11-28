@@ -2,8 +2,13 @@
 publish: true
 title: Schiehallion
 created: 2026-11-21
-modified: 2026-11-22T02:23:59.490Z
-published: 2026-11-22T02:23:59.490Z
+modified: 2026-11-22T02:23:59.000Z
+published: 2026-11-22T02:23:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Schiehallion.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 56.6668
   - -4.1001
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Scotland]]"
 image: Attachments/Places/Schiehallion.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Schiehallion.svg
 Isolated mountain above Loch Tay in the central Scottish Highlands, in [[Scotland]]. In _A Short History of Nearly Everything_ it is where Nevil Maskelyne's 1774 survey weighed the Earth.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Maskelyne camps four months below it in 1774 to weigh the Earth by plumb-bob deflection; Hutton's sums invent contour lines. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=56.6668&mlon=-4.1001#map=16/56.6668/-4.1001) · [Google Maps](https://www.google.com/maps/search/?api=1&query=56.6668,-4.1001)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=56.6668\&mlon=-4.1001#map=16/56.6668/-4.1001) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=56.6668,-4.1001)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

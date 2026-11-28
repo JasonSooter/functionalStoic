@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Köln Hauptbahnhof
-created: 2026-11-17
-modified: 2026-11-24T05:17:59.539Z
-published: 2026-11-24T05:17:59.539Z
 aliases:
   - Cologne Central Station
+title: Köln Hauptbahnhof
+created: 2026-11-17
+modified: 2026-11-24T05:18:00.000Z
+published: 2026-11-24T05:18:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Köln Hauptbahnhof.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Köln Hauptbahnhof.svg
 location:
   - 50.9428
   - 6.9591
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cologne]]"
 ---
 
@@ -36,6 +37,7 @@ Cologne's main railway station, beside the cathedral in [[Cologne]]. In _The Son
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | Summoned by telegram, Frans meets a worn-out Karl in the main hall and agrees to rescue Andrea. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zn1dgn6dxervw3znfjcq0)
 
 > When he saw Karl Reinhard in the main hall of the central train station in Cologne, he hardly recognized him.

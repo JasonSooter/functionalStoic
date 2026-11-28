@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Hungarian Academy of Sciences
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.711Z
-published: 2026-11-23T02:27:45.711Z
 aliases:
   - Magyar Tudományos Akadémia
+title: Hungarian Academy of Sciences
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hungarian Academy of Sciences.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 47.5013
   - 19.0461
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Budapest]]"
 image: Attachments/Places/Hungarian Academy of Sciences.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Hungarian Academy of Sciences.svg
 National academy of sciences in [[Budapest]], Hungary. In _A Short History of Nearly Everything_ Milutin Milankovitch works out his ice-age cycles in its library while a prisoner of war.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Under house arrest in Budapest, Milankovitch calculates his orbital cycles in the Academy library. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.5013&mlon=19.0461#map=17/47.5013/19.0461) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.5013,19.0461)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.5013\&mlon=19.0461#map=17/47.5013/19.0461) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.5013,19.0461)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > He spent most of the next four years under loose house arrest in Budapest, required only to report to the police once a week. The rest of his time was spent working in the library of the Hungarian Academy of Sciences.

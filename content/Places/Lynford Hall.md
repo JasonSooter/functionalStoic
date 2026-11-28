@@ -2,8 +2,13 @@
 publish: true
 title: Lynford Hall
 created: 2026-11-17
-modified: 2026-11-23T23:19:23.514Z
-published: 2026-11-23T23:19:23.514Z
+modified: 2026-11-23T23:19:24.000Z
+published: 2026-11-23T23:19:24.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lynford Hall.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 52.5143
   - 0.6796
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Norfolk]]"
 image: Attachments/Places/Lynford Hall.svg
 ---
@@ -35,6 +36,7 @@ Victorian country house near Mundford in [[Norfolk]], England. In _The Son and H
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Easter 1939 at Sir James Calder's house: a young John F. Kennedy condemns Hitler while Frans silently seethes. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85b0bgd45tf62vtvfxa0mcp)
 
 > Sir James would take his guest for a week-long holiday at his enormous country house Lynford Hall in Norfolk.

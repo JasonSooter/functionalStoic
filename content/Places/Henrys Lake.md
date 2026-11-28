@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Henrys Lake
-created: 2026-11-21
-modified: 2026-11-26T08:18:56.439Z
-published: 2026-11-26T08:18:56.439Z
 aliases:
   - Henry's Lake
+title: Henrys Lake
+created: 2026-11-21
+modified: 2026-11-26T08:18:56.000Z
+published: 2026-11-26T08:18:56.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Henrys Lake.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Henrys Lake.svg
 location:
   - 44.642
   - -111.404
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Idaho]]"
 ---
 
@@ -36,6 +37,7 @@ Lake in Fremont County, Idaho, just west of Yellowstone, ringed by the Continent
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | After a freezing three-day storm the brothers reach Henry's Lake, a milestone where the Divide loops before Yellowstone. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bes9fj0nc0n78hpjprh1v9)
 
 > by mid-morning reached Henry's Lake, around which the Continental Divide looped before dropping down into Yellowstone Park.

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Bezuidenhout
-created: 2026-11-17
-modified: 2026-11-24T02:20:50.922Z
-published: 2026-11-24T02:20:50.922Z
 aliases:
   - Bezuidenhout bombing
+title: Bezuidenhout
+created: 2026-11-17
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bezuidenhout.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 52.0881
   - 4.3447
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[The Hague]]"
 image: Attachments/Places/Bezuidenhout.svg
 ---
@@ -36,6 +37,7 @@ Neighbourhood of [[The Hague]] next to the Haagse Bos, left in ruins by a misdir
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | RAF bombs meant for V-2 launchers in the Haagse Bos flatten the neighbourhood while Omi plays with the baby in the sun. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9pe5nb11cvhnm34r30qh)
 
 > They had orders to bomb the V-2 rocket launchers in Haagse Bos, but their target had been wrongly marked, and was actually farther north.

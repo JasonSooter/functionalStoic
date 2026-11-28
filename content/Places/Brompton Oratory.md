@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Brompton Oratory
-created: 2026-11-21
-modified: 2026-11-26T14:20:58.328Z
-published: 2026-11-26T14:20:58.328Z
 aliases:
   - London Oratory
   - Church of the Immaculate Heart of Mary
+title: Brompton Oratory
+created: 2026-11-21
+modified: 2026-11-26T14:20:58.000Z
+published: 2026-11-26T14:20:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Brompton Oratory.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 51.4972
   - -0.1697
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Brompton Oratory.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Brompton Oratory.svg
 Neoclassical Catholic church in Knightsbridge, London, near Harrods. Andrew Ritchie could see it from his kitchen window while he drew his folding bike, and he named the bike after it.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | subject | The church outside Andrew Ritchie's kitchen window that gave the Brompton bicycle its name. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c38phydbwkpdtwtytjtpkt)
 
 > Andrew really did build prototype parts in his shed, and do the drawings at his kitchen table, looking out of his window at a neoclassical church in Knightsbridge, just down the road from Harrods. The church was the Brompton Oratory, and that’s where he got the name.

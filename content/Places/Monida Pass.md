@@ -2,8 +2,13 @@
 publish: true
 title: Monida Pass
 created: 2026-11-21
-modified: 2026-11-26T08:18:52.637Z
-published: 2026-11-26T08:18:52.637Z
+modified: 2026-11-26T08:18:53.000Z
+published: 2026-11-26T08:18:53.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Monida Pass.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Monida Pass.svg
 location:
   - 44.5586
   - -112.3056
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -35,6 +36,7 @@ Pass on the Continental Divide on the Montana–Idaho border, crossed by Interst
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | setting | Across baked, treeless hills to a ghost town of corrals that comes to life only at sheep-shearing time. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bes80yz9h77444b9j98889)
 
 > We stopped for lunch at a small spring and then ventured into the baked and naked hills around Monida Pass. There was a ghost town at the pass which still came annually to life during the sheep-shearing season.

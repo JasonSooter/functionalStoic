@@ -2,8 +2,13 @@
 publish: true
 title: Rantz house (Thirty-Ninth and Bagley)
 created: 2026-11-17
-modified: 2026-11-24T14:16:16.441Z
-published: 2026-11-24T14:16:16.441Z
+modified: 2026-11-24T14:16:16.000Z
+published: 2026-11-24T14:16:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Rantz house (Thirty-Ninth and Bagley).svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -11,17 +16,12 @@ categories:
   - "[[Places]]"
 color: purple
 coordinates: 47.6524,-122.3327
-geo_note: approximate (Bagley Avenue North near North 39th Street, Wallingford; the
-  house number is not given)
+geo_note: approximate (Bagley Avenue North near North 39th Street, Wallingford; the house number is not given)
 geo_source: OSM way 1066149002
 icon: book
 location:
   - 47.6524
   - -122.3327
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Seattle]]"
 image: Attachments/Places/Rantz house (Thirty-Ninth and Bagley).svg
 ---
@@ -36,7 +36,7 @@ The house near the north end of Lake Union in [[Seattle]] where Joe Rantz's fath
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | turning point | Thula turns Joe away at the yellow Dutch door; after her death a year later he sits with his father and the kids on the back lawn. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6524&mlon=-122.3327#map=17/47.6524/-122.3327) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.6524,-122.3327)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6524\&mlon=-122.3327#map=17/47.6524/-122.3327) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.6524,-122.3327)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

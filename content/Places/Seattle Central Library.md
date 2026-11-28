@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Seattle Central Library
-created: 2026-11-24
-modified: 2026-11-27T11:20:05.322Z
-published: 2026-11-27T11:20:05.322Z
 aliases:
   - Seattle Public Library (downtown)
+title: Seattle Central Library
+created: 2026-11-24
+modified: 2026-11-27T11:20:05.000Z
+published: 2026-11-27T11:20:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Seattle Central Library.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 47.6067
   - -122.3325
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Seattle]]"
 image: Attachments/Places/Seattle Central Library.svg
 ---
@@ -36,6 +37,7 @@ Glass-and-steel main library of the Seattle Public Library, downtown. On William
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | journey waypoint | The book-tour stop where a library "like a massive spaceship made of glass" makes Seattle William's favourite city. |
 
 ## The Boy Who Harnessed the Wind — William Kamkwamba and Bryan Mealer (2009)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/314792/the-boy-who-harnessed-the-wind-by-william-kamkwamba-and-bryan-mealer/9780593866894) · [Readwise highlight](https://read.readwise.io/read/01m8ebdkgnvzd178mdbs2mmzc2)
 
 > Seattle was perhaps my favorite place, mostly because of the spectacular public library downtown where Bryan and I gave our presentation. The library was like a massive spaceship made of glass, shimmering and glistening in the sun.

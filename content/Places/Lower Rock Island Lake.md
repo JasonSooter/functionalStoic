@@ -1,29 +1,29 @@
 ---
 publish: true
-title: Lower Rock Island Lake
-created: 2026-11-21
-modified: 2026-11-26T08:18:45.015Z
-published: 2026-11-26T08:18:45.015Z
 aliases:
   - Rock Island Lake
+title: Lower Rock Island Lake
+created: 2026-11-21
+modified: 2026-11-26T08:18:45.000Z
+published: 2026-11-26T08:18:45.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lower Rock Island Lake.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 45.2974,-113.6814
-geo_note: OSM names it Rock Island Lake (the larger of the pair below Homer Youngs
-  Peak)
+geo_note: OSM names it Rock Island Lake (the larger of the pair below Homer Youngs Peak)
 geo_source: OSM relation 1257979
 icon: book
 image: Attachments/Places/Lower Rock Island Lake.svg
 location:
   - 45.2974
   - -113.6814
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -38,6 +38,7 @@ Alpine lake below Homer Youngs Peak in the Beaverhead Mountains, Montana, near t
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | setting | The "enchanted paradise" camp before Homer Young's Peak; they return here after Tim's fall and set off south on Trail 54. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bes3bh78nf68bhxn0pd589)
 
 > The larger of the two, Lower Rock Island Lake, was blessed by such beauty and tranquility that we made camp there, although the afternoon was still young.

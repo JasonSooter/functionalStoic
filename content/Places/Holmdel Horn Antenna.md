@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Holmdel Horn Antenna
-created: 2026-11-21
-modified: 2026-11-21T23:16:56.715Z
-published: 2026-11-21T23:16:56.715Z
 aliases:
   - Bell Labs Holmdel antenna
   - Crawford Hill
+title: Holmdel Horn Antenna
+created: 2026-11-21
+modified: 2026-11-21T23:16:57.000Z
+published: 2026-11-21T23:16:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Holmdel Horn Antenna.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 40.3907
   - -74.1848
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Jersey]]"
 image: Attachments/Places/Holmdel Horn Antenna.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Holmdel Horn Antenna.svg
 Bell Labs' horn antenna on Crawford Hill in Holmdel, [[New Jersey]]. In _A Short History of Nearly Everything_ it is where Penzias and Wilson stumble on the hiss of the Big Bang.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Penzias and Wilson chase a hiss from every point in the sky for a year; it turns out to be the cosmic background radiation. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.3907&mlon=-74.1848#map=17/40.3907/-74.1848) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.3907,-74.1848)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.3907\&mlon=-74.1848#map=17/40.3907/-74.1848) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.3907,-74.1848)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m8066qja1nm2vmb4jsw665mb)
 
 > In 1965, they were trying to make use of a large communications antenna owned by Bell Laboratories at Holmdel, New Jersey, but they were troubled by a persistent background noise

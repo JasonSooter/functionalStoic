@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Hazelbrook
-created: 2026-11-21
-modified: 2026-11-21T23:16:56.731Z
-published: 2026-11-21T23:16:56.731Z
 aliases:
   - Hazelbrook, New South Wales
+title: Hazelbrook
+created: 2026-11-21
+modified: 2026-11-21T23:16:57.000Z
+published: 2026-11-21T23:16:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hazelbrook.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -33.7333
   - 150.45
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Australia]]"
 image: Attachments/Places/Hazelbrook.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Hazelbrook.svg
 Village in the Blue Mountains of New South Wales, west of Sydney, in [[Australia]]. In _A Short History of Nearly Everything_ it is home to the Reverend Robert Evans, who hunts supernovae from his back deck.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Bryson visits Robert Evans, who finds supernovae with a backyard telescope and a "letter-box view" of the sky. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-33.7333&mlon=150.45#map=14/-33.7333/150.45) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-33.7333,150.45)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-33.7333\&mlon=150.45#map=14/-33.7333/150.45) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-33.7333,150.45)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

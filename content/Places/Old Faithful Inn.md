@@ -2,8 +2,13 @@
 publish: true
 title: Old Faithful Inn
 created: 2026-11-21
-modified: 2026-11-26T08:19:04.289Z
-published: 2026-11-26T08:19:04.289Z
+modified: 2026-11-26T08:19:04.000Z
+published: 2026-11-26T08:19:04.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Old Faithful Inn.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Old Faithful Inn.svg
 location:
   - 44.4597
   - -110.8311
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Yellowstone National Park]]"
 ---
 
@@ -35,6 +36,7 @@ Historic log hotel beside Old Faithful geyser in Yellowstone National Park. In R
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | setting | A night at the inn to repack and take a hot bath, amid the commercial crush of Yellowstone's centennial year. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bescm60zw2569ms22zfbae)
 
 > That evening we stayed at the Old Faithful Inn to repack all our equipment and supplies and to enjoy one of the greatest of civilization's inventions — a hot bath.

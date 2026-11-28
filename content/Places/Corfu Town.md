@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Corfu Town
-created: 2026-10-07
-modified: 2026-11-28T02:12:52.363Z
-published: 2026-11-28T02:12:52.363Z
 aliases:
   - Kerkyra (city)
   - Corfu (city)
   - Pension Suisse
+title: Corfu Town
+created: 2026-10-07
+modified: 2026-11-28T02:12:52.000Z
+published: 2026-11-28T02:12:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Corfu Town.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 39.6239
   - 19.9214
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Corfu Town.svg
 ---
@@ -38,6 +39,7 @@ Port and capital of the island of [[Corfu]]. In _My Family and Other Animals_ it
 | [[My Family and Other Animals]] | Gerald Durrell | setting | Arrival and the Pension Suisse, Spiro at the taxi rank, then Kralefsky's aviary mansion and the bird market |
 
 ## Sub-places
+
 - [[Church of Saint Spyridon]]
 - [[Jewish Quarter (Corfu Town)|Jewish Quarter]]
 

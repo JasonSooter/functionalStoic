@@ -1,11 +1,16 @@
 ---
 publish: true
-title: St Helena
-created: 2026-11-22
-modified: 2026-11-22T20:28:20.954Z
-published: 2026-11-22T20:28:20.954Z
 aliases:
   - Saint Helena
+title: St Helena
+created: 2026-11-22
+modified: 2026-11-22T20:28:21.000Z
+published: 2026-11-22T20:28:21.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/St Helena.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -15.9244
   - -5.7181
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/St Helena.svg
 ---
 

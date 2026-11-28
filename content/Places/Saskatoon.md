@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Saskatoon
-created: 2026-11-15
-modified: 2026-11-23T11:24:23.173Z
-published: 2026-11-23T11:24:23.173Z
 aliases:
   - Saskatoon, Saskatchewan
+title: Saskatoon
+created: 2026-11-15
+modified: 2026-11-23T11:24:23.000Z
+published: 2026-11-23T11:24:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Saskatoon.svg
 books:
   - Happy City
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 52.1397
   - -106.6861
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Saskatchewan]]"
 image: Attachments/Places/Saskatoon.svg
 ---
@@ -30,16 +31,19 @@ image: Attachments/Places/Saskatoon.svg
 City on the South Saskatchewan River in [[Saskatchewan]], Canada, frozen for almost half the year. In _Happy City_ it is where Robert Judge cycles through the winter and finds it transcendent.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | A car-free father bikes to the big-box store in deep cold and pedals his son home along the river at dusk. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.1397&mlon=-106.6861#map=12/52.1397/-106.6861) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.1397,-106.6861)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.1397\&mlon=-106.6861#map=12/52.1397/-106.6861) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.1397,-106.6861)
 
 ## Sub-places
+
 _None yet._
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m841xtny5y7ens78b8yp1prg)
 
 > Sometimes, he said, he would pick up his three-year-old son from day care and put him on the backseat of his tandem bike and they would pedal home along the South Saskatchewan River.

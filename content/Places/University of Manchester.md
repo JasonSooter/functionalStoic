@@ -1,12 +1,17 @@
 ---
 publish: true
-title: University of Manchester
-created: 2026-11-21
-modified: 2026-11-22T05:23:41.410Z
-published: 2026-11-22T05:23:41.410Z
 aliases:
   - Manchester University
   - Victoria University of Manchester
+title: University of Manchester
+created: 2026-11-21
+modified: 2026-11-22T05:23:41.000Z
+published: 2026-11-22T05:23:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/University of Manchester.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 53.466
   - -2.2331
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Manchester]]"
 image: Attachments/Places/University of Manchester.svg
 ---
@@ -31,11 +32,12 @@ image: Attachments/Places/University of Manchester.svg
 University on Oxford Road in [[Manchester]], England. In _A Short History of Nearly Everything_ Rutherford does his work on the nucleus here.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Rutherford's most important work on the atom: gold-foil shots show the atom is mostly empty around a dense nucleus. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=53.466&mlon=-2.2331#map=16/53.466/-2.2331) · [Google Maps](https://www.google.com/maps/search/?api=1&query=53.466,-2.2331)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=53.466\&mlon=-2.2331#map=16/53.466/-2.2331) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=53.466,-2.2331)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

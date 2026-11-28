@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Kootania Pass (The Ultimate Journey)
-created: 2026-11-21
-modified: 2026-11-26T08:17:53.020Z
-published: 2026-11-26T08:17:53.020Z
 aliases:
   - Kootania Pass
+title: Kootania Pass (The Ultimate Journey)
+created: 2026-11-21
+modified: 2026-11-26T08:17:53.000Z
+published: 2026-11-26T08:17:53.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Kootania Pass (The Ultimate Journey).svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -13,18 +18,13 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 48.8527,-113.8614
-geo_note: "inferred: the book puts the Fifty Mountain shelter at its \"Kootania Pass\"\
-  , one day and about 15 miles in from Waterton Lakes"
+geo_note: 'inferred: the book puts the Fifty Mountain shelter at its "Kootania Pass", one day and about 15 miles in from Waterton Lakes'
 geo_source: OSM node 971415680 (Fifty Mountain camp)
 icon: book
 image: Attachments/Places/Kootania Pass (The Ultimate Journey).svg
 location:
   - 48.8527
   - -113.8614
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Glacier National Park]]"
 ---
 
@@ -39,6 +39,7 @@ The snowbound pass in northern Glacier National Park, Montana, where Ryback's bo
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | setting | Day one: the brothers stand exhausted on the snowbound pass, search for the buried Fifty Mountain hut, and ride out a storm under a tarp. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berem3hn50e008f23dw8zy)
 
 > We were on Kootania Pass in northernmost Montana, overlooking an endless expanse of towering rock and glistening, melting snow.

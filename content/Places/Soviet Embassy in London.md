@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Soviet Embassy in London
-created: 2026-11-15
-modified: 2026-11-19T02:19:40.094Z
-published: 2026-11-19T02:19:40.094Z
 aliases:
   - 13 Kensington Palace Gardens
   - Embassy of Russia, London
+title: Soviet Embassy in London
+created: 2026-11-15
+modified: 2026-11-19T02:19:40.000Z
+published: 2026-11-19T02:19:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Soviet Embassy in London.svg
 books:
   - The Spy and the Traitor
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 51.5078
   - -0.1909
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Soviet Embassy in London.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Soviet Embassy in London.svg
 The Soviet (now Russian) embassy at 13 Kensington Palace Gardens in [[London]]. In _The Spy and the Traitor_ its top floor holds the KGB rezidentura where Gordievsky works as a double agent from 1982.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | setting | Gordievsky's new workplace: a paranoid KGB station with bricked-up windows, run by the rezident Arkadi Guk. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5078&mlon=-0.1909#map=17/51.5078/-0.1909) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.5078,-0.1909)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5078\&mlon=-0.1909#map=17/51.5078/-0.1909) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.5078,-0.1909)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m7rsbk6s9tb8f3zs99xqkhk1)
 
 > a stocky man in a peaked leather cap slipped out of the Soviet embassy at Number 13, Kensington Palace Gardens, in London, and headed west toward Notting Hill Gate.

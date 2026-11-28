@@ -1,29 +1,29 @@
 ---
 publish: true
-title: Old Power House (Kew)
-created: 2026-11-21
-modified: 2026-11-26T14:20:58.356Z
-published: 2026-11-26T14:20:58.356Z
 aliases:
   - Old Power House
   - Kew Gardens Station workshop
+title: Old Power House (Kew)
+created: 2026-11-21
+modified: 2026-11-26T14:20:58.000Z
+published: 2026-11-26T14:20:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Old Power House (Kew).svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 51.4771,-0.2853
-geo_note: approximate (Kew Gardens station; the book puts the workshop beside the
-  station but gives no address)
+geo_note: approximate (Kew Gardens station; the book puts the workshop beside the station but gives no address)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 51.4771
   - -0.2853
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Old Power House (Kew).svg
 ---
@@ -33,11 +33,13 @@ image: Attachments/Places/Old Power House (Kew).svg
 Brompton's first production site, a small workshop beside Kew Gardens station in west London. The first 500 Brompton bicycles were made here around 1981.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | setting | Brompton's first workshop: 500 bikes were made here before the hinge supplier went bankrupt and production stalled for four years. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c38rda6nec150p1qhkjypc)
 
 > Andrew was able to raise money from the first group of investors in Brompton Bicycle and set up production in the Old Power House, near Kew Gardens. After making 500 bikes, however, he lost a supplier – the company producing the hinges went bankrupt.

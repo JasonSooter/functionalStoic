@@ -2,8 +2,13 @@
 publish: true
 title: Incarnation Camp
 created: 2026-09-25
-modified: 2026-11-28T08:13:59.270Z
-published: 2026-11-28T08:13:59.270Z
+modified: 2026-11-28T08:13:59.000Z
+published: 2026-11-28T08:13:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Incarnation Camp.svg
 aliases: []
 books:
   - "[[How to Know a Person]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 41.3543
   - -72.4672
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Connecticut]]"
 image: Attachments/Places/Incarnation Camp.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Incarnation Camp.svg
 Summer camp near Ivoryton in Essex, Connecticut, founded in 1886. In _How to Know a Person_, David Brooks met his lifelong friend Pete Marks there, and his chapter on Pete's depression starts at the camp.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[How to Know a Person]] | David Brooks | backdrop | Where Brooks and Pete met as kids and spent a decade as campers and counselors, the root of the friendship ch. 10 mourns. |
 
 ## How to Know a Person — David Brooks (2023)
+
 Source: [[How to Know a Person]] · [Original](https://www.penguinrandomhouse.com/books/652822/how-to-know-a-person-by-david-brooks/) · [Readwise highlight](https://read.readwise.io/read/01m8gkd7aec93jmkagxryyf3g2)
 
 > We met as kids at Incarnation Camp in Connecticut, were campers and counselors together for a decade, and remained close for life.

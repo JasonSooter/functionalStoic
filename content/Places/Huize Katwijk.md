@@ -2,8 +2,13 @@
 publish: true
 title: Huize Katwijk
 created: 2026-11-17
-modified: 2026-11-23T23:19:23.430Z
-published: 2026-11-23T23:19:23.430Z
+modified: 2026-11-23T23:19:23.000Z
+published: 2026-11-23T23:19:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Huize Katwijk.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 52.0963
   - 4.3083
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[The Hague]]"
 image: Attachments/Places/Huize Katwijk.svg
 ---
@@ -35,6 +36,7 @@ A former Catholic boarding school on the Raamweg in [[The Hague]]. In _The Son a
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Frans's elite Catholic boarding school from 1933, where he is an outsider, fails his second year twice and is sent away in 1937. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85b0544rhcrnjbvx9b45gr4)
 
 > Huize Katwijk had the air of an English boarding school, with manicured fields for sports, but students were still required to spend nearly three hours a day in Mass.

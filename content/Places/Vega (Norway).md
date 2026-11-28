@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Vega (Norway)
-created: 2026-11-14
-modified: 2026-11-22T17:15:45.688Z
-published: 2026-11-22T17:15:45.688Z
 aliases:
   - Vega island
   - Vega, Nordland
+title: Vega (Norway)
+created: 2026-11-14
+modified: 2026-11-22T17:15:46.000Z
+published: 2026-11-22T17:15:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Vega (Norway).svg
 books:
   - "[[The Place of Tides]]"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Vega (Norway).svg
 location:
   - 65.6509
   - 11.8929
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vega Archipelago]]"
 ---
 

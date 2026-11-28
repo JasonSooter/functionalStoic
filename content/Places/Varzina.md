@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Varzina
-created: 2026-11-22
-modified: 2026-11-22T20:27:25.721Z
-published: 2026-11-22T20:27:25.721Z
 aliases:
   - Arzina
   - Varzina River
+title: Varzina
+created: 2026-11-22
+modified: 2026-11-22T20:27:26.000Z
+published: 2026-11-22T20:27:26.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Varzina.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 68.3662
   - 38.3677
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Russia]]"
 image: Attachments/Places/Varzina.svg
 ---

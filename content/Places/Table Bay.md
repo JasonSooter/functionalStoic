@@ -2,8 +2,13 @@
 publish: true
 title: Table Bay
 created: 2026-11-22
-modified: 2026-11-22T20:27:25.801Z
-published: 2026-11-22T20:27:25.801Z
+modified: 2026-11-22T20:27:26.000Z
+published: 2026-11-22T20:27:26.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Table Bay.svg
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -17,10 +22,6 @@ icon: book
 location:
   - -33.85
   - 18.45
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cape Town]]"
 image: Attachments/Places/Table Bay.svg
 ---

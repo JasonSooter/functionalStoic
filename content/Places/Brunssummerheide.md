@@ -2,8 +2,13 @@
 publish: true
 title: Brunssummerheide
 created: 2026-11-17
-modified: 2026-11-24T05:16:10.265Z
-published: 2026-11-24T05:16:10.265Z
+modified: 2026-11-24T05:16:10.000Z
+published: 2026-11-24T05:16:10.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Brunssummerheide.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -17,10 +22,6 @@ image: Attachments/Places/Brunssummerheide.svg
 location:
   - 50.9256
   - 5.9951
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Netherlands]]"
 ---
 
@@ -35,6 +36,7 @@ Heath and forest nature reserve in South Limburg, close to the German border in 
 | The Son and Heir: A Memoir | Alexander Münninghoff | journey waypoint | The boy wakes in a dark border forest as Guus drives Wera and her children to a roadblock and on into Germany. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zmkjqpz3sz98vef74ea6k)
 
 > When I woke up, we were driving through a dark, shadowy forest at dusk, the Brunssummerheide nature reserve in Limburg, as I later learned. I could just make out the contours of a giant monastery in the distance.

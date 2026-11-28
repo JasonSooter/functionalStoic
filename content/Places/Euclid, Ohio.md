@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Euclid, Ohio
-created: 2026-11-15
-modified: 2026-11-23T08:24:43.823Z
-published: 2026-11-23T08:24:43.823Z
 aliases:
   - Euclid
+title: Euclid, Ohio
+created: 2026-11-15
+modified: 2026-11-23T08:24:44.000Z
+published: 2026-11-23T08:24:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Euclid, Ohio.svg
 books:
   - Happy City
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 41.5956
   - -81.5192
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Ohio]]"
 image: Attachments/Places/Euclid, Ohio.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Euclid, Ohio.svg
 Suburb of Cleveland, [[Ohio]], on Lake Erie. In _Happy City_ it is where the 1926 Supreme Court zoning case began that gave American towns the power to separate land uses.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | turning point | The village beats a developer in court in 1926, and its zoning power soon becomes every municipality's. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.5956&mlon=-81.5192#map=13/41.5956/-81.5192) · [Google Maps](https://www.google.com/maps/search/?api=1&query=41.5956,-81.5192)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.5956\&mlon=-81.5192#map=13/41.5956/-81.5192) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=41.5956,-81.5192)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m83qhmv0as0t3zekq1frh6tc)
 
 > A local real estate developer took the village of Euclid, Ohio, to court to stop it from using zoning to block his industrial aspirations in 1926.

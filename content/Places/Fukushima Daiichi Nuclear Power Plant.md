@@ -2,8 +2,13 @@
 publish: true
 title: Fukushima Daiichi Nuclear Power Plant
 created: 2024-11-19
-modified: 2026-11-17T02:13:49.349Z
-published: 2026-11-17T02:13:49.349Z
+modified: 2026-11-17T02:13:49.000Z
+published: 2026-11-17T02:13:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Fukushima Daiichi Nuclear Power Plant.svg
 aliases: []
 books:
   - "[[Not the End of the World]]"
@@ -18,10 +23,6 @@ image: Attachments/Places/Fukushima Daiichi Nuclear Power Plant.svg
 location:
   - 37.4231
   - 141.0331
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Japan]]"
 ---
 
@@ -30,14 +31,16 @@ within: "[[Japan]]"
 Nuclear plant on [[Japan]]'s eastern coast, wrecked by the 2011 earthquake and tsunami. Hannah Ritchie uses the accident to put nuclear risk in perspective, and The B1M follows the decades-long job of taking the site apart.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Not the End of the World]] | Hannah Ritchie | subject | No one died directly in the tsunami-hit accident; about 2,700 premature deaths are attributed to evacuation stress. |
 | The Race to Demolish Fukushima | The B1M | subject | Decommissioning the wrecked plant: an ice wall against groundwater, fuel removal at unit four, and a 2051 deadline critics doubt. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.4231&mlon=141.0331#map=16/37.4231/141.0331) · [Google Maps](https://www.google.com/maps/search/?api=1&query=37.4231,141.0331)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.4231\&mlon=141.0331#map=16/37.4231/141.0331) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=37.4231,141.0331)
 
 ## Not the End of the World — Hannah Ritchie (2024)
+
 Source: [[Not the End of the World]] · [Original](https://openlibrary.org/works/OL37518722W) · [Readwise highlight](https://read.readwise.io/read/01m5e31hed9rgpzbzxyg9thhcz)
 
 > In 2011, the Fukushima nuclear plant in Japan was hit by a tsunami after the country’s largest recorded earthquake. Remarkably, no one died directly from the incident.
@@ -47,6 +50,7 @@ Source: [[Not the End of the World]] · [Original](https://openlibrary.org/works
 - **Why it matters:** Second of the two accidents used to put nuclear risk in perspective.
 
 ## The Race to Demolish Fukushima — The B1M (2026)
+
 Source: [Original](https://www.youtube.com/watch?v=aBKNGIvw4XM) · [Readwise highlight](https://read.readwise.io/read/01m7kmfb45ey25fptzfh6d0b2g)
 
 > On 11th March, 2011, the Fukushima Daiichi power plant was struck by the most powerful earthquake ever recorded in Japan’s history.

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Mount Vernon Public Library
-created: 2026-11-03
-modified: 2026-11-27T17:21:53.615Z
-published: 2026-11-27T17:21:53.615Z
 aliases:
   - Mount Vernon library
+title: Mount Vernon Public Library
+created: 2026-11-03
+modified: 2026-11-27T17:21:54.000Z
+published: 2026-11-27T17:21:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Vernon Public Library.svg
 books:
   - "[[Great Short Books]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 40.9105
   - -73.8342
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New York State]]"
 image: Attachments/Places/Mount Vernon Public Library.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Mount Vernon Public Library.svg
 Carnegie library in Mount Vernon, Westchester County, [[New York State]], just north of New York City. In _Great Short Books_ it is the library of Kenneth C. Davis's childhood, where his life as a reader began.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Great Short Books]] | Kenneth C. Davis | subject | The "temple-like" Carnegie library of Davis's childhood: weekly visits, and the climb from the Children's Room to the Adult Room. |
 
 ## Great Short Books — Kenneth C. Davis (2022)
+
 Source: [[Great Short Books]] · [Readwise highlight](https://read.readwise.io/read/01m8f01y5n3pqc55qhxwgqrz3b)
 
 > But as a child, my world was shaped by trips to the majestic, temple-like Mount Vernon Public Library, an Andrew Carnegie jewel, just outside New York City.

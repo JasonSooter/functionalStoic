@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Statenkwartier
-created: 2026-11-17
-modified: 2026-11-24T05:15:46.733Z
-published: 2026-11-24T05:15:46.733Z
 aliases:
   - Boreelstraat
   - Frederik Hendriklaan
+title: Statenkwartier
+created: 2026-11-17
+modified: 2026-11-24T05:15:47.000Z
+published: 2026-11-24T05:15:47.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Statenkwartier.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Statenkwartier.svg
 location:
   - 52.0939
   - 4.2738
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[The Hague]]"
 ---
 
@@ -42,6 +43,7 @@ Well-to-do district of [[The Hague]] near the dunes and Scheveningen. In _The So
 - [[Duinoord School]]
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zmfvdxh3r5ej5qbcmchng)
 
 > So I became a boy of the streets, roaming the wilderness left behind in the giant ditches that the Nazis had plowed through the Statenkwartier at the end of the war as part of the Atlantic Wall project.

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Spilve Airport
-created: 2026-11-17
-modified: 2026-11-23T23:19:23.370Z
-published: 2026-11-23T23:19:23.370Z
 aliases:
   - Spilve
+title: Spilve Airport
+created: 2026-11-17
+modified: 2026-11-23T23:19:23.000Z
+published: 2026-11-23T23:19:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Spilve Airport.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 56.9911
   - 24.075
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Riga]]"
 image: Attachments/Places/Spilve Airport.svg
 ---
@@ -36,6 +37,7 @@ Riga's interwar airport on the Daugava's left bank, north of the city centre. In
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | In the first-class lounge the Old Boss overhears a plot against Ulmanis, skips his flight and secretly pays off the candidate's debts. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85b007ssvw6dnb5w2y21k2w)
 
 > One day while he was waiting for his flight to Berlin to board in the first-class lounge at Spilve Airport in Riga, two men sat down at the table next to him.

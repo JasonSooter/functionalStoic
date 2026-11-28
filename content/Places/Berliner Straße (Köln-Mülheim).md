@@ -1,29 +1,29 @@
 ---
 publish: true
-title: Berliner Straße (Köln-Mülheim)
-created: 2026-11-17
-modified: 2026-11-24T05:18:13.899Z
-published: 2026-11-24T05:18:13.899Z
 aliases:
   - Meinhofburg
+title: Berliner Straße (Köln-Mülheim)
+created: 2026-11-17
+modified: 2026-11-24T05:18:14.000Z
+published: 2026-11-24T05:18:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Berliner Straße (Köln-Mülheim).svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 50.9704,7.0085
-geo_note: approximate (a segment of Berliner Straße in Mülheim; the squat's house
-  number is not given)
+geo_note: approximate (a segment of Berliner Straße in Mülheim; the squat's house number is not given)
 geo_source: OSM way 1566326491
 icon: book
 image: Attachments/Places/Berliner Straße (Köln-Mülheim).svg
 location:
   - 50.9704
   - 7.0085
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cologne]]"
 ---
 

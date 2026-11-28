@@ -2,8 +2,13 @@
 publish: true
 title: Höchberg
 created: 2026-11-17
-modified: 2026-11-24T05:17:29.353Z
-published: 2026-11-24T05:17:29.353Z
+modified: 2026-11-24T05:17:29.000Z
+published: 2026-11-24T05:17:29.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Höchberg.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -17,10 +22,6 @@ image: Attachments/Places/Höchberg.svg
 location:
   - 49.7818
   - 9.8787
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Würzburg]]"
 ---
 
@@ -35,6 +36,7 @@ Market town on the western edge of [[Würzburg]] in Bavaria. In _The Son and Hei
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | A respectable flat that lifts Wera, Tatiana and their daughters out of the shed by the Main, and reopens contact with her son. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zn7s1v294g8h4s65j5vtz)
 
 > He bought a respectable apartment for his daughter Dorothea in Höchberg, a quiet middle-class suburb of Würzburg where many civil servants lived with their families.

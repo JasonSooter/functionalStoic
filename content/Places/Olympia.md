@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Olympia
-created: 2026-11-21
-modified: 2026-11-25T11:16:48.699Z
-published: 2026-11-25T11:16:48.699Z
 aliases:
   - Olympia, Greece
   - Ancient Olympia
+title: Olympia
+created: 2026-11-21
+modified: 2026-11-25T11:16:49.000Z
+published: 2026-11-25T11:16:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Olympia.svg
 books:
   - Gates of Fire
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 37.6383
   - 21.63
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 image: Attachments/Places/Olympia.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Olympia.svg
 Sanctuary of Zeus and site of the ancient Olympic Games, in Elis in the western Peloponnese. In _Gates of Fire_ Dienekes sits above its stadium at night and tells the story of his brother and of Arete.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Gates of Fire | Steven Pressfield | setting | Dienekes shows Xeones his brother's stele, then tells the story of his scar above the stadium. |
 
 ## Gates of Fire — Steven Pressfield (1998)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/133742/gates-of-fire-by-steven-pressfield/) · [Readwise highlight](https://read.readwise.io/read/01m896j197cd8dxmbm3snpx1j7)
 
 > He selected a sheltered site beneath the pines at the crest of the slope overlooking the stadium, and there he settled.

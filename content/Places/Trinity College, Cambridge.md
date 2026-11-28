@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Trinity College, Cambridge
-created: 2026-11-21
-modified: 2026-11-22T02:23:59.570Z
-published: 2026-11-22T02:23:59.570Z
 aliases:
   - Trinity College
+title: Trinity College, Cambridge
+created: 2026-11-21
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Trinity College, Cambridge.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 52.207
   - 0.1146
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cambridge]]"
 image: Attachments/Places/Trinity College, Cambridge.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Trinity College, Cambridge.svg
 Isaac Newton's college at the University of [[Cambridge]]. In _A Short History of Nearly Everything_ Edmond Halley's 1684 visit there sets off the writing of the Principia.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Halley's unannounced 1684 visit to Newton at Cambridge: one question about planetary orbits leads to the Principia. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.207&mlon=0.1146#map=16/52.207/0.1146) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.207,0.1146)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.207\&mlon=0.1146#map=16/52.207/0.1146) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.207,0.1146)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

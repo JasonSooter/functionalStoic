@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Laetoli
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.855Z
-published: 2026-11-23T02:27:45.855Z
 aliases:
   - Laetoli footprints
+title: Laetoli
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Laetoli.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -2.9962
   - 35.3524
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Tanzania]]"
 image: Attachments/Places/Laetoli.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Laetoli.svg
 Fossil site in northern [[Tanzania]]. In _A Short History of Nearly Everything_ it preserves the footprints of two australopithecines walking through volcanic ash.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Mary Leakey's team finds two australopithecines' footprints in hardened ash, over twenty-three meters of them. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-2.9962&mlon=35.3524#map=12/-2.9962/35.3524) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-2.9962,35.3524)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-2.9962\&mlon=35.3524#map=12/-2.9962/35.3524) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-2.9962,35.3524)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > The prints had been made when two australopithecines had walked through muddy ash following a volcanic eruption.

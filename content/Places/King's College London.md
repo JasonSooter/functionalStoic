@@ -1,11 +1,16 @@
 ---
 publish: true
-title: King's College London
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.611Z
-published: 2026-11-23T02:27:45.611Z
 aliases:
   - King's College
+title: King's College London
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/King's College London.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.5119
   - -0.1161
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/King's College London.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/King's College London.svg
 University college on the Strand in [[London]]. In _A Short History of Nearly Everything_ it is where Rosalind Franklin and Maurice Wilkins produce the X-ray images behind the double helix.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Franklin makes the best DNA images in existence here, while women are kept out of the senior common room. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5119&mlon=-0.1161#map=17/51.5119/-0.1161) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.5119,-0.1161)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5119\&mlon=-0.1161#map=17/51.5119/-0.1161) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.5119,-0.1161)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > However senior or accomplished, they were not allowed into the college’s senior common room but instead had to take their meals in a more utilitarian chamber that even Watson conceded was “dingily pokey.

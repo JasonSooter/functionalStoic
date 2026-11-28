@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Lilongwe
-created: 2026-11-24
-modified: 2026-11-27T11:16:59.460Z
-published: 2026-11-27T11:16:59.460Z
 aliases:
   - Auction Holdings Limited
   - Magetsi House
+title: Lilongwe
+created: 2026-11-24
+modified: 2026-11-27T11:16:59.000Z
+published: 2026-11-27T11:16:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lilongwe.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -13.9864
   - 33.7681
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Malawi]]"
 image: Attachments/Places/Lilongwe.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Lilongwe.svg
 Capital of Malawi, in the Central Region. In _The Boy Who Harnessed the Wind_ it is first the distant city of tobacco auctions and the electricity office, and later where William Kamkwamba goes to school and finds mentors.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | setting | Far-off auctions and power office at first; after TED, Baobab Health's mentors, ABCCA and Gerry Douglas's house. |
 
 ## Sub-places
+
 - [[African Bible College Christian Academy]]
 
 ## The Boy Who Harnessed the Wind — William Kamkwamba and Bryan Mealer (2009)

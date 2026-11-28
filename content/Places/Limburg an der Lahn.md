@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Limburg an der Lahn
-created: 2026-11-17
-modified: 2026-11-24T05:16:47.109Z
-published: 2026-11-24T05:16:47.109Z
 aliases:
   - Limburg Cathedral
+title: Limburg an der Lahn
+created: 2026-11-17
+modified: 2026-11-24T05:16:47.000Z
+published: 2026-11-24T05:16:47.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Limburg an der Lahn.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Limburg an der Lahn.svg
 location:
   - 50.3833
   - 8.0667
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Hesse]]"
 ---
 
@@ -36,6 +37,7 @@ Cathedral town on the Lahn in [[Hesse]]. In _The Son and Heir_ it is the hometow
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Karl and Claudia's town, where Frans stands godfather at the cathedral to Andrea, his secret daughter. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zmw8qa5172my3764x17w8)
 
 > A week later, he was standing beside the parents at her christening ceremony in the beautiful cathedral of Limburg an der Lahn, without Mimousse.

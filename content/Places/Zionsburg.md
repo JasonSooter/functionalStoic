@@ -1,29 +1,29 @@
 ---
 publish: true
-title: Zionsburg
-created: 2026-11-17
-modified: 2026-11-24T05:16:25.600Z
-published: 2026-11-24T05:16:25.600Z
 aliases:
   - Zionsburg (Vught)
+title: Zionsburg
+created: 2026-11-17
+modified: 2026-11-24T05:16:26.000Z
+published: 2026-11-24T05:16:26.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Zionsburg.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 51.6614,5.2957
-geo_note: approximate (OSM park named Zionsburg in Vught; the text gives only the
-  estate's name and town)
+geo_note: approximate (OSM park named Zionsburg in Vught; the text gives only the estate's name and town)
 geo_source: OSM way 677861162
 icon: book
 image: Attachments/Places/Zionsburg.svg
 location:
   - 51.6614
   - 5.2957
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Netherlands]]"
 ---
 
@@ -38,6 +38,7 @@ Country estate in Vught, North Brabant, in the south of the [[Netherlands]]. In 
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | The abducted boy wakes in a whitewashed room and is toasted as "heir" on the lawn of the Marggraff estate. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zmpy593d4vv1gfw52sr5g)
 
 > “Welcome to my castle!” he roared. “Welcome to Zionsburg!” His name was Ewald Marggraff, the brother of the woman who had kidnapped me.

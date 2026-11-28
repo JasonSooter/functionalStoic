@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Australian National University
-created: 2026-11-21
-modified: 2026-11-22T23:18:24.792Z
-published: 2026-11-22T23:18:24.792Z
 aliases:
   - ANU
+title: Australian National University
+created: 2026-11-21
+modified: 2026-11-22T23:18:25.000Z
+published: 2026-11-22T23:18:25.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Australian National University.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -14,15 +19,11 @@ color: purple
 coordinates: -35.2778,149.1205
 geo_source: Wikipedia (en) Australian National University
 icon: book
-image: Attachments/Places/Australian National University.svg
 location:
   - -35.2778
   - 149.1205
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Australia]]"
+image: Attachments/Places/Australian National University.svg
 ---
 
 # Australian National University
@@ -30,11 +31,12 @@ within: "[[Australia]]"
 University in Canberra, [[Australia]]. In _A Short History of Nearly Everything_ Bryson visits a geochemist here who keeps a rock that may hold the earliest trace of life, and sees the SHRIMP machine that dates the oldest rocks.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Victoria Bennett shows Bryson a 3.85-billion-year-old rock from Greenland and the SHRIMP machine that dates zircons. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-35.2778&mlon=149.1205#map=16/-35.2778/149.1205) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-35.2778,149.1205)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-35.2778\&mlon=149.1205#map=16/-35.2778/149.1205) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-35.2778,149.1205)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

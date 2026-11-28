@@ -2,8 +2,13 @@
 publish: true
 title: University of Missouri
 created: 2016-08-31
-modified: 2026-11-25T23:13:59.405Z
-published: 2026-11-25T23:13:59.405Z
+modified: 2026-11-25T23:13:59.000Z
+published: 2026-11-25T23:13:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/University of Missouri.svg
 aliases: []
 books:
   - An Illustrated Celebration of Trailblazing Women in Science
@@ -18,10 +23,6 @@ image: Attachments/Places/University of Missouri.svg
 location:
   - 38.9453
   - -92.3288
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Columbia, Missouri]]"
 ---
 
@@ -30,18 +31,20 @@ within: "[[Columbia, Missouri]]"
 University in Columbia, Missouri. It is the world of _Stoner_, where a farm boy becomes a lifelong English teacher, and a sketch of 1930s barriers for women scientists in a Brain Pickings piece on Barbara McClintock.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | An Illustrated Celebration of Trailblazing Women in Science | Maria Popova | subject | Quoting Ignotofsky, the piece recounts Barbara McClintock being seen as bold and unladylike at the University of Missouri |
 | Stoner | John Williams | setting | The campus Stoner enters as a farm boy in 1910 and never leaves: a Shakespeare sonnet, the library stacks, a doctorate and an instructorship. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=38.9453&mlon=-92.3288#map=16/38.9453/-92.3288) · [Google Maps](https://www.google.com/maps/search/?api=1&query=38.9453,-92.3288)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=38.9453\&mlon=-92.3288#map=16/38.9453/-92.3288) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=38.9453,-92.3288)
 
 ## Sub-places
 
 - [[Jesse Hall]]
 
 ## An Illustrated Celebration of Trailblazing Women in Science — Maria Popova (2016)
+
 Source: [Original](https://www.brainpickings.org/2016/07/28/women-in-science-rachel-ignotofsky/) · [Readwise highlight](https://read.readwise.io/read/01m5jx89bmwqkwxdkqst5tk2g5)
 
 > That was the attitude in the 1930s, anyway; when Barbara McClintock wore slacks at the University of Missouri, it was considered scandalous.
@@ -51,6 +54,7 @@ Source: [Original](https://www.brainpickings.org/2016/07/28/women-in-science-rac
 - **Why it matters:** The university stands for institutional sexism in science and is the place that prompted McClintock's career-defining departure.
 
 ## Stoner — John Williams (1965)
+
 Source: [Original](https://www.nyrb.com/products/stoner) · [Readwise highlight](https://read.readwise.io/read/01m8afp77jc1vejgbcs9zdtj9b)
 
 > The red brick buildings stretched upward from a broad field of green that was broken by stone walks and small patches of garden.

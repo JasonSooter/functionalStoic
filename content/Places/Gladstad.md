@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Gladstad
-created: 2026-11-14
-modified: 2026-11-22T17:18:12.205Z
-published: 2026-11-22T17:18:12.205Z
 aliases:
   - Gladstad, Vega
+title: Gladstad
+created: 2026-11-14
+modified: 2026-11-22T17:18:12.000Z
+published: 2026-11-22T17:18:12.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Gladstad.svg
 books:
   - "[[The Place of Tides]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 65.6768
   - 11.9622
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vega (Norway)]]"
 image: Attachments/Places/Gladstad.svg
 ---

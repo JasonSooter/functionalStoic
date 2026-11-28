@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Rotes Rathaus
-created: 2026-11-17
-modified: 2026-11-24T20:21:43.699Z
-published: 2026-11-24T20:21:43.699Z
 aliases:
   - Red Town Hall
   - Berlin City Hall
+title: Rotes Rathaus
+created: 2026-11-17
+modified: 2026-11-24T20:21:44.000Z
+published: 2026-11-24T20:21:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Rotes Rathaus.svg
 books:
   - The Boys in the Boat
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.5183
   - 13.4085
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Rotes Rathaus.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Rotes Rathaus.svg
 Berlin's red-brick city hall in Mitte, near Alexanderplatz. In _The Boys in the Boat_ Avery Brundage accepts the keys to the city here on the American team's arrival in July 1936.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | Brundage takes the keys to Berlin and praises Germany's "true Olympic spirit" while the exhausted boys look on. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5183&mlon=13.4085#map=17/52.5183/13.4085) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.5183,13.4085)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5183\&mlon=13.4085#map=17/52.5183/13.4085) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.5183,13.4085)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m87k3kq1xrnmg669qzj4ngys)
 
 > Avery Brundage accepted the keys to the city and made a brief speech.

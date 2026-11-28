@@ -1,28 +1,28 @@
 ---
 publish: true
-title: Nottingham
-created: 2026-11-21
-modified: 2026-11-26T14:20:58.460Z
-published: 2026-11-26T14:20:58.460Z
 aliases:
   - Sturmey-Archer factory
+title: Nottingham
+created: 2026-11-21
+modified: 2026-11-26T14:20:58.000Z
+published: 2026-11-26T14:20:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Nottingham.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 52.96,-1.15
-geo_note: approximate (city; the book does not say where the Sturmey-Archer factory
-  stood)
+geo_note: approximate (city; the book does not say where the Sturmey-Archer factory stood)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 52.96
   - -1.15
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 image: Attachments/Places/Nottingham.svg
 ---
@@ -32,11 +32,13 @@ image: Attachments/Places/Nottingham.svg
 City in the East Midlands of England, long home to the hub-gear maker Sturmey-Archer. In 2000 Andrew Ritchie drove to its closing factory at midnight to buy the hubs that kept Brompton alive.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | turning point | Andrew Ritchie's midnight dash to the Sturmey-Archer factory car park to buy 1,000 hubs before it shut down. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c392c3fpg9vszppff4m2tv)
 
 > Andrew Ritchie found himself in a car park in Nottingham with a van and a cheque book, on a late-night mission to save the company by buying slightly more than a thousand bicycle wheel hubs from the doors of a factory a few hours before it was going to shut down.

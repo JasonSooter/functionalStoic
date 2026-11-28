@@ -2,8 +2,13 @@
 publish: true
 title: Marias Pass
 created: 2026-11-21
-modified: 2026-11-26T08:18:08.315Z
-published: 2026-11-26T08:18:08.315Z
+modified: 2026-11-26T08:18:08.000Z
+published: 2026-11-26T08:18:08.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Marias Pass.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Marias Pass.svg
 location:
   - 48.3183
   - -113.3552
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -35,6 +36,7 @@ Low pass over the Continental Divide at the southern edge of Glacier National Pa
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Past Marias Pass the sky clears and the trail through Lewis and Clark Forest runs easy: a 24-mile day and "all downhill to Lincoln". |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berm3j65t92tj2hgn9g450)
 
 > Marias Pass had been the turning point, and I felt sure now that it would be all downhill to Lincoln.

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Plataea
-created: 2026-11-21
-modified: 2026-11-25T23:16:45.422Z
-published: 2026-11-25T23:16:45.422Z
 aliases:
   - Plataia
   - Plataiai
+title: Plataea
+created: 2026-11-21
+modified: 2026-11-25T23:16:45.000Z
+published: 2026-11-25T23:16:45.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Plataea.svg
 books:
   - Gates of Fire
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 38.22
   - 23.2739
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 image: Attachments/Places/Plataea.svg
 ---

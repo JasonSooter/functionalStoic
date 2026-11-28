@@ -2,14 +2,14 @@
 publish: true
 title: New York
 created: 2024-10-31T23:12:38.665Z
-modified: 2026-11-13T06:59:26.102Z
-published: 2026-11-13T06:59:26.102Z
+modified: 2026-11-13T07:00:36.879Z
+published: 2026-11-13T07:00:36.879Z
 tags:
   - places
   - source/ai/claude
   - place/literary
 date created: 2024-11-01T00:12:38+01:00
-date modified: 2026-08-16T12:55:06+02:00
+date modified: 2026-11-13T08:00:36+01:00
 linter-yaml-title-alias: New York
 categories:
   - "[[Places]]"
@@ -119,19 +119,21 @@ New York is a US state in the Northeast. It groups the places below that come up
 
 ## Erie Canal Trail
 
+### Niskayuna Rail Station
+
 Train Station Along the way:
 
 - https://mohawktowpath.stqry.app/story/93433
 - ![[Attachments/Travel/Niskayuna Rail Station Sign.jpg]]
 - ![[Attachments/Travel/Niskayuna Rail Station.jpg]]
 
-Utica
+### Utica
 
 - Munson Art Museum
 - Thomas Cole, The Voyage of Life
   - https://youtu.be/Mk-hLFKSCgA?si=WmedbuQi8Zinajm7
 
-## Learning Manhattan: the city as a hand
+## Learning Manhattan: the City as a Hand
 
 > [!quote] Tom Hanks, "Go See Costas," in _Uncommon Type_ (2017)
 > Look. New York, New York, is a simple city to learn. It is shaped like your hand. The numbered avenues are long and run from your fingertips to your wrist. The numbered streets run across the palm. Broadway is the lifeline and curves the length around. The two middle fingers are the Central Park.

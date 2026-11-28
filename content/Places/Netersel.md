@@ -2,8 +2,13 @@
 publish: true
 title: Netersel
 created: 2026-11-17
-modified: 2026-11-24T05:16:39.980Z
-published: 2026-11-24T05:16:39.980Z
+modified: 2026-11-24T05:16:40.000Z
+published: 2026-11-24T05:16:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Netersel.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -17,10 +22,6 @@ image: Attachments/Places/Netersel.svg
 location:
   - 51.4043
   - 5.208
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Netherlands]]"
 ---
 
@@ -35,6 +36,7 @@ Village in the Kempen of North Brabant, part of Bladel, in the south of the [[Ne
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | A run-down farm that was to become a mansion: Frans's hideout from 1961, the scene of the family's rows, and Mimousse's funeral in 1979. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zmth3phc8zetsrh5xhfck)
 
 > He and Mimousse left for Netersel, a parish in southern Brabant where he’d been in 1945 on his way to Belgium.

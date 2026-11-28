@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Hebgen Lake
-created: 2026-11-21
-modified: 2026-11-22T14:18:02.685Z
-published: 2026-11-22T14:18:02.685Z
 aliases:
   - Rock Creek Campground
+title: Hebgen Lake
+created: 2026-11-21
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hebgen Lake.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 44.7822
   - -111.2336
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 image: Attachments/Places/Hebgen Lake.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Hebgen Lake.svg
 Reservoir in south-west [[Montana]], just outside Yellowstone. In _A Short History of Nearly Everything_ it is the scene of the 1959 earthquake that buried campers under a fallen mountainside.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | A magnitude 7.5 quake in August 1959 brings down a mountainside and buries part of a campground, killing 28. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.7822&mlon=-111.2336#map=16/44.7822/-111.2336) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.7822,-111.2336)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.7822\&mlon=-111.2336#map=16/44.7822/-111.2336) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.7822,-111.2336)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

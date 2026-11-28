@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Berlin Hauptbahnhof
-created: 2026-03-03
-modified: 2026-11-24T20:17:04.203Z
-published: 2026-11-24T20:17:04.203Z
 aliases:
   - Berlin Hbf
   - Lehrter Bahnhof
   - Lehrter Station
+title: Berlin Hauptbahnhof
+created: 2026-03-03
+modified: 2026-11-24T20:17:04.000Z
+published: 2026-11-24T20:17:04.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Berlin Hauptbahnhof.svg
 books:
   - Is European Sleeper's new "Comfort standard" Class worth the upgrade ?
   - The Boys in the Boat
@@ -20,10 +25,6 @@ image: Attachments/Places/Berlin Hauptbahnhof.svg
 location:
   - 52.525
   - 13.3694
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 ---
 
@@ -38,9 +39,10 @@ Berlin's main railway station, north of the government quarter in [[Berlin]], bu
 | Is European Sleeper's new "Comfort standard" Class worth the upgrade ? | Simply Railway | journey waypoint | Morning arrival of the night train from Amsterdam. |
 | The Boys in the Boat | Daniel James Brown | journey waypoint | Thousands of Berliners pack Lehrter Station to gawk at the American team, past a locomotive emblazoned with swastikas. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.525&mlon=13.3694#map=16/52.525/13.3694) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.525,13.3694)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.525\&mlon=13.3694#map=16/52.525/13.3694) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.525,13.3694)
 
 ## Is European Sleeper's new "Comfort standard" Class worth the upgrade ? — Simply Railway (2026)
+
 Source: [Original](https://www.youtube.com/watch?v=-4T9QRiO8Js) · [Readwise highlight](https://read.readwise.io/read/01m5c3psaec6zxkph8mjyrs059)
 
 > Arrival with a tiny delay in Berlin Hbf, but nothing serious!
@@ -50,6 +52,7 @@ Source: [Original](https://www.youtube.com/watch?v=-4T9QRiO8Js) · [Readwise hig
 - **Why it matters:** The destination of the journey from [[Amsterdam Centraal]].
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m87k3j9a5a9efdja9gxsghve)
 
 > When they arrived in the city’s palatial old Lehrter Station, just north of the Tiergarten, that afternoon, they were stunned by the reception that greeted them.

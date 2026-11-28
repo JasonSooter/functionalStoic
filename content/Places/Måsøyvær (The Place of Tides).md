@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Måsøyvær (The Place of Tides)
-created: 2026-11-14
-modified: 2026-11-22T17:16:54.114Z
-published: 2026-11-22T17:16:54.114Z
 aliases:
   - Måsøy
   - Måsøya
+title: Måsøyvær (The Place of Tides)
+created: 2026-11-14
+modified: 2026-11-22T17:16:54.000Z
+published: 2026-11-22T17:16:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Måsøyvær (The Place of Tides).svg
 books:
   - "[[The Place of Tides]]"
 categories:
@@ -14,19 +19,13 @@ categories:
 color: gray
 confidence: best-guess
 coordinates: 65.707,11.846
-geo_note: "best-guess: the book places Måsøyvær a little west of Vega but no mapped\
-  \ island near Vega carries the name (Nominatim lists Måsøya only elsewhere in Nordland);\
-  \ pinned at the Vega Archipelago's representative point"
+geo_note: "best-guess: the book places Måsøyvær a little west of Vega but no mapped island near Vega carries the name (Nominatim lists Måsøya only elsewhere in Nordland); pinned at the Vega Archipelago's representative point"
 geo_source: Wikipedia (en)
 icon: book
 image: Attachments/Places/Måsøyvær (The Place of Tides).svg
 location:
   - 65.707
   - 11.846
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vega Archipelago]]"
 ---
 

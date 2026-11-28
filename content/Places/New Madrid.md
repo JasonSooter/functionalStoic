@@ -1,11 +1,16 @@
 ---
 publish: true
-title: New Madrid
-created: 2026-11-21
-modified: 2026-11-22T14:19:57.101Z
-published: 2026-11-22T14:19:57.101Z
 aliases:
   - New Madrid, Missouri
+title: New Madrid
+created: 2026-11-21
+modified: 2026-11-22T14:19:57.000Z
+published: 2026-11-22T14:19:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/New Madrid.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 36.5878
   - -89.5506
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Missouri]]"
 image: Attachments/Places/New Madrid.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/New Madrid.svg
 Town on the Mississippi in south-east [[Missouri]], USA. In _A Short History of Nearly Everything_ it names the great intraplate earthquakes of 1811–12.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Three huge quakes in the winter of 1811–12 roll the ground in waves; Bryson's example of quakes far from plate edges. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=36.5878&mlon=-89.5506#map=16/36.5878/-89.5506) · [Google Maps](https://www.google.com/maps/search/?api=1&query=36.5878,-89.5506)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=36.5878\&mlon=-89.5506#map=16/36.5878/-89.5506) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=36.5878,-89.5506)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

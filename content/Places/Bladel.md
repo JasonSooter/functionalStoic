@@ -2,8 +2,13 @@
 publish: true
 title: Bladel
 created: 2026-11-17
-modified: 2026-11-24T05:17:16.068Z
-published: 2026-11-24T05:17:16.068Z
+modified: 2026-11-24T05:17:16.000Z
+published: 2026-11-24T05:17:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bladel.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -17,10 +22,6 @@ image: Attachments/Places/Bladel.svg
 location:
   - 51.3667
   - 5.2167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Netherlands]]"
 ---
 
@@ -35,6 +36,7 @@ Small town in the Kempen of North Brabant, in the south of the [[Netherlands]]. 
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Frans's last home, where he dies alone among empty bottles with German TV blaring, and where his son finds Andrea's letters. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zn4se71g4btzxyj83n2ys)
 
 > When my father finally died, on the morning of January 9, 1990, at home in Bladel, hardly anyone cared. He didn’t want anyone to care.

@@ -2,8 +2,13 @@
 publish: true
 title: Tring
 created: 2026-11-21
-modified: 2026-11-23T05:22:40.208Z
-published: 2026-11-23T05:22:40.208Z
+modified: 2026-11-23T05:22:40.000Z
+published: 2026-11-23T05:22:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Tring.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 51.7962
   - -0.6592
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Hertfordshire]]"
 image: Attachments/Places/Tring.svg
 ---
@@ -29,13 +30,15 @@ image: Attachments/Places/Tring.svg
 Market town in [[Hertfordshire]], England. In _A Short History of Nearly Everything_ it is the home of Walter Rothschild, whose collectors sent millions of specimens back to his estate there.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Rothschild's hundreds of collectors ship specimens to his estate here, where he and his assistants log over two million of them. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.7962&mlon=-0.6592#map=14/51.7962/-0.6592) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.7962,-0.6592)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.7962\&mlon=-0.6592#map=14/51.7962/-0.6592) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.7962,-0.6592)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m83dbjr6sr13nvme78b21sdd)
 
 > He lived his entire life in the nursery wing of his home at Tring, in Buckinghamshire, using the furniture of his childhood

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Bottaccione Gorge
-created: 2026-11-21
-modified: 2026-11-22T05:27:18.806Z
-published: 2026-11-22T05:27:18.806Z
 aliases:
   - Gola del Bottaccione
+title: Bottaccione Gorge
+created: 2026-11-21
+modified: 2026-11-22T05:27:19.000Z
+published: 2026-11-22T05:27:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bottaccione Gorge.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 43.3611
   - 12.5815
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Umbria]]"
 image: Attachments/Places/Bottaccione Gorge.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Bottaccione Gorge.svg
 A limestone gorge just outside Gubbio in [[Umbria]], Italy. In _A Short History of Nearly Everything_ Walter Alvarez finds the clay layer there that leads to the impact theory of the dinosaurs' end.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Walter Alvarez wonders about a thin band of clay between Cretaceous and Tertiary limestone: the KT boundary. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.3611&mlon=12.5815#map=16/43.3611/12.5815) · [Google Maps](https://www.google.com/maps/search/?api=1&query=43.3611,12.5815)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.3611\&mlon=12.5815#map=16/43.3611/12.5815) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=43.3611,12.5815)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

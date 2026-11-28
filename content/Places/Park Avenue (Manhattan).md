@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Park Avenue
-created: 2026-11-15
-modified: 2026-11-23T11:24:23.073Z
-published: 2026-11-23T11:24:23.073Z
 aliases:
   - Park Avenue
+title: Park Avenue
+created: 2026-11-15
+modified: 2026-11-23T11:24:23.000Z
+published: 2026-11-23T11:24:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Park Avenue (Manhattan).svg
 books:
   - Happy City
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 40.7786
   - -73.9584
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Manhattan]]"
 image: Attachments/Places/Park Avenue (Manhattan).svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Park Avenue (Manhattan).svg
 Broad north–south avenue in [[Manhattan]] with a planted median. In _Happy City_ it is the monument to cars taking over the city, and the street New Yorkers briefly took back during the 2008 Summer Streets.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | Named for a real park, turned highway; in 2008 Summer Streets residents set lawn chairs on its median. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7786&mlon=-73.9584#map=15/40.7786/-73.9584) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.7786,-73.9584)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7786\&mlon=-73.9584#map=15/40.7786/-73.9584) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.7786,-73.9584)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m841xvw8fpbkj4mctakecq5t)
 
 > The idea had its greatest test on three sunny Saturdays in the summer of 2008, when New York City’s Department of Transportation erected barriers so that people on foot, bikes, and Rollerblades could claim several major thoroughfares, including Park Avenue.

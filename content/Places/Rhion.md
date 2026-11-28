@@ -1,15 +1,20 @@
 ---
 publish: true
-title: Rhion
-created: 2026-11-21
-modified: 2026-11-25T14:13:21.658Z
-published: 2026-11-25T14:13:21.658Z
 aliases:
   - Rio
   - Antirhion
   - Rio–Antirrio strait
   - The Ovens
   - Akanathus
+title: Rhion
+created: 2026-11-21
+modified: 2026-11-25T14:13:22.000Z
+published: 2026-11-25T14:13:22.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Rhion.svg
 books:
   - Gates of Fire
 categories:
@@ -23,10 +28,6 @@ image: Attachments/Places/Rhion.svg
 location:
   - 38.3014
   - 21.7819
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 ---
 
@@ -35,11 +36,13 @@ within: "[[Greece]]"
 Port on the narrow strait at the mouth of the Gulf of Corinth, facing Antirhion on the northern shore. In _Gates of Fire_ Alexandros and Xeones are cast adrift in the strait, then watch Leonidas's army win the battle below Antirhion's walls.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Gates of Fire | Steven Pressfield | setting | The boys are abandoned in the strait, then see their first battle on the plain below Antirhion's citadel. |
 
 ## Gates of Fire — Steven Pressfield (1998)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/133742/gates-of-fire-by-steven-pressfield/) · [Readwise highlight](https://read.readwise.io/read/01m896j2np5a9nf3e433wzfzp8)
 
 > The twin ports of Rhion and Antirhion commanded the western approach to the Gulf of Corinth. This avenue threatened the Peloponnese and all of central Greece.

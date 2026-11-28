@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Madisi Secondary School
-created: 2026-11-24
-modified: 2026-11-27T11:20:05.194Z
-published: 2026-11-27T11:20:05.194Z
 aliases:
   - Madisi
+title: Madisi Secondary School
+created: 2026-11-24
+modified: 2026-11-27T11:20:05.000Z
+published: 2026-11-27T11:20:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Madisi Secondary School.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -13.4112
   - 33.6048
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Malawi]]"
 image: Attachments/Places/Madisi Secondary School.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Madisi Secondary School.svg
 Public boarding school in Madisi, off the M1 highway in Malawi's Dowa District. In _The Boy Who Harnessed the Wind_ it is where William Kamkwamba goes back to school after five years out.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | turning point | After the windmill makes the news, William returns to school here: real roofs and desks, but expired chemicals and teasing. |
 
 ## The Boy Who Harnessed the Wind — William Kamkwamba and Bryan Mealer (2009)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/314792/the-boy-who-harnessed-the-wind-by-william-kamkwamba-and-bryan-mealer/9780593866894) · [Readwise highlight](https://read.readwise.io/read/01m8ebd9gnwcp6rye5e6zh095q)
 
 > The classrooms in Madisi had solid roofs that didn’t leak and smooth concrete floors that didn’t have holes.

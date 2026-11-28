@@ -1,15 +1,19 @@
 ---
 publish: true
-title: Gråbrødretorv
-created: 2025-04-13
-modified: 2026-11-23T11:19:37.682Z
-published: 2026-11-23T11:19:37.682Z
 aliases:
   - Gråbrødre Torv
   - Grey Brothers Square
+title: Gråbrødretorv
+created: 2025-04-13
+modified: 2026-11-23T11:19:38.000Z
+published: 2026-11-23T11:19:38.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Gråbrødretorv.svg
 books:
   - "[[The Little Book of Hygge - The Danish Way to Live Well]]"
-  - Happy City
 categories:
   - "[[Places]]"
 color: purple
@@ -19,10 +23,6 @@ icon: book
 location:
   - 55.6797
   - 12.5758
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Copenhagen]]"
 image: Attachments/Places/Gråbrødretorv.svg
 ---
@@ -38,9 +38,10 @@ Old square in central Copenhagen named after a Franciscan friary. In _The Little
 | [[The Little Book of Hygge - The Danish Way to Live Well\|The Little Book of Hygge: The Danish Way to Live Well]] | Meik Wiking | subject | A hygge-safari stop: old houses, smørrebrød by the fire at Peder Oxe, and a hairdresser with a fireplace and a bulldog. |
 | Happy City | Charles Montgomery | turning point | Cars cleared in 1968; a café's few outdoor tables start Copenhagen's outdoor café culture. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6797&mlon=12.5758#map=16/55.6797/12.5758) · [Google Maps](https://www.google.com/maps/search/?api=1&query=55.6797,12.5758)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6797\&mlon=12.5758#map=16/55.6797/12.5758) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=55.6797,12.5758)
 
 ## The Little Book of Hygge: The Danish Way to Live Well — Meik Wiking (2016)
+
 Source: [[The Little Book of Hygge - The Danish Way to Live Well]] · [Original](https://openlibrary.org/works/OL19352003W) · [Readwise highlight](https://read.readwise.io/read/01jrdfhp3rj7qwn04kyd6xxgj2)
 
 > Being surrounded by the old houses here will transport you back centuries.
@@ -50,6 +51,7 @@ Source: [[The Little Book of Hygge - The Danish Way to Live Well]] · [Original]
 - **Why it matters:** The most detailed of the safari entries, it shows hygge as a matter of old buildings, fire and food.
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m841xar03124zdj7vsf5cqhj)
 
 > In 1968, parked cars were cleared out of Gråbrødretorv, or Grey Monk’s Square, a small plaza dominated by a large shade tree near the Strøget.

@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Bantam
-created: 2026-11-22
-modified: 2026-11-27T12:27:21.800Z
-published: 2026-11-27T12:27:21.800Z
 aliases:
   - Banten
   - Old Banten
   - Banten Lama
+title: Bantam
+created: 2026-11-22
+modified: 2026-11-27T12:27:22.000Z
+published: 2026-11-27T12:27:22.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bantam.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,10 +25,6 @@ icon: book
 location:
   - -6.0425
   - 106.1608
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 image: Attachments/Places/Bantam.svg
 ---

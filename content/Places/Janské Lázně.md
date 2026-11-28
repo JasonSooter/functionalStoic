@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Janské Lázně
-created: 2026-11-17
-modified: 2026-11-23T23:19:23.454Z
-published: 2026-11-23T23:19:23.454Z
 aliases:
   - Johannisbad
+title: Janské Lázně
+created: 2026-11-17
+modified: 2026-11-23T23:19:23.000Z
+published: 2026-11-23T23:19:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Janské Lázně.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 50.6292
   - 15.7786
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Czech Republic]]"
 image: Attachments/Places/Janské Lázně.svg
 ---
@@ -36,6 +37,7 @@ Spa town in the Krkonoše mountains of the [[Czech Republic]], the German-speaki
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | Jimmy's polio cure in a Sudeten spa, where he joins a Nazi-style gym club and defies the Old Boss when the Nazi anthem plays. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85b06jz28sddx7353mjs3rc)
 
 > Two weeks later, Omi and Jimmy moved into a suite at the Johannisbad spa.

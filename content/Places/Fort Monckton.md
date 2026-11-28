@@ -2,8 +2,13 @@
 publish: true
 title: Fort Monckton
 created: 2026-11-15
-modified: 2026-11-21T23:15:16.543Z
-published: 2026-11-21T23:15:16.543Z
+modified: 2026-11-21T23:15:17.000Z
+published: 2026-11-21T23:15:17.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Fort Monckton.svg
 aliases: []
 books:
   - The Spy and the Traitor
@@ -17,10 +22,6 @@ image: Attachments/Places/Fort Monckton.svg
 location:
   - 50.7768
   - -1.1334
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 ---
 
@@ -34,7 +35,7 @@ Napoleonic-era fort near Gosport, across the harbour from Portsmouth in [[Englan
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | turning point | MI6's chiefs decide here to run Gordievsky; years later his family is flown here to rejoin him. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=50.7768&mlon=-1.1334#map=16/50.7768/-1.1334) · [Google Maps](https://www.google.com/maps/search/?api=1&query=50.7768,-1.1334)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=50.7768\&mlon=-1.1334#map=16/50.7768/-1.1334) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=50.7768,-1.1334)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
 

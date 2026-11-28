@@ -2,26 +2,26 @@
 publish: true
 title: Asheville
 created: 2016-07-11
-modified: 2026-11-23T14:20:20.361Z
-published: 2026-11-23T14:20:20.361Z
+modified: 2026-11-23T14:20:20.000Z
+published: 2026-11-23T14:20:20.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Asheville.svg
 aliases: []
 books:
   - "[[Where We Go When Everything Breaks - Placemaking Lessons From Asheville’s Recovery]]"
   - Our First Year of Early Retirement
-  - Happy City
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 35.5956,-82.5519
 geo_source: Wikipedia (en)
-icon: book
+icon: newspaper
 location:
   - 35.5956
   - -82.5519
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[North Carolina]]"
 image: Attachments/Places/Asheville.svg
 ---
@@ -38,9 +38,10 @@ City in western [[North Carolina]], the case study in a Project for Public Space
 | Our First Year of Early Retirement | freedomwithbruno.com | journey waypoint | Where the couple settled after a year on the road, with a 3-month lease and house hunting. |
 | Happy City | Charles Montgomery | subject | Per acre, a rescued downtown JCPenney building paid the city more than seven times the tax of the edge-of-town Walmart. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.5956&mlon=-82.5519#map=16/35.5956/-82.5519) · [Google Maps](https://www.google.com/maps/search/?api=1&query=35.5956,-82.5519)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.5956\&mlon=-82.5519#map=16/35.5956/-82.5519) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=35.5956,-82.5519)
 
 ## Where We Go When Everything Breaks: Placemaking Lessons from Asheville’s Recovery — Project for Public Spaces (2025)
+
 Source: [[Where We Go When Everything Breaks - Placemaking Lessons From Asheville’s Recovery]] · [Original](https://www.pps.org/article/where-we-go-when-everything-breaks-placemaking-lessons-from-ashevilles-recovery) · [Readwise highlight](https://read.readwise.io/read/01m5e2yvz0523wdxgv2y5ank71)
 
 > In Asheville, North Carolina, the storm exposed a simple truth: the city’s design ultimately shapes its resilience and response capabilities.
@@ -50,6 +51,7 @@ Source: [[Where We Go When Everything Breaks - Placemaking Lessons From Ashevill
 - **Why it matters:** The whole argument about placemaking and social infrastructure is drawn from Asheville's recovery.
 
 ## Our First Year of Early Retirement — freedomwithbruno.com (2022)
+
 Source: [Original](http://freedomwithbruno.com/first-year-early-retirement/) · [Readwise highlight](https://read.readwise.io/read/01m5jkz9r2x1332n52sakqttxw)
 
 > After living in Costa Rica for five months, we’ve now returned to the US and have chosen the city of Asheville, North Carolina as a place to put down some roots for a bit.
@@ -59,6 +61,7 @@ Source: [Original](http://freedomwithbruno.com/first-year-early-retirement/) · 
 - **Why it matters:** Asheville is the end point of the year-long journey and where they begin settling.
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84c89h1fcnwqk1h5j1jzczx)
 
 > Asheville is, in many ways, a typical midsize American city, which is to say that its downtown was virtually abandoned in the second half of the twentieth century.

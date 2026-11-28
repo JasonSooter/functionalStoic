@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mathildewick Cove
-created: 2026-11-17
-modified: 2026-11-23T23:11:58.556Z
-published: 2026-11-23T23:11:58.556Z
 aliases:
   - Knert-Mathilde
   - Mathildewick
+title: Mathildewick Cove
+created: 2026-11-17
+modified: 2026-11-23T23:11:59.000Z
+published: 2026-11-23T23:11:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mathildewick Cove.svg
 books:
   - Adventures with Waffles
 categories:
@@ -14,17 +19,12 @@ categories:
 color: gray
 confidence: best-guess
 coordinates: 62.1007,5.5579
-geo_note: "best-guess: fictional cove; reference works call it a fictional western-Norway\
-  \ village in a Sunnmøre fjord landscape, so pinned at Fiskå, the author's home village"
+geo_note: "best-guess: fictional cove; reference works call it a fictional western-Norway village in a Sunnmøre fjord landscape, so pinned at Fiskå, the author's home village"
 geo_source: Wikipedia (en), Fiskåbygd
 icon: book
 location:
   - 62.1007
   - 5.5579
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Fiskå]]"
 image: Attachments/Places/Mathildewick Cove.svg
 ---
@@ -44,6 +44,7 @@ A fictional three-house bay on a western Norwegian fjord, pinned here at Fiskå 
 _None yet._
 
 ## Adventures with Waffles — Maria Parr (2005)
+
 Source: [Original](https://penguinrandomhouse.com/books/249479/adventures-with-waffles-by-maria-parr-illustrated-by-kate-forrester/9781536203660) · [Readwise highlight](https://read.readwise.io/read/01m850peqcedwc94ety2ex68hw)
 
 > Grandpa says Mathildewick Cove is a kingdom.

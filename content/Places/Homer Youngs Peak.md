@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Homer Youngs Peak
-created: 2026-11-21
-modified: 2026-11-26T08:18:48.896Z
-published: 2026-11-26T08:18:48.896Z
 aliases:
   - Homer Young's Peak
+title: Homer Youngs Peak
+created: 2026-11-21
+modified: 2026-11-26T08:18:49.000Z
+published: 2026-11-26T08:18:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Homer Youngs Peak.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Homer Youngs Peak.svg
 location:
   - 45.3113
   - -113.6773
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -36,6 +37,7 @@ Peak on the Continental Divide in the Beaverhead Mountains on the Montana–Idah
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Tim's narrow escape: a rockslide on the scree, a gashed calf, and a night on the summit talking about betrayal by the mountain. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bes4sanpkesawn9j4vewer)
 
 > Only a few yards beyond the point from which I'd witnessed Tim's fall, the summit of Homer Young's Peak came into full view.

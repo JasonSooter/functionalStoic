@@ -2,8 +2,13 @@
 publish: true
 title: Longs Peak
 created: 2026-11-21
-modified: 2026-11-26T11:16:35.116Z
-published: 2026-11-26T11:16:35.116Z
+modified: 2026-11-26T11:16:35.000Z
+published: 2026-11-26T11:16:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Longs Peak.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Longs Peak.svg
 location:
   - 40.255
   - -105.6151
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rocky Mountain National Park]]"
 ---
 
@@ -35,6 +36,7 @@ Fourteener in Rocky Mountain National Park, Colorado. Eric Ryback's first solo s
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | setting | First solo summit: an easy climb, a windy top and a lunch with a chipmunk. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2bd0psdpkzrajg3e4b3m)
 
 > A brisk wind greeted me as I reached the summit of the mountain and stood panting and exhilarated, looking out over the domain of Longs Peak — Storm Peak, Pagoda Mountain, Mount Lady Washington, all of the slopes I knew so well from my weekend hikes during the previous school year in Denver.

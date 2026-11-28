@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Daffodil-Yellow Villa
-created: 2026-10-07
-modified: 2026-11-27T23:13:53.883Z
-published: 2026-11-27T23:13:53.883Z
 aliases:
   - Kontokali
+title: Daffodil-Yellow Villa
+created: 2026-10-07
+modified: 2026-11-27T23:13:54.000Z
+published: 2026-11-27T23:13:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Daffodil-Yellow Villa.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 39.6446
   - 19.8531
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Daffodil-Yellow Villa.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Daffodil-Yellow Villa.svg
 The Durrells' second house on [[Corfu]], a Venetian mansion at Kontokali, north of [[Corfu Town]]. It is the setting of the whole second part of _My Family and Other Animals_, from the arrival of Larry's guests to the fire that ends their stay.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[My Family and Other Animals]] | Gerald Durrell | setting | A decaying Venetian mansion facing Albania: tortoise hills, a scorpion wall, a jetty, Larry's guests and a fire |
 
 ## My Family and Other Animals — Gerald Durrell (1956)
+
 Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomhouse.com/books/289004/my-family-and-other-animals-by-gerald-durrell/) · [Readwise highlight](https://read.readwise.io/read/01m8fa9dec3r3qzqc5g42jn12n)
 
 > The new villa was enormous, a tall, square Venetian mansion, with faded daffodil-yellow walls, green shutters, and a fox-red roof. It stood on a hill overlooking the sea, surrounded by unkempt olive groves and silent orchards of lemon and orange trees.

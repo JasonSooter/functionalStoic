@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Maple Avenue Middle School
-created: 2026-11-15
-modified: 2026-11-23T17:20:43.539Z
-published: 2026-11-23T17:20:43.539Z
 aliases:
   - Maple Avenue Middle School (Saratoga Springs)
+title: Maple Avenue Middle School
+created: 2026-11-15
+modified: 2026-11-23T17:20:44.000Z
+published: 2026-11-23T17:20:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Maple Avenue Middle School.svg
 books:
   - Happy City
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 43.1083
   - -73.7739
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New York State]]"
 image: Attachments/Places/Maple Avenue Middle School.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Maple Avenue Middle School.svg
 Middle school on Maple Avenue, north of Saratoga Springs in [[New York State]], USA. In _Happy City_ it is where a twelve-year-old's bike ride to school turned into a fight over who roads are for.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | setting | The principal confiscates Adam Kaddo Marino's bike under a district ban on biking and walking to school. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.1083&mlon=-73.7739#map=16/43.1083/-73.7739) · [Google Maps](https://www.google.com/maps/search/?api=1&query=43.1083,-73.7739)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.1083\&mlon=-73.7739#map=16/43.1083/-73.7739) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=43.1083,-73.7739)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84ph2nf838ca49j5emknhz4)
 
 > Maple Avenue Middle School is a gigantic amalgamated institution plunked down north of town on its namesake avenue, which looks more like a rural highway than an urban boulevard.

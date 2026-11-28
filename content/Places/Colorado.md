@@ -2,18 +2,18 @@
 publish: true
 title: Colorado
 created: 2026-10-20T10:42:18.000Z
-modified: 2026-11-26T11:18:43.951Z
-published: 2026-11-26T11:18:43.951Z
+modified: 2026-11-26T11:18:44.000Z
+published: 2026-11-26T11:18:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Colorado

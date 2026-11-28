@@ -1,20 +1,20 @@
 ---
 publish: true
-title: Meriden, Connecticut
-created: 2026-11-26T23:15:07.395Z
-modified: 2026-11-26T23:15:07.395Z
-published: 2026-11-26T23:15:07.395Z
 aliases:
   - Meriden
+title: Meriden, Connecticut
+created: 2026-11-26T23:15:07.000Z
+modified: 2026-11-26T23:15:07.000Z
+published: 2026-11-26T23:15:07.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Connecticut]]"
 ---
 

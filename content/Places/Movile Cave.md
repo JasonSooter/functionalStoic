@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Movile Cave
-created: 2026-11-21
-modified: 2026-11-22T23:20:50.280Z
-published: 2026-11-22T23:20:50.280Z
 aliases:
   - Peștera Movile
+title: Movile Cave
+created: 2026-11-21
+modified: 2026-11-22T23:20:50.000Z
+published: 2026-11-22T23:20:50.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Movile Cave.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 43.8257
   - 28.5606
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Romania]]"
 image: Attachments/Places/Movile Cave.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Movile Cave.svg
 Sealed cave near Mangalia on the Black Sea coast of [[Romania]]. In _A Short History of Nearly Everything_ it is the unnamed Romanian cave whose blind, colourless creatures show how whole ecosystems can go unnoticed.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Cavers in the 1980s find 33 new blind species living off microbes that feed on hydrogen sulfide. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.8257&mlon=28.5606#map=14/43.8257/28.5606) · [Google Maps](https://www.google.com/maps/search/?api=1&query=43.8257,28.5606)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=43.8257\&mlon=28.5606#map=14/43.8257/28.5606) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=43.8257,28.5606)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > In the 1980s, spelunkers entered a deep cave in Romania that had been sealed off from the outside world for a long but unknown period and found thirty-three species of insects and other small creatures

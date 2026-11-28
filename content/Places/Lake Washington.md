@@ -2,8 +2,13 @@
 publish: true
 title: Lake Washington
 created: 2026-11-17
-modified: 2026-11-24T20:17:47.007Z
-published: 2026-11-24T20:17:47.007Z
+modified: 2026-11-24T20:17:47.000Z
+published: 2026-11-24T20:17:47.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Washington.svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -18,10 +23,6 @@ image: Attachments/Places/Lake Washington.svg
 location:
   - 47.63
   - -122.26
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington (state)]]"
 ---
 
@@ -30,11 +31,12 @@ within: "[[Washington (state)]]"
 Large lake on Seattle's eastern edge, Washington. In _The Boys in the Boat_ it is the Washington crew's training water, the scene of the 1932 race against California that Coach Ulbrickson cannot forget, and of the freshmen's 1934 win over Cal.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | The crews train on its rough water and beat Cal here in 1934 and 1936; Joe's family watches from a dock near the north end. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.63&mlon=-122.26#map=11/47.63/-122.26) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.63,-122.26)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.63\&mlon=-122.26#map=11/47.63/-122.26) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.63,-122.26)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

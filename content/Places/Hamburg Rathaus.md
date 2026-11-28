@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Hamburg Rathaus
-created: 2026-11-17
-modified: 2026-11-24T20:21:43.679Z
-published: 2026-11-24T20:21:43.679Z
 aliases:
   - Hamburg City Hall
   - Hamburger Rathaus
+title: Hamburg Rathaus
+created: 2026-11-17
+modified: 2026-11-24T20:21:44.000Z
+published: 2026-11-24T20:21:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hamburg Rathaus.svg
 books:
   - The Boys in the Boat
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 53.5503
   - 9.9922
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Hamburg]]"
 image: Attachments/Places/Hamburg Rathaus.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Hamburg Rathaus.svg
 Hamburg's city hall, in the old town of [[Hamburg]]. In _The Boys in the Boat_ it is the American Olympic team's first stop in Germany, where a Nazi mayor welcomes them in July 1936.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | journey waypoint | Landed from the Manhattan, the team sits through Mayor Krogmann's long German welcome and is handed free cigars and beer. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=53.5503&mlon=9.9922#map=17/53.5503/9.9922) · [Google Maps](https://www.google.com/maps/search/?api=1&query=53.5503,9.9922)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=53.5503\&mlon=9.9922#map=17/53.5503/9.9922) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=53.5503,9.9922)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m87k3gq4wg2911v3ejm6zb2v)
 
 > They waved and smiled and climbed aboard buses and were driven through narrow streets to Hamburg’s Rathaus

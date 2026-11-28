@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Korolyov
-created: 2026-11-21
-modified: 2026-11-26T14:20:58.504Z
-published: 2026-11-26T14:20:58.504Z
 aliases:
   - Korolev
   - Rapid titanium factory
+title: Korolyov
+created: 2026-11-21
+modified: 2026-11-26T14:20:59.000Z
+published: 2026-11-26T14:20:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Korolyov.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 55.9167
   - 37.8167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Russia]]"
 image: Attachments/Places/Korolyov.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Korolyov.svg
 Former Soviet "science city" on the outskirts of Moscow, once the centre of the Russian space programme. The titanium firm Rapid made the frames for Brompton's first Superlight here.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | subject | Rapid's titanium works, where a risky 2005 bank transfer bought the frames for the Brompton Superlight. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c397v0k35rhnphcqv6t73v)
 
 > Rapid was based in Korolev, a former Soviet ‘science city’ on the outskirts of Moscow which used to be the centre of the Russian space programme and before that a major centre for missile and tank production.

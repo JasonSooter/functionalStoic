@@ -2,8 +2,13 @@
 publish: true
 title: Durham University
 created: 2026-11-21
-modified: 2026-11-22T05:27:18.690Z
-published: 2026-11-22T05:27:18.690Z
+modified: 2026-11-22T05:27:19.000Z
+published: 2026-11-22T05:27:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Durham University.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 54.775
   - -1.575
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 image: Attachments/Places/Durham University.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Durham University.svg
 University in Durham, north-east England. In _A Short History of Nearly Everything_ it is where Arthur Holmes is, for years, the entire geology department.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Arthur Holmes is the whole geology department, scrounging equipment while he works on dating the Earth. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=54.775&mlon=-1.575#map=16/54.775/-1.575) · [Google Maps](https://www.google.com/maps/search/?api=1&query=54.775,-1.575)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=54.775\&mlon=-1.575#map=16/54.775/-1.575) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=54.775,-1.575)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

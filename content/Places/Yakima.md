@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Yakima
-created: 2026-11-21
-modified: 2026-11-22T14:19:57.141Z
-published: 2026-11-22T14:19:57.141Z
 aliases:
   - Yakima, Washington
+title: Yakima
+created: 2026-11-21
+modified: 2026-11-22T14:19:57.000Z
+published: 2026-11-22T14:19:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Yakima.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 46.6019
   - -120.5058
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington (state)]]"
 image: Attachments/Places/Yakima.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Yakima.svg
 City in central [[Washington (state)|Washington]], USA. In _A Short History of Nearly Everything_ it is the town paralysed by ash from Mount St Helens, a small-scale preview of a Yellowstone eruption.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | backdrop | Ash from Mount St Helens falls on the unprepared city 80 miles away and shuts it down for three days. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.6019&mlon=-120.5058#map=16/46.6019/-120.5058) · [Google Maps](https://www.google.com/maps/search/?api=1&query=46.6019,-120.5058)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.6019\&mlon=-120.5058#map=16/46.6019/-120.5058) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=46.6019,-120.5058)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

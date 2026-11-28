@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Taung
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.815Z
-published: 2026-11-23T02:27:45.815Z
 aliases:
   - Taung Child site
   - Buxton Limeworks
+title: Taung
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Taung.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - -27.5625
   - 24.7481
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[South Africa]]"
 image: Attachments/Places/Taung.svg
 ---
@@ -32,13 +33,15 @@ image: Attachments/Places/Taung.svg
 Town on the edge of the Kalahari in [[South Africa]]. In _A Short History of Nearly Everything_ a quarry here yields the Taung child, the first australopithecine.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | The Taung child skull reaches Raymond Dart in 1924; dismissed for decades, it ends up a paperweight. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-27.5625&mlon=24.7481#map=13/-27.5625/24.7481) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-27.5625,24.7481)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-27.5625\&mlon=24.7481#map=13/-27.5625/24.7481) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-27.5625,24.7481)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m8332v38g0ss3a0z7y5xq5dy)
 
 > from a limestone quarry on the edge of the Kalahari Desert at a dusty spot called Taung.

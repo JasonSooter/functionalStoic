@@ -1,12 +1,17 @@
 ---
 publish: true
-title: MGIMO
-created: 2026-11-15
-modified: 2026-11-18T02:23:48.045Z
-published: 2026-11-18T02:23:48.045Z
 aliases:
   - Moscow State Institute of International Relations
   - Institute of International Relations
+title: MGIMO
+created: 2026-11-15
+modified: 2026-11-18T02:23:48.000Z
+published: 2026-11-18T02:23:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/MGIMO.svg
 books:
   - The Spy and the Traitor
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 55.6722
   - 37.4869
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Moscow]]"
 image: Attachments/Places/MGIMO.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/MGIMO.svg
 Moscow State Institute of International Relations, the elite Soviet diplomatic university in [[Moscow]]. In _The Spy and the Traitor_ it is where the young Oleg Gordievsky studies and is recruited by the KGB.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | setting | Gordievsky studies Swedish, listens secretly to the BBC, befriends Standa Kaplan and is recruited by the KGB. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6722&mlon=37.4869#map=16/55.6722/37.4869) · [Google Maps](https://www.google.com/maps/search/?api=1&query=55.6722,37.4869)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6722\&mlon=37.4869#map=16/55.6722/37.4869) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=55.6722,37.4869)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m7p6zaw4a6eh2y9rwr5hdh9g)
 
 > The Institute of International Relations was the Soviet Union’s most elite university, described by Henry Kissinger as “the Russian Harvard.”

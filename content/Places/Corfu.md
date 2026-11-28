@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Corfu
-created: 2026-10-07
-modified: 2026-11-27T23:14:16.039Z
-published: 2026-11-27T23:14:16.039Z
 aliases:
   - Kerkyra
   - Corfu island
+title: Corfu
+created: 2026-10-07
+modified: 2026-11-27T23:14:16.000Z
+published: 2026-11-27T23:14:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Corfu.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 39.6
   - 19.87
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 image: Attachments/Places/Corfu.svg
 ---
@@ -32,17 +33,20 @@ image: Attachments/Places/Corfu.svg
 Greek island in the Ionian Sea, off the coast of Albania. It is the setting of Gerald Durrell's _My Family and Other Animals_, where the Durrells spend five years from the mid-1930s.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[My Family and Other Animals]] | Gerald Durrell | subject | The family arrives by sea at dawn; the island and its olive groves, peasants and wildlife are the book's whole subject |
 
 ## Sub-places
+
 - [[Corfu Town]]
 - [[Daffodil-Yellow Villa]]
 - [[Snow-White Villa]]
 - [[Strawberry-Pink Villa]]
 
 ## My Family and Other Animals — Gerald Durrell (1956)
+
 Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomhouse.com/books/289004/my-family-and-other-animals-by-gerald-durrell/) · [Readwise highlight](https://read.readwise.io/read/01m8fa988xq53j0ky1a1tpetvn)
 
 > This was Corfu, and we strained our eyes to make out the exact shapes of the mountains, to discover valleys, peaks, ravines, and beaches, but it remained a silhouette.

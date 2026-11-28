@@ -1,13 +1,18 @@
 ---
 publish: true
-title: House of Machiavelli
-created: 2026-11-27
-modified: 2026-11-27T14:16:52.261Z
-published: 2026-11-27T14:16:52.261Z
 aliases:
   - Albergaccio
   - Machiavelli's house
   - Sant'Andrea in Percussina
+title: House of Machiavelli
+created: 2026-11-27
+modified: 2026-11-27T14:16:52.000Z
+published: 2026-11-27T14:16:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/House of Machiavelli.svg
 books:
   - "[[The Pleasures of Reading in an Age of Distraction]]"
 categories:
@@ -20,10 +25,6 @@ icon: book
 location:
   - 43.6827
   - 11.1975
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Italy]]"
 image: Attachments/Places/House of Machiavelli.svg
 ---
@@ -33,11 +34,13 @@ image: Attachments/Places/House of Machiavelli.svg
 Machiavelli's country house, the Albergaccio, at Sant'Andrea in Percussina south of [[Florence]], where he lived in exile from 1513. In _The Pleasures of Reading in an Age of Distraction_ it is the study where he dressed in courtly clothes each evening to "converse" with the ancients, Jacobs's model of aspirational reading.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Pleasures of Reading in an Age of Distraction]] | Alan Jacobs | setting | Exiled in 1513, Machiavelli puts on "regal and courtly garments" each evening and enters his study to read the ancients. |
 
 ## The Pleasures of Reading in an Age of Distraction — Alan Jacobs (2011)
+
 Source: [[The Pleasures of Reading in an Age of Distraction]] · [Readwise highlight](https://read.readwise.io/read/01m8enp0skgjaqqmtmaatk8rs2)
 
 > He retired to his house in the country and rediscovered the pleasures of reading.

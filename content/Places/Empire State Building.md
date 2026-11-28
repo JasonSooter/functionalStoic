@@ -2,8 +2,13 @@
 publish: true
 title: Empire State Building
 created: 2026-11-17
-modified: 2026-11-24T17:19:42.231Z
-published: 2026-11-24T17:19:42.231Z
+modified: 2026-11-24T17:19:42.000Z
+published: 2026-11-24T17:19:42.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Empire State Building.svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -16,10 +21,6 @@ icon: book
 location:
   - 40.7483
   - -73.9856
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Manhattan]]"
 image: Attachments/Places/Empire State Building.svg
 ---
@@ -29,13 +30,15 @@ image: Attachments/Places/Empire State Building.svg
 Skyscraper in Midtown [[Manhattan]], New York City, opened in 1931. In _The Boys in the Boat_ Joe Rantz has an epiphany on its observation deck before sailing for Berlin.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | turning point | From the 86th floor Joe sees the city to the Statue of Liberty and realises the crew now stands for something larger than themselves. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7483&mlon=-73.9856#map=15/40.7483/-73.9856) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.7483,-73.9856)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7483\&mlon=-73.9856#map=15/40.7483/-73.9856) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.7483,-73.9856)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m878ttttck9yvpwgbr80wj3s)
 
 > For Joe, the moment of epiphany came on the eighty-sixth floor of the new Empire State Building.

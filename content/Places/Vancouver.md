@@ -2,8 +2,13 @@
 publish: true
 title: Vancouver
 created: 2017-02-05
-modified: 2026-11-24T08:18:36.440Z
-published: 2026-11-24T08:18:36.440Z
+modified: 2026-11-24T08:18:36.000Z
+published: 2026-11-24T08:18:36.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Vancouver.svg
 aliases: []
 books:
   - Why Successful People Spend 10 Hours A Week Just Thinking
@@ -18,10 +23,6 @@ image: Attachments/Places/Vancouver.svg
 location:
   - 49.2608
   - -123.1139
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[British Columbia]]"
 ---
 
@@ -30,12 +31,13 @@ within: "[[British Columbia]]"
 City in British Columbia, Canada. It is Brian Scudamore's thinking-day city, and in _Happy City_ both the place where Charles Montgomery's quest begins and his main test of whether tower-built density makes people happy.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Why Successful People Spend 10 Hours A Week Just Thinking | Brian Scudamore | setting | Author's Monday thinking day: coffee shops, forest, beach and park benches. |
 | Happy City | Charles Montgomery | turning point | The World Urban Forum starts the author's quest; later, the tower-filled downtown tests "Vancouverism". |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.2608&mlon=-123.1139#map=11/49.2608/-123.1139) · [Google Maps](https://www.google.com/maps/search/?api=1&query=49.2608,-123.1139)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.2608\&mlon=-123.1139#map=11/49.2608/-123.1139) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=49.2608,-123.1139)
 
 ## Sub-places
 
@@ -50,6 +52,7 @@ City in British Columbia, Canada. It is Brian Scudamore's thinking-day city, and
 - [[Woodward's Building]]
 
 ## Why Successful People Spend 10 Hours A Week Just Thinking — Brian Scudamore (2016)
+
 Source: [Original](https://medium.com/@BrianScudamore/why-successful-people-spend-10-hours-a-week-just-thinking-79a5b16eb404) · [Readwise highlight](https://read.readwise.io/read/01m5jkzfjq9s4vzm0q7n0xtdz1)
 
 > I often spend the day wandering around Vancouver.
@@ -59,6 +62,7 @@ Source: [Original](https://medium.com/@BrianScudamore/why-successful-people-spen
 - **Why it matters:** The city is where his method plays out, but nothing specific to Vancouver is argued; any walkable city would do.
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m83dc29ba9ddp64pd30kc90g)
 
 > The delegates met in a harborside convention center in Vancouver to figure out how to save the world’s exploding cities from disaster.

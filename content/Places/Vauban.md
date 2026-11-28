@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Vauban
-created: 2025-12-01
-modified: 2026-11-23T11:20:03.283Z
-published: 2026-11-23T11:20:03.283Z
 aliases:
   - Quartier Vauban
+title: Vauban
+created: 2025-12-01
+modified: 2026-11-23T11:20:03.000Z
+published: 2026-11-23T11:20:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Vauban.svg
 books:
   - Germany's "Green" City (with more bikes than cars!)
   - Happy City
@@ -18,10 +23,6 @@ icon: book
 location:
   - 47.9756
   - 7.825
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Freiburg]]"
 image: Attachments/Places/Vauban.svg
 ---
@@ -37,13 +38,15 @@ Car-light district in the south of [[Freiburg]], Germany, built on a former mili
 | Germany's "Green" City (with more bikes than cars!) | Not Just Bikes | subject | Showcase green suburb on a former base. |
 | Happy City | Charles Montgomery | subject | Parking banished to edge-of-village garages, so a five-year-old can bike to school through streets full of walkers. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.9756&mlon=7.825#map=11/47.9756/7.825) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.9756,7.825)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.9756\&mlon=7.825#map=11/47.9756/7.825) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.9756,7.825)
 
 ## Sub-places
+
 - [[Sonnenschiff (Freiburg)]]
 
 ## Germany's "Green" City (with more bikes than cars!) — Not Just Bikes
-Source: [Original](https://youtube.com/watch?v=6Vil5KC7Bl0&si=P6MFMbZXNvggqxGo) · [Readwise highlight](https://read.readwise.io/read/01m5cre9r0k4tzewtgem0kjz93)
+
+Source: [Original](https://youtube.com/watch?v=6Vil5KC7Bl0\&si=P6MFMbZXNvggqxGo) · [Readwise highlight](https://read.readwise.io/read/01m5cre9r0k4tzewtgem0kjz93)
 
 > One great example of this is Vauban, a suburb completed in the early 2000s, that was designed to be environmentally friendly from the start.
 
@@ -52,6 +55,7 @@ Source: [Original](https://youtube.com/watch?v=6Vil5KC7Bl0&si=P6MFMbZXNvggqxGo) 
 - **Why it matters:** The video's showcase for designing a sustainable suburb from the start.
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m841xjht56s6a3gcveqjcsvp)
 
 > Vauban, an experimental green neighborhood of about five thousand people, is built on a former military base, a 10-minute streetcar ride from the medieval heart of Freiburg.

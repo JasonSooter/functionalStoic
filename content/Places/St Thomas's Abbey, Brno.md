@@ -1,13 +1,18 @@
 ---
 publish: true
-title: St Thomas's Abbey, Brno
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.531Z
-published: 2026-11-23T02:27:45.531Z
 aliases:
   - Brno monastery
   - Mendel's monastery
   - Augustinian Abbey of St Thomas
+title: St Thomas's Abbey, Brno
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/St Thomas's Abbey, Brno.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 49.1908
   - 16.5931
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Czech Republic]]"
 image: Attachments/Places/St Thomas's Abbey, Brno.svg
 ---
@@ -32,13 +33,15 @@ image: Attachments/Places/St Thomas's Abbey, Brno.svg
 Augustinian abbey in Brno, [[Czech Republic]]. In _A Short History of Nearly Everything_ it is where Gregor Mendel breeds his peas and works out the laws of inheritance.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Mendel crossbreeds thirty thousand pea plants here and finds the rules of heredity Darwin lacked. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.1908&mlon=16.5931#map=17/49.1908/16.5931) · [Google Maps](https://www.google.com/maps/search/?api=1&query=49.1908,16.5931)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.1908\&mlon=16.5931#map=17/49.1908/16.5931) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=49.1908,16.5931)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > Moreover, the monastery at Brno where he lived from 1843 was known as a learned institution. It had a library of twenty thousand books and a tradition of careful scientific investigation.

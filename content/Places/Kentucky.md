@@ -2,18 +2,18 @@
 publish: true
 title: Kentucky
 created: 2026-10-21T02:07:16.000Z
-modified: 2026-11-22T02:18:48.848Z
-published: 2026-11-22T02:18:48.848Z
+modified: 2026-11-22T02:18:49.000Z
+published: 2026-11-22T02:18:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Kentucky

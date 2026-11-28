@@ -2,13 +2,17 @@
 publish: true
 title: Tokyo
 created: 2024-08-24
-modified: 2026-11-22T08:23:17.176Z
-published: 2026-11-22T08:23:17.176Z
+modified: 2026-11-22T08:23:17.000Z
+published: 2026-11-22T08:23:17.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Tokyo.svg
 aliases: []
 books:
   - "[[RIDGELINE Tokyo Notes - Public Commons]]"
   - Life on Air
-  - A Short History of Nearly Everything
 categories:
   - "[[Places]]"
 color: purple
@@ -18,10 +22,6 @@ icon: book
 location:
   - 35.6897
   - 139.6922
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Japan]]"
 image: Attachments/Places/Tokyo.svg
 ---
@@ -38,7 +38,7 @@ Capital of Japan; see [[Japan]]. Craig Mod writes about its redevelopment, vanis
 | Life on Air | David Attenborough | turning point | Final concert of the Japan tour film, spoiled by a camera grinding through a quiet passage. |
 | A Short History of Nearly Everything | Bill Bryson | subject | Hit by the 1923 Great Kanto quake and sitting on three plates, Tokyo is the city most overdue for disaster. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.6897&mlon=139.6922#map=11/35.6897/139.6922) · [Google Maps](https://www.google.com/maps/search/?api=1&query=35.6897,139.6922)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.6897\&mlon=139.6922#map=11/35.6897/139.6922) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=35.6897,139.6922)
 
 ## Sub-places
 
@@ -52,7 +52,8 @@ Capital of Japan; see [[Japan]]. Craig Mod writes about its redevelopment, vanis
 - [[Sukiyabashi Jiro]]
 - [[Tokyo National Museum]]
 
-## [RIDGELINE] Tokyo Notes - Public Commons — Craig Mod (2024)
+## \[RIDGELINE] Tokyo Notes - Public Commons — Craig Mod (2024)
+
 Source: [[RIDGELINE Tokyo Notes - Public Commons]] · [Original](https://craigmod.com/ridgeline/190/) · [Readwise highlight](https://read.readwise.io/read/01m5f1x6mdrr023tpdtgarbcpr)
 
 > I love this city. There is no place in the world I know better.
@@ -62,6 +63,7 @@ Source: [[RIDGELINE Tokyo Notes - Public Commons]] · [Original](https://craigmo
 - **Why it matters:** The city is the subject of the essay.
 
 ## Life on Air — David Attenborough (2002)
+
 Source: [Original](https://openlibrary.org/books/OL24547776M/Life_on_air) · [Readwise highlight](https://read.readwise.io/read/01m5hx2jr1t6p58pnpb5vc5ym5)
 
 > The final concert was to take place in Tokyo.
@@ -77,5 +79,5 @@ Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highligh
 > Tokyo has already suffered one of the most devastating earthquakes in modern times. On September 1, 1923, just before noon, the city was hit by what is known as the Great Kanto quake
 
 - **Role:** subject
-- **In the book:** Tokyo was devastated by the Great Kanto earthquake of 1 September 1923, which killed some 200,000 people and was more than ten times as powerful as Kobe's 1995 quake. The city sits where three plates meet and has been quiet for eighty years, so strain is building; with nearly thirty million people, the text puts the cost of a repeat at up to $7 trillion.
+- **In the book:** Tokyo was devastated by the Great Kanto earthquake of 1 September 1923, which killed some 200,000 people and was more than ten times as powerful as Kobe's 1995 quake. The city sits where three plates meet and has been quiet for eighty years, so strain is building; with nearly thirty million people, the text puts the cost of a repeat at up to \$7 trillion.
 - **Why it matters:** It turns the history of earthquakes into a forecast: the next big one may fall on one of the world's largest cities.

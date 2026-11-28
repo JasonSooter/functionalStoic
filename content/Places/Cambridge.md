@@ -2,18 +2,18 @@
 publish: true
 title: Cambridge
 created: 2026-10-19T22:29:24.000Z
-modified: 2026-11-22T05:22:35.205Z
-published: 2026-11-22T05:22:35.205Z
+modified: 2026-11-22T05:22:35.000Z
+published: 2026-11-22T05:22:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Cambridge

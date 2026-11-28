@@ -2,18 +2,18 @@
 publish: true
 title: New York State
 created: 2026-10-20T22:55:57.000Z
-modified: 2026-11-27T17:20:08.203Z
-published: 2026-11-27T17:20:08.203Z
+modified: 2026-11-27T17:20:08.000Z
+published: 2026-11-27T17:20:08.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # New York State

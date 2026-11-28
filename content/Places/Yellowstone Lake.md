@@ -2,8 +2,13 @@
 publish: true
 title: Yellowstone Lake
 created: 2026-11-21
-modified: 2026-11-22T14:19:57.161Z
-published: 2026-11-22T14:19:57.161Z
+modified: 2026-11-22T14:19:57.000Z
+published: 2026-11-22T14:19:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Yellowstone Lake.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 44.4667
   - -110.3667
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Yellowstone National Park]]"
 image: Attachments/Places/Yellowstone Lake.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Yellowstone Lake.svg
 Large lake at the centre of [[Yellowstone National Park]]. In _A Short History of Nearly Everything_ its 1973 tilt is the clue that the volcano beneath the park is still alive.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | In 1973 the lake overflows at one end and drains at the other, revealing a bulge: the magma chamber is active. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.4667&mlon=-110.3667#map=16/44.4667/-110.3667) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.4667,-110.3667)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.4667\&mlon=-110.3667#map=16/44.4667/-110.3667) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.4667,-110.3667)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

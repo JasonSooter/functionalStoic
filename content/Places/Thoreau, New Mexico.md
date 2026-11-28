@@ -2,8 +2,13 @@
 publish: true
 title: Thoreau, New Mexico
 created: 2026-11-21
-modified: 2026-11-26T11:17:08.728Z
-published: 2026-11-26T11:17:08.728Z
+modified: 2026-11-26T11:17:09.000Z
+published: 2026-11-26T11:17:09.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Thoreau, New Mexico.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Thoreau, New Mexico.svg
 location:
   - 35.4144
   - -108.2236
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Mexico]]"
 ---
 
@@ -35,6 +36,7 @@ Small town on old Route 66 in McKinley County, New Mexico. Past it, Eric reaches
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Lonely and worn out, Eric nearly walks back to Thoreau to catch a bus home. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2t3xe28fq6m951c93jpf)
 
 > I seriously considered hiking back to Thoreau and catching a bus home.

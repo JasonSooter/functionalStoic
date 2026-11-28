@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Duck Lake (Yellowstone)
-created: 2026-11-21
-modified: 2026-11-22T14:18:02.609Z
-published: 2026-11-22T14:18:02.609Z
 aliases:
   - Duck Lake
+title: Duck Lake (Yellowstone)
+created: 2026-11-21
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Duck Lake (Yellowstone).svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 44.421
   - -110.5797
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Yellowstone National Park]]"
 image: Attachments/Places/Duck Lake (Yellowstone).svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Duck Lake (Yellowstone).svg
 Small lake near West Thumb in [[Yellowstone National Park]]. In _A Short History of Nearly Everything_ the park geologist shows Bryson that it is the crater of a hydrothermal explosion.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | An innocent-looking pond that Doss explains was blown out by a hydrothermal explosion in the last 15,000 years. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.421&mlon=-110.5797#map=16/44.421/-110.5797) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.421,-110.5797)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.421\&mlon=-110.5797#map=16/44.421/-110.5797) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.421,-110.5797)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

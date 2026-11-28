@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Oenophyta
-created: 2026-11-21
-modified: 2026-11-25T14:14:29.958Z
-published: 2026-11-25T14:14:29.958Z
 aliases:
   - Oinofyta
   - Oinophyta
+title: Oenophyta
+created: 2026-11-21
+modified: 2026-11-25T14:14:30.000Z
+published: 2026-11-25T14:14:30.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Oenophyta.svg
 books:
   - Gates of Fire
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 38.3
   - 23.6333
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 image: Attachments/Places/Oenophyta.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Oenophyta.svg
 Town in Boeotia, north of Athens, today's Oinofyta. In _Gates of Fire_ it is the battlefield where the helot squire Rooster saves Alexandros's father from Theban cavalry.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Gates of Fire | Steven Pressfield | turning point | Unarmed, Rooster fights off three Theban horsemen to save the crippled Olympieus on the battle's rear ground. |
 
 ## Gates of Fire — Steven Pressfield (1998)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/133742/gates-of-fire-by-steven-pressfield/) · [Readwise highlight](https://read.readwise.io/read/01m89gte12pp2q6gv9gvww7pnz)
 
 > This occurred at Oenophyta against the Thebans, one year after Antirhion.

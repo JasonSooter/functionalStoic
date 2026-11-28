@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Akilia
-created: 2026-11-21
-modified: 2026-11-22T14:18:02.565Z
-published: 2026-11-22T14:18:02.565Z
 aliases:
   - Akilia Island
+title: Akilia
+created: 2026-11-21
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Akilia.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 63.9397
   - -51.6747
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greenland]]"
 image: Attachments/Places/Akilia.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Akilia.svg
 Small island in south-west [[Greenland]]. In _A Short History of Nearly Everything_ its 3.85-billion-year-old rocks carry the oldest claimed evidence of life.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Source of the 3.85-billion-year-old marine sediments that anchor the earliest date for life. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=63.9397&mlon=-51.6747#map=16/63.9397/-51.6747) · [Google Maps](https://www.google.com/maps/search/?api=1&query=63.9397,-51.6747)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=63.9397\&mlon=-51.6747#map=16/63.9397/-51.6747) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=63.9397,-51.6747)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

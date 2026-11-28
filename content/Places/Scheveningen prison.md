@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Scheveningen prison
-created: 2026-11-17
-modified: 2026-11-24T02:20:50.982Z
-published: 2026-11-24T02:20:50.982Z
 aliases:
   - Oranjehotel
   - Hague Penitentiary Institution
+title: Scheveningen prison
+created: 2026-11-17
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Scheveningen prison.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.1098
   - 4.3014
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[The Hague]]"
 image: Attachments/Places/Scheveningen prison.svg
 ---
@@ -37,6 +38,7 @@ The prison complex in Scheveningen, [[The Hague]], whose wartime wing held Resis
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | Jailed for serving in a foreign army, Frans is put in the yard with Hanns Rauter until he agrees to leave for South America; in 1947 he is back for ten months. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9wpbmvjh0abdfewpcg8y)
 
 > He was being held in the same wing of the Scheveningen prison where countless Resistance fighters had waited for death.

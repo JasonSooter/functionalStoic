@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Pier 60
-created: 2026-11-17
-modified: 2026-11-24T17:20:21.134Z
-published: 2026-11-24T17:20:21.134Z
 aliases:
   - SS Manhattan
+title: Pier 60
+created: 2026-11-17
+modified: 2026-11-24T17:20:21.000Z
+published: 2026-11-24T17:20:21.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Pier 60.svg
 books:
   - The Boys in the Boat
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 40.7465
   - -74.0094
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Manhattan]]"
 image: Attachments/Places/Pier 60.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Pier 60.svg
 Hudson River pier in Chelsea, [[Manhattan]], now part of Chelsea Piers. In _The Boys in the Boat_ the U.S. Olympic team sails from here for Germany on the SS _Manhattan_ in July 1936.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | journey waypoint | The Husky Clipper is snaked aboard the SS Manhattan, and crowds see the Olympic team off for Germany. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7465&mlon=-74.0094#map=15/40.7465/-74.0094) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.7465,-74.0094)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7465\&mlon=-74.0094#map=15/40.7465/-74.0094) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.7465,-74.0094)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m878twknz02mv10qzd2vah4d)
 
 > drove it through the heart of New York City to Pier 60 on the Hudson River

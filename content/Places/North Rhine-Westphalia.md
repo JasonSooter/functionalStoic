@@ -1,21 +1,21 @@
 ---
 publish: true
-title: North Rhine-Westphalia
-created: 2026-10-20T04:23:39.000Z
-modified: 2026-11-24T05:18:31.496Z
-published: 2026-11-24T05:18:31.496Z
 aliases:
   - Nordrhein-Westfalen
   - NRW
+title: North Rhine-Westphalia
+created: 2026-10-20T04:23:39.000Z
+modified: 2026-11-24T05:18:31.000Z
+published: 2026-11-24T05:18:31.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # North Rhine-Westphalia

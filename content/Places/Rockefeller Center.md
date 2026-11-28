@@ -2,8 +2,13 @@
 publish: true
 title: Rockefeller Center
 created: 2026-11-15
-modified: 2026-11-23T11:24:23.053Z
-published: 2026-11-23T11:24:23.053Z
+modified: 2026-11-23T11:24:23.000Z
+published: 2026-11-23T11:24:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Rockefeller Center.svg
 aliases: []
 books:
   - Happy City
@@ -16,10 +21,6 @@ icon: book
 location:
   - 40.7586
   - -73.9792
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Manhattan]]"
 image: Attachments/Places/Rockefeller Center.svg
 ---
@@ -29,13 +30,15 @@ image: Attachments/Places/Rockefeller Center.svg
 Complex of office towers and plazas in Midtown [[Manhattan]]. In _Happy City_ its owners ask how to keep people off their plaza and are talked into inviting them instead.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | Asked to design spikes around the yew trees, Project for Public Spaces suggested benches; the plaza became one of the city's most visited sites. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7586&mlon=-73.9792#map=17/40.7586/-73.9792) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.7586,-73.9792)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7586\&mlon=-73.9792#map=17/40.7586/-73.9792) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.7586,-73.9792)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m841xfbye5td1j52ygkm5tpw)
 
 > Early on, Project for Public Spaces was asked by the owners of Rockefeller Center to suggest how spikes might be configured to keep people from sitting under or touching the yew trees on their plaza.

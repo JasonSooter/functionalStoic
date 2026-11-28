@@ -1,20 +1,20 @@
 ---
 publish: true
-title: Fiskå
-created: 2026-11-23T20:14:16.883Z
-modified: 2026-11-23T20:14:16.883Z
-published: 2026-11-23T20:14:16.883Z
 aliases:
   - Fiskåbygd
+title: Fiskå
+created: 2026-11-23T20:14:17.000Z
+modified: 2026-11-23T20:14:17.000Z
+published: 2026-11-23T20:14:17.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Norway]]"
 ---
 

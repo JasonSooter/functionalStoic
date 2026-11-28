@@ -1,29 +1,29 @@
 ---
 publish: true
-title: Hudson River
-created: 2026-11-26
-modified: 2026-11-27T12:31:13.517Z
-published: 2026-11-27T12:31:13.517Z
 aliases:
   - Fort Orange
   - groote noordt rivier
+title: Hudson River
+created: 2026-11-26
+modified: 2026-11-27T12:31:14.000Z
+published: 2026-11-27T12:31:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hudson River.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 40.6967,-74.0283
-geo_note: approximate (the article's representative point, at the river's mouth in
-  New York Harbor; Hudson's turnaround was near Albany)
+geo_note: approximate (the article's representative point, at the river's mouth in New York Harbor; Hudson's turnaround was near Albany)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 40.6967
   - -74.0283
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New York State]]"
 image: Attachments/Places/Hudson River.svg
 ---

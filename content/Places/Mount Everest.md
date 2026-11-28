@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Mount Everest
-created: 2026-11-21
-modified: 2026-11-22T14:20:47.378Z
-published: 2026-11-22T14:20:47.378Z
 aliases:
   - Everest
   - Sagarmatha
   - Chomolungma
+title: Mount Everest
+created: 2026-11-21
+modified: 2026-11-22T14:20:47.000Z
+published: 2026-11-22T14:20:47.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Everest.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 27.9883
   - 86.9253
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Nepal]]"
 image: Attachments/Places/Mount Everest.svg
 ---
@@ -32,11 +33,12 @@ image: Attachments/Places/Mount Everest.svg
 Highest mountain on Earth, on the border of [[Nepal]] and Tibet. In _A Short History of Nearly Everything_ it shows how badly the human body copes with altitude.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | backdrop | Climbers' accounts of the Death Zone show how quickly altitude overwhelms the body. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=27.9883&mlon=86.9253#map=16/27.9883/86.9253) · [Google Maps](https://www.google.com/maps/search/?api=1&query=27.9883,86.9253)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=27.9883\&mlon=86.9253#map=16/27.9883/86.9253) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=27.9883,86.9253)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

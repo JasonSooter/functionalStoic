@@ -1,30 +1,30 @@
 ---
 publish: true
-title: Trachis
-created: 2026-11-21
-modified: 2026-11-25T20:15:47.096Z
-published: 2026-11-25T20:15:47.096Z
 aliases:
   - Trachinian plain
   - Asopus
   - Xerxes' pavilion
+title: Trachis
+created: 2026-11-21
+modified: 2026-11-25T20:15:47.000Z
+published: 2026-11-25T20:15:47.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Trachis.svg
 books:
   - Gates of Fire
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 38.7908,22.4425
-geo_note: approximate (site of Heraclea in Trachis, the town refounded on Trachis
-  in 426 BC)
+geo_note: approximate (site of Heraclea in Trachis, the town refounded on Trachis in 426 BC)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 38.7908
   - 22.4425
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 image: Attachments/Places/Trachis.svg
 ---

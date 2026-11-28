@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Farallon Islands
-created: 2026-11-21
-modified: 2026-11-22T14:18:02.649Z
-published: 2026-11-22T14:18:02.649Z
 aliases:
   - Farallones
+title: Farallon Islands
+created: 2026-11-21
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Farallon Islands.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 37.7249
   - -123.0303
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[California]]"
 image: Attachments/Places/Farallon Islands.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Farallon Islands.svg
 Rocky islands about thirty miles off San Francisco, [[California]]. In _A Short History of Nearly Everything_ they mark where the US Navy dumped tens of thousands of drums of radioactive waste.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | From 1946 the US dumps about 50,000 drums of radioactive waste here, shooting holes in those that won't sink. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.7249&mlon=-123.0303#map=16/37.7249/-123.0303) · [Google Maps](https://www.google.com/maps/search/?api=1&query=37.7249,-123.0303)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.7249\&mlon=-123.0303#map=16/37.7249/-123.0303) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=37.7249,-123.0303)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

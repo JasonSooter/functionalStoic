@@ -2,18 +2,18 @@
 publish: true
 title: New Jersey
 created: 2026-10-20T07:53:42.000Z
-modified: 2026-11-24T17:18:02.785Z
-published: 2026-11-24T17:18:02.785Z
+modified: 2026-11-24T17:18:03.000Z
+published: 2026-11-24T17:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # New Jersey

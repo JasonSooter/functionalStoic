@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Leutzsch
-created: 2026-11-15
-modified: 2026-11-17T02:19:14.078Z
-published: 2026-11-17T02:19:14.078Z
 aliases:
   - Leipzig-Leutzsch
+title: Leutzsch
+created: 2026-11-15
+modified: 2026-11-17T02:19:14.000Z
+published: 2026-11-17T02:19:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Leutzsch.svg
 books:
   - "[[Die Stadt Der Viertelstunde]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.3478
   - 12.3138
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Leipzig]]"
 image: Attachments/Places/Leutzsch.svg
 ---
@@ -30,12 +31,14 @@ image: Attachments/Places/Leutzsch.svg
 Western outer district of [[Leipzig]], an independent village until 1922. The BBSR's 15-minute-city report uses it as the outer-edge counterpart to the Waldstraßenviertel.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Die Stadt Der Viertelstunde]] | Björn Schwarze et al. (BBSR) | subject | An outer sub-centre that still measures as a 5-minute city, though with less choice than the inner city. |
 
 ## Die Stadt Der Viertelstunde — Björn Schwarze et al. (BBSR) (2025)
-Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmhzzxfmk65jynnyzaasj3)
+
+Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile\&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmhzzxfmk65jynnyzaasj3)
 
 > Der Stadtteil Leutzsch war ein bis 1922 selbständiger Ort im westlichen Außenbereich der Stadt Leipzig.
 

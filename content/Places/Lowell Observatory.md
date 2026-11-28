@@ -2,8 +2,13 @@
 publish: true
 title: Lowell Observatory
 created: 2026-11-21
-modified: 2026-11-22T05:23:41.330Z
-published: 2026-11-22T05:23:41.330Z
+modified: 2026-11-22T05:23:41.000Z
+published: 2026-11-22T05:23:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lowell Observatory.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 35.2028
   - -111.6644
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Flagstaff]]"
 image: Attachments/Places/Lowell Observatory.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Lowell Observatory.svg
 Astronomical observatory on Mars Hill above [[Flagstaff]], Arizona. In _A Short History of Nearly Everything_ Vesto Slipher first sees the galaxies' red shift here, and no one notices.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Vesto Slipher's spectra show distant stars receding, but the oddball outpost's finding goes unnoticed. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.2028&mlon=-111.6644#map=16/35.2028/-111.6644) · [Google Maps](https://www.google.com/maps/search/?api=1&query=35.2028,-111.6644)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.2028\&mlon=-111.6644#map=16/35.2028/-111.6644) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=35.2028,-111.6644)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

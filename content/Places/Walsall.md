@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Walsall
-created: 2026-11-21
-modified: 2026-11-26T14:21:35.839Z
-published: 2026-11-26T14:21:35.839Z
 aliases:
   - Deeley's Castings
+title: Walsall
+created: 2026-11-21
+modified: 2026-11-26T14:21:36.000Z
+published: 2026-11-26T14:21:36.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Walsall.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.58
   - -1.98
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 image: Attachments/Places/Walsall.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Walsall.svg
 Industrial town on the edge of Birmingham in the West Midlands. Brompton's hinges were first cast here, by hand, at Deeley's Castings.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | setting | Deeley's Castings, a smoke-blackened foundry where Brompton's first iron hinges were hand-moulded eight at a time. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c394nn0fxsfmjhgzxdev90)
 
 > The foundry which we used for the whiteheart malleable iron socket hinges in 2003, when they first came in, was Deeley’s Castings in Walsall, on the outskirts of Birmingham, and it seemed as though the only thing to have changed there since the days of the Peaky Blinders was the menswear fashions.

@@ -1,30 +1,29 @@
 ---
 publish: true
-title: Castle of Thunder-ten-Tronckh
-created: 2026-10-23
-modified: 2026-11-27T17:18:06.735Z
-published: 2026-11-27T17:18:06.735Z
 aliases:
   - Thunder-ten-Tronckh
+title: Castle of Thunder-ten-Tronckh
+created: 2026-10-23
+modified: 2026-11-27T17:18:07.000Z
+published: 2026-11-27T17:18:07.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Castle of Thunder-ten-Tronckh.svg
 books:
   - "[[Candide]]"
-  - "[[Great Short Books]]"
 categories:
   - "[[Places]]"
 color: gray
 confidence: inferred
 coordinates: 51.6083,7.9333
-geo_note: "inferred: Text names Westphalia only; pinned at the region's representative\
-  \ point; approximate (representative point of the Westphalia region)"
+geo_note: "inferred: Text names Westphalia only; pinned at the region's representative point; approximate (representative point of the Westphalia region)"
 geo_source: Wikipedia (en) Westphalia
 icon: book
 location:
   - 51.6083
   - 7.9333
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[North Rhine-Westphalia]]"
 image: Attachments/Places/Castle of Thunder-ten-Tronckh.svg
 ---
@@ -40,9 +39,10 @@ An invented baronial castle that Voltaire places in Westphalia, in north-western
 | [[Candide]] | Voltaire | setting | The Baron's Westphalian castle, Pangloss's 'best of all possible' homes, from which Candide is kicked out for kissing Cunegonde |
 | [[Great Short Books]] | Kenneth C. Davis | setting | Davis opens with Voltaire's first line; Candide is booted "with great kicks to his backside" into a world of catastrophes. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.6083&mlon=7.9333#map=10/51.6083/7.9333) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.6083,7.9333)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.6083\&mlon=7.9333#map=10/51.6083/7.9333) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.6083,7.9333)
 
 ## Candide — Voltaire (1759)
+
 Source: [[Candide]] · [Original](https://openlibrary.org/works/OL100672W) · [Readwise highlight](https://read.readwise.io/read/01m5m7560y99zxpnmy40dk1tsp)
 
 > In a castle of Westphalia, belonging to the Baron of Thunder-ten-Tronckh, lived a youth, whom nature had endowed with the most gentle manners.

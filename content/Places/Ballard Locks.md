@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Ballard Locks
-created: 2026-11-17
-modified: 2026-11-24T08:15:45.634Z
-published: 2026-11-24T08:15:45.634Z
 aliases:
   - Hiram M. Chittenden Locks
   - Hiram M Chittenden Locks
+title: Ballard Locks
+created: 2026-11-17
+modified: 2026-11-24T08:15:46.000Z
+published: 2026-11-24T08:15:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ballard Locks.svg
 books:
   - The Boys in the Boat
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Ballard Locks.svg
 location:
   - 47.6656
   - -122.3972
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Seattle]]"
 ---
 
@@ -31,13 +32,15 @@ within: "[[Seattle]]"
 Locks between Puget Sound and Seattle's Salmon Bay, in Ballard. In _The Boys in the Boat_ they are where Depression-era log rafts are lifted toward Lake Washington, and the hardest stage of twelve-year-old Roger Morris's fifteen-mile row home.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | journey waypoint | Roger Morris, aged twelve, rows his small boat through the locks among trawlers, tugs and log rafts. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6656&mlon=-122.3972#map=16/47.6656/-122.3972) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.6656,-122.3972)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6656\&mlon=-122.3972#map=16/47.6656/-122.3972) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.6656,-122.3972)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m869xk07rkypbh8s00ntyk60)
 
 > then east through the Ballard Locks, where he wedged his small rowboat in among salmon trawlers and tugboats and rafts of logs

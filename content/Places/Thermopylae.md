@@ -1,14 +1,19 @@
 ---
 publish: true
-title: Thermopylae
-created: 2026-11-21
-modified: 2026-11-25T23:12:40.677Z
-published: 2026-11-25T23:12:40.677Z
 aliases:
   - Hot Gates
   - The Hot Gates
   - Phokian Wall
   - Skyllian fountain
+title: Thermopylae
+created: 2026-11-21
+modified: 2026-11-25T23:12:41.000Z
+published: 2026-11-25T23:12:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Thermopylae.svg
 books:
   - Gates of Fire
 categories:
@@ -20,10 +25,6 @@ icon: book
 location:
   - 38.8053
   - 22.5628
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Greece]]"
 image: Attachments/Places/Thermopylae.svg
 ---

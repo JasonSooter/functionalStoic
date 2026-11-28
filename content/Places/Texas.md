@@ -2,18 +2,18 @@
 publish: true
 title: Texas
 created: 2026-10-20T16:28:47.000Z
-modified: 2026-11-28T05:15:29.682Z
-published: 2026-11-28T05:15:29.682Z
+modified: 2026-11-28T05:15:30.000Z
+published: 2026-11-28T05:15:30.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: newspaper
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Texas

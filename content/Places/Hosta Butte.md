@@ -2,8 +2,13 @@
 publish: true
 title: Hosta Butte
 created: 2026-11-21
-modified: 2026-11-26T11:17:05.260Z
-published: 2026-11-26T11:17:05.260Z
+modified: 2026-11-26T11:17:05.000Z
+published: 2026-11-26T11:17:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hosta Butte.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Hosta Butte.svg
 location:
   - 35.587
   - -108.193
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Mexico]]"
 ---
 
@@ -35,6 +36,7 @@ Butte on the Navajo lands north of Thoreau, New Mexico. There three men drive Er
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Three men in a lowered car drive 'Chief Crazyfoot' off the reservation. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2rqzsgbpmzerj4wmp84z)
 
 > Toward the end of the fifth day, October 4, I was skirting the southern perimeter of Hosta Butte and was nearly around the crumbling monolith when dust trails approached me from the south.

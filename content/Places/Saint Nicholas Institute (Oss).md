@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Saint Nicholas Institute (Oss)
-created: 2026-11-17
-modified: 2026-11-23T23:19:23.410Z
-published: 2026-11-23T23:19:23.410Z
 aliases:
   - Saint Nicholas Institute
   - Sint-Nicolaasinstituut
+title: Saint Nicholas Institute (Oss)
+created: 2026-11-17
+modified: 2026-11-23T23:19:23.000Z
+published: 2026-11-23T23:19:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Saint Nicholas Institute (Oss).svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 51.7696
   - 5.5254
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Oss]]"
 image: Attachments/Places/Saint Nicholas Institute (Oss).svg
 ---
@@ -38,6 +39,7 @@ A Catholic monastery boarding school run by the Brothers of Tilburg in [[Oss]], 
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | Eleven-year-old Frans, sent from Riga in 1932, endures a strict monastery school and writes six desperate letters home a week. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85b03g82fn0m5nse1a00bx3)
 
 > my father found himself in the early summer of 1932, at the age of eleven, in the care of the Brothers of Tilburg at the Saint Nicholas Institute in Oss.

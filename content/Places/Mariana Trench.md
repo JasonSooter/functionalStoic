@@ -1,28 +1,27 @@
 ---
 publish: true
-title: Mariana Trench
-created: 2026-06-08
-modified: 2026-11-22T08:23:35.637Z
-published: 2026-11-22T08:23:35.637Z
 aliases:
   - Marianas Trench
-books:
-  - What if you dropped a bowling ball in the Mariana Trench?
-  - A Short History of Nearly Everything
-categories:
-  - "[[Places]]"
-color: purple
-coordinates: 11.35,142.2
-geo_note: approximate (Wikipedia's main marker for the trench, near the Challenger
-  Deep)
-icon: book
-location:
-  - 11.35
-  - 142.2
+title: Mariana Trench
+created: 2026-06-08
+modified: 2026-11-22T08:23:36.000Z
+published: 2026-11-22T08:23:36.000Z
 tags:
   - places
   - place/literary
   - source/ai/claude
+socialImage: Attachments/Places/Mariana Trench.svg
+books:
+  - What if you dropped a bowling ball in the Mariana Trench?
+categories:
+  - "[[Places]]"
+color: purple
+coordinates: 11.35,142.2
+geo_note: approximate (Wikipedia's main marker for the trench, near the Challenger Deep)
+icon: video
+location:
+  - 11.35
+  - 142.2
 image: Attachments/Places/Mariana Trench.svg
 ---
 
@@ -37,13 +36,14 @@ The deepest oceanic trench, in the western Pacific east of the Mariana Islands. 
 | [[What if You Dropped a Bowling Ball in the Mariana Trench\|What if you dropped a bowling ball in the Mariana Trench?]] | xkcd's What If? | subject | How long a bowling ball takes to sink 11 km, and why lighter ones never arrive. |
 | A Short History of Nearly Everything | Bill Bryson | turning point | Piccard and Walsh take the Trieste to the bottom in 1960; nobody has been back since. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=11.35&mlon=142.2#map=11/11.35/142.2) · [Google Maps](https://www.google.com/maps/search/?api=1&query=11.35,142.2)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=11.35\&mlon=142.2#map=11/11.35/142.2) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=11.35,142.2)
 
 ## Sub-places
 
 - [[Challenger Deep]]
 
 ## What if you dropped a bowling ball in the Mariana Trench? — xkcd's What If? (2026)
+
 Source: [Original](https://www.youtube.com/watch?v=FYoHYq8VRt0) · [Readwise highlight](https://read.readwise.io/read/01m5bre539x2yzsqyddscqtn5m)
 
 > The Mariana Trench is 11 km deep, so the ball will take about 2 hours and 20 minutes to reach the bottom.

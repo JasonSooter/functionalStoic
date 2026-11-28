@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Bertoldsbrunnen
-created: 2026-07-28
-modified: 2026-11-16T02:21:48.690Z
-published: 2026-11-16T02:21:48.690Z
 aliases:
   - Bertold Fountain
+title: Bertoldsbrunnen
+created: 2026-07-28
+modified: 2026-11-16T02:21:49.000Z
+published: 2026-11-16T02:21:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bertoldsbrunnen.svg
 books:
   - "100 Years of Bus Transport in Freiburg: A History of Technology"
   - "[[Accessibility - Public Transport Without Discrimination Is the Goal]]"
@@ -19,10 +24,6 @@ icon: newspaper
 location:
   - 47.9949
   - 7.8499
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Freiburg]]"
 image: Attachments/Places/Bertoldsbrunnen.svg
 ---
@@ -40,9 +41,10 @@ Fountain and tram stop in the old-town pedestrian zone of [[Freiburg|Freiburg]],
 | [[Good advice and positive vibes – Ifete Berisha]] | VAG Freiburg | setting | The view from the VAG service counter onto the busiest stop in town. |
 | [[Trams in Freiburg Im Breisgau - Wikipedia\|Trams in Freiburg im Breisgau - Wikipedia]] | Wikipedia | turning point | The network's central junction, occupied by fare protesters in 1968 and rebuilt in 2014. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.9949&mlon=7.8499#map=16/47.9949/7.8499) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.9949,7.8499)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.9949\&mlon=7.8499#map=16/47.9949/7.8499) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.9949,7.8499)
 
 ## 100 Years of Bus Transport in Freiburg: A History of Technology — VAG Freiburg (2026)
+
 Source: [Original](https://blog.vag-freiburg.de/100-jahre-busverkehr-in-freiburg-eine-technikgeschichte/) · [Readwise highlight](https://read.readwise.io/read/01m5b451fhjxy79cj7h0a50vea)
 
 > On 27 September 1925, a motorised bus travelled for the first time from Freiburg's Bertoldsbrunnen to Betzenhausen. It was the city's first omnibus line.
@@ -52,6 +54,7 @@ Source: [Original](https://blog.vag-freiburg.de/100-jahre-busverkehr-in-freiburg
 - **Why it matters:** The fountain is the anchor date and place of the history being celebrated: Freiburg's bus network starts here.
 
 ## Accessibility: Public transport without discrimination is the goal — VAG Freiburg (2026)
+
 Source: [[Accessibility - Public Transport Without Discrimination Is the Goal]] · [Original](https://blog.vag-freiburg.de/barrierefreiheit-oepnv-ohne-diskriminierung-ist-das-ziel/) · [Readwise highlight](https://read.readwise.io/read/01m5b45396phzr652gqchbr2r1)
 
 > And at the tram stops at Bertoldsbrunnen, VAG was only allowed to build the platforms 16 centimetres high during the renewal works in 2014 and 2017.
@@ -61,6 +64,7 @@ Source: [[Accessibility - Public Transport Without Discrimination Is the Goal]] 
 - **Why it matters:** It's the article's clearest case of a place's character limiting accessibility: a central tram stop inside a pedestrian zone, whose needs compete with level boarding.
 
 ## Good advice and positive vibes – Ifete Berisha — VAG Freiburg (2026)
+
 Source: [Original](https://blog.vag-freiburg.de/beratung/) · [Readwise highlight](https://read.readwise.io/read/01m5bfx1vs931a5pqs8xg903f3)
 
 > The view from the pluspunkt window onto the bustle at the Bertoldsbrunnen is just as familiar to Ilfete Berisha as the ride out into the countryside to her workplaces at the valley and mountain stations.
@@ -70,6 +74,7 @@ Source: [Original](https://blog.vag-freiburg.de/beratung/) · [Readwise highligh
 - **Why it matters:** The busy stop is her main workplace and the contrast to the quiet cable car; the piece is built on that pairing.
 
 ## Trams in Freiburg im Breisgau - Wikipedia — Wikipedia (2026)
+
 Source: [[Trams in Freiburg Im Breisgau - Wikipedia]] · [Original](https://en.wikipedia.org/wiki/Trams_in_Freiburg_im_Breisgau) · [Readwise highlight](https://read.readwise.io/read/01m7h2c952tpxwqdr3a8jefzx1)
 
 > On 1 and 2 February 1968, the "Freiburg price struggles" caught nationwide attention. At the time, some 2,000 people protested against price increases, occupied Bertoldsbrunnen, and stopped all trams.

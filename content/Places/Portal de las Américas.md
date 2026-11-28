@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Portal de las Américas
-created: 2026-11-15
-modified: 2026-11-23T14:27:48.038Z
-published: 2026-11-23T14:27:48.038Z
 aliases:
   - Portal Américas
   - Portal de Las Américas
+title: Portal de las Américas
+created: 2026-11-15
+modified: 2026-11-23T14:27:48.000Z
+published: 2026-11-23T14:27:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Portal de las Américas.svg
 books:
   - Happy City
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 4.6298
   - -74.1717
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Bogotá]]"
 image: Attachments/Places/Portal de las Américas.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Portal de las Américas.svg
 TransMilenio bus terminal in the Kennedy district of southwest [[Bogotá]], Colombia. In _Happy City_ it is where Charles Montgomery ends a bus ride across the city and starts to see how the system serves the poor.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | journey waypoint | End of the author's 20-minute TransMilenio ride; a rider here says his commute fell from two hours to 45 minutes. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=4.6298&mlon=-74.1717#map=16/4.6298/-74.1717) · [Google Maps](https://www.google.com/maps/search/?api=1&query=4.6298,-74.1717)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=4.6298\&mlon=-74.1717#map=16/4.6298/-74.1717) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=4.6298,-74.1717)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84c7vz65333pj7c71c16h4r)
 
 > This was Portal de Las Américas, a transit hub appointed with the flair of a bullet-train station.

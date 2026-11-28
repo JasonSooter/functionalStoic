@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Ch'angan (Prince Jen)
-created: 2026-11-17
-modified: 2026-11-25T05:12:30.880Z
-published: 2026-11-25T05:12:30.880Z
 aliases:
   - Ch'angan
   - Ch'ang-an
+title: Ch'angan (Prince Jen)
+created: 2026-11-17
+modified: 2026-11-25T05:12:31.000Z
+published: 2026-11-25T05:12:31.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ch'angan (Prince Jen).svg
 books:
   - The Remarkable Journey of Prince Jen
 categories:
@@ -14,18 +19,13 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 34.2611,108.9422
-geo_note: "inferred: the book's capital of the Kingdom of T'ang borrows the name of\
-  \ the real T'ang capital Chang'an (Xi'an); pinned at Xi'an"
+geo_note: "inferred: the book's capital of the Kingdom of T'ang borrows the name of the real T'ang capital Chang'an (Xi'an); pinned at Xi'an"
 geo_source: Wikipedia (en) Xi'an
 icon: book
 image: Attachments/Places/Ch'angan (Prince Jen).svg
 location:
   - 34.2611
   - 108.9422
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Xi'an]]"
 ---
 
@@ -34,11 +34,13 @@ within: "[[Xi'an]]"
 The royal capital of the fairy-tale Kingdom of T'ang in Lloyd Alexander's novel, named after the real T'ang capital Chang'an (today's [[Xi'an]]). Prince Jen sets out from its Celestial Palace on his journey and comes back to win it from a usurper.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Remarkable Journey of Prince Jen | Lloyd Alexander | setting | Jen leaves the Celestial Palace on his quest and returns as king, saved from the headsman when the usurper Natha is defeated. |
 
 ## The Remarkable Journey of Prince Jen — Lloyd Alexander (1991)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/319277/the-remarkable-journey-of-prince-jen-by-lloyd-alexander/9780142402252) · [Readwise highlight](https://read.readwise.io/read/01m887mkkx95b1g8qtyttqrxk3)
 
 > ONE MORNING, A RAGGED OLD MAN came hobbling to the Jade Gate of the Celestial Palace in Ch'angan.

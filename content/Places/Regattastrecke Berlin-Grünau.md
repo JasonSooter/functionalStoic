@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Regattastrecke Berlin-Grünau
-created: 2026-11-17
-modified: 2026-11-24T20:18:16.347Z
-published: 2026-11-24T20:18:16.347Z
 aliases:
   - Grünau regatta course
   - Grünau
   - Langer See regatta course
+title: Regattastrecke Berlin-Grünau
+created: 2026-11-17
+modified: 2026-11-24T20:18:16.000Z
+published: 2026-11-24T20:18:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Regattastrecke Berlin-Grünau.svg
 books:
   - The Boys in the Boat
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 52.4108
   - 13.6055
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Regattastrecke Berlin-Grünau.svg
 ---
@@ -37,7 +38,7 @@ Rowing course on the Langer See (Dahme) at Grünau, in the south-east of [[Berli
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | The Olympic course: from lane six, under Hitler's gaze from Haus West, the crew wins gold by six-tenths of a second. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.4108&mlon=13.6055#map=15/52.4108/13.6055) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.4108,13.6055)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.4108\&mlon=13.6055#map=15/52.4108/13.6055) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.4108,13.6055)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

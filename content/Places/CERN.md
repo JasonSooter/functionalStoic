@@ -1,29 +1,29 @@
 ---
 publish: true
-title: CERN
-created: 2025-10-25
-modified: 2026-11-22T05:21:58.490Z
-published: 2026-11-22T05:21:58.490Z
 aliases:
   - European Organization for Nuclear Research
+title: CERN
+created: 2025-10-25
+modified: 2026-11-22T05:21:58.000Z
+published: 2026-11-22T05:21:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/CERN.svg
 books:
   - "\"Surely You're Joking, Mr. Feynman!\": Adventures of a Curious Character"
-  - A Short History of Nearly Everything
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 46.233,6.0556
 geo_source: Wikipedia (en) CERN
 icon: book
-image: Attachments/Places/CERN.svg
 location:
   - 46.233
   - 6.0556
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Geneva]]"
+image: Attachments/Places/CERN.svg
 ---
 
 # CERN
@@ -31,14 +31,16 @@ within: "[[Geneva]]"
 European laboratory for particle physics on the French–Swiss border near Geneva. In _Surely You're Joking, Mr. Feynman!_ Feynman lectures there in his Nobel suit, and _A Short History of Nearly Everything_ uses it to show the scale of particle physics.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | "Surely You're Joking, Mr. Feynman!": Adventures of a Curious Character | Richard P. Feynman | setting | Feynman lectures in his Nobel suit; the audience boos and Weisskopf pulls off his coat, undoing the Swedish formality. |
 | A Short History of Nearly Everything | Bill Bryson | subject | A little city of three thousand staff, magnets heavier than the Eiffel Tower and a tunnel over sixteen miles round. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.233&mlon=6.0556#map=16/46.233/6.0556) · [Google Maps](https://www.google.com/maps/search/?api=1&query=46.233,6.0556)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.233\&mlon=6.0556#map=16/46.233/6.0556) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=46.233,6.0556)
 
 ## "Surely You're Joking, Mr. Feynman!": Adventures of a Curious Character — Richard P. Feynman (1985)
+
 Source: [Original](https://openlibrary.org/works/OL514629W) · [Readwise highlight](https://read.readwise.io/read/01m5kfr2jn7rbjvh66yhq16tma)
 
 > Instead of coming home immediately, I went to CERN, the European center for nuclear research in Switzerland, to give a talk.

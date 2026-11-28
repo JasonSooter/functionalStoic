@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Lake Ozark
-created: 2026-11-21
-modified: 2026-11-26T05:13:00.676Z
-published: 2026-11-26T05:13:00.676Z
 aliases:
   - Lake Ozark, Missouri
+title: Lake Ozark
+created: 2026-11-21
+modified: 2026-11-26T05:13:01.000Z
+published: 2026-11-26T05:13:01.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Ozark.svg
 books:
   - Stoner
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 38.1892
   - -92.6297
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Missouri]]"
 image: Attachments/Places/Lake Ozark.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Lake Ozark.svg
 Small resort town in the Ozarks of central Missouri. In _Stoner_ it is where William Stoner and Katherine Driscoll spend the only ten days their affair ever has together.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Stoner | John Williams | turning point | Stoner and Katherine's secret ten days in a snowbound lodge cabin over Christmas: "We will have had this week." |
 
 ## Stoner — John Williams (1965)
+
 Source: [Original](https://www.nyrb.com/products/stoner) · [Readwise highlight](https://read.readwise.io/read/01m8b4949b45932ft3aw5h7szg)
 
 > At different hours they took separate buses, and met at Lake Ozark, a resort village in the outlying mountains of the great Ozark range.

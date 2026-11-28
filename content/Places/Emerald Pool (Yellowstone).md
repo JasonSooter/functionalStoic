@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Emerald Pool (Yellowstone)
-created: 2026-11-21
-modified: 2026-11-22T14:18:02.629Z
-published: 2026-11-22T14:18:02.629Z
 aliases:
   - Emerald Pool
+title: Emerald Pool (Yellowstone)
+created: 2026-11-21
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Emerald Pool (Yellowstone).svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 44.461
   - -110.8552
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Yellowstone National Park]]"
 image: Attachments/Places/Emerald Pool (Yellowstone).svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Emerald Pool (Yellowstone).svg
 Hot spring in the Black Sand Basin, part of the Upper Geyser Basin in [[Yellowstone National Park]]. In _A Short History of Nearly Everything_ it is where the first heat-loving microbes were found, the start of the road to PCR.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | journey waypoint | Bryson stops on his way out of the park at the pool where the Brocks found the first extremophiles in 1965. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.461&mlon=-110.8552#map=16/44.461/-110.8552) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.461,-110.8552)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.461\&mlon=-110.8552#map=16/44.461/-110.8552) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.461,-110.8552)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Cowichan Lake
-created: 2026-11-17
-modified: 2026-11-24T11:20:57.158Z
-published: 2026-11-24T11:20:57.158Z
 aliases:
   - Lake Cowichan
+title: Cowichan Lake
+created: 2026-11-17
+modified: 2026-11-24T11:20:57.000Z
+published: 2026-11-24T11:20:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Cowichan Lake.svg
 books:
   - The Boys in the Boat
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 48.8167
   - -124.0333
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[British Columbia]]"
 image: Attachments/Places/Cowichan Lake.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Cowichan Lake.svg
 Long lake in the forests of southern Vancouver Island, [[British Columbia]]. In _The Boys in the Boat_ it is where George Pocock finds the ancient western red cedar for his racing shells.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | subject | Pocock finds the tight-grained old cedar he mills into the book-matched hull skins of his shells. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.8167&mlon=-124.0333#map=11/48.8167/-124.0333) · [Google Maps](https://www.google.com/maps/search/?api=1&query=48.8167,-124.0333)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.8167\&mlon=-124.0333#map=11/48.8167/-124.0333) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=48.8167,-124.0333)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m86m61p8dwngprw31sv905sz)
 
 > He found just what he wanted in the misty woods surrounding Lake Cowichan on Vancouver Island.

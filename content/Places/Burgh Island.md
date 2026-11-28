@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Burgh Island
-created: 2026-11-03
-modified: 2026-11-27T17:21:53.635Z
-published: 2026-11-27T17:21:53.635Z
 aliases:
   - Leathercombe Bay
   - the island off Leathercombe Bay
   - Burgh Island Hotel
+title: Burgh Island
+created: 2026-11-03
+modified: 2026-11-27T17:21:54.000Z
+published: 2026-11-27T17:21:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Burgh Island.svg
 books:
   - "[[Great Short Books]]"
 categories:
@@ -20,10 +25,6 @@ icon: book
 location:
   - 50.2797
   - -3.9003
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Devon]]"
 image: Attachments/Places/Burgh Island.svg
 ---
@@ -33,11 +34,13 @@ image: Attachments/Places/Burgh Island.svg
 Tidal island off the south coast of [[Devon]], England, with an Art Deco hotel. It is the real model for the island off "Leathercombe Bay" in Agatha Christie's _Evil Under the Sun_, as retold in _Great Short Books_.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Great Short Books]] | Kenneth C. Davis | setting | Evil Under the Sun's tidal island and "awfully jolly hotel", where a beautiful woman is found dead on an isolated beach. |
 
 ## Great Short Books — Kenneth C. Davis (2022)
+
 Source: [[Great Short Books]] · [Readwise highlight](https://read.readwise.io/read/01m8f027tk07s3yr4wxe50c2x6)
 
 > When Captain Roger Angmering built himself a house in the year 1782 on the island off Leathercombe Bay, it was thought the height of eccentricity on his part.

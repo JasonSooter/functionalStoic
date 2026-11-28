@@ -33,6 +33,7 @@ image: Attachments/Site Headers/Projects Hero.jpg
 - [[Projects/Smith Corona 1960s Typewriter.md|Smith Corona 1960s Typewriter]]
 - [[Bookshelf/Highlights & Notes/Articles/Staffing Your Projects.md|Staffing Your Projects]]
 - [[Projects/Stalled Threads Log.md|Stalled Threads Log]]
+- [[Projects/Superlist Review Log.md|Superlist Review Log]]
 - [[Projects/Vault Reset — Keep, Rebuild, Reset.md|Vault Reset — Keep, Rebuild, Reset]]
 
 ## Projects to Consider

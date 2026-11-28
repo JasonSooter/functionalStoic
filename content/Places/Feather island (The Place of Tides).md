@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Feather island (The Place of Tides)
-created: 2026-11-14
-modified: 2026-11-22T17:16:40.826Z
-published: 2026-11-22T17:16:40.826Z
 aliases:
   - The place of tides
   - Fjærøy
   - Fjærøyvær
+title: Feather island (The Place of Tides)
+created: 2026-11-14
+modified: 2026-11-22T17:16:41.000Z
+published: 2026-11-22T17:16:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Feather island (The Place of Tides).svg
 books:
   - "[[The Place of Tides]]"
 categories:
@@ -15,19 +20,13 @@ categories:
 color: gray
 confidence: best-guess
 coordinates: 65.707,11.846
-geo_note: "best-guess: the book names the island Fjærøy in the sea estate of Fjærøyvær,\
-  \ but no mapped island near Vega carries that name; pinned at the Vega Archipelago's\
-  \ representative point"
+geo_note: "best-guess: the book names the island Fjærøy in the sea estate of Fjærøyvær, but no mapped island near Vega carries that name; pinned at the Vega Archipelago's representative point"
 geo_source: Wikipedia (en)
 icon: book
 image: Attachments/Places/Feather island (The Place of Tides).svg
 location:
   - 65.707
   - 11.846
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vega Archipelago]]"
 ---
 
@@ -36,11 +35,12 @@ within: "[[Vega Archipelago]]"
 Fjærøy, a tiny outer island of the [[Vega Archipelago]], Norway, where Anna keeps eider ducks on an island owned by someone else. It is the title place and setting of James Rebanks's memoir, which names it but whose name matches no mapped island.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Place of Tides]] | James Rebanks | setting | Fjærøy, Anna's eiderdown island in the sea estate of Fjærøyvær, "the place of tides", where the whole spring season plays out. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=65.707&mlon=11.846#map=10/65.707/11.846) · [Google Maps](https://www.google.com/maps/search/?api=1&query=65.707,11.846)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=65.707\&mlon=11.846#map=10/65.707/11.846) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=65.707,11.846)
 
 ## The Place of Tides — James Rebanks (2024)
 

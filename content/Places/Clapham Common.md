@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Clapham Common
-created: 2026-11-21
-modified: 2026-11-22T02:23:59.510Z
-published: 2026-11-22T02:23:59.510Z
 aliases:
   - Clapham
+title: Clapham Common
+created: 2026-11-21
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Clapham Common.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 51.4578
   - -0.1494
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Clapham Common.svg
 ---
@@ -31,11 +32,12 @@ image: Attachments/Places/Clapham Common.svg
 Common and surrounding district in south London, in [[London]]. In _A Short History of Nearly Everything_ Henry Cavendish weighs the Earth in his house in Clapham, and Gideon Mantell is crippled crossing the common.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Cavendish weighs the Earth in his Clapham house-lab in 1797; in 1841 Mantell is dragged by his horses across the common. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.4578&mlon=-0.1494#map=16/51.4578/-0.1494) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.4578,-0.1494)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.4578\&mlon=-0.1494#map=16/51.4578/-0.1494) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.4578,-0.1494)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

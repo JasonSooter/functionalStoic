@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Heidelberg Castle
-created: 2026-11-26
-modified: 2026-11-27T14:16:52.325Z
-published: 2026-11-27T14:16:52.325Z
 aliases:
   - Heidelberger Schloss
   - Schloss Heidelberg
+title: Heidelberg Castle
+created: 2026-11-26
+modified: 2026-11-27T14:16:52.000Z
+published: 2026-11-27T14:16:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Heidelberg Castle.svg
 books:
   - "[[German - How to Speak and Write It]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 49.41
   - 8.716
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Heidelberg]]"
 image: Attachments/Places/Heidelberg Castle.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Heidelberg Castle.svg
 Ruined castle above the Neckar in [[Heidelberg]], Baden-Württemberg. In _German: How to Speak and Write It_ a full-page photograph of the town and its castle introduces Germany's foremost university town.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German - How to Speak and Write It\|German: How to Speak and Write It]] | Joseph Rosenberg | subject | A full-page plate presents Heidelberg as Germany's foremost university town and its ruined castle as a chief national monument. |
 
 ## German: How to Speak and Write It — Joseph Rosenberg (1962)
+
 Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://read.readwise.io/read/01kn8s67hvf9rgeqeway3f23jn)
 
 > Germany’s foremost university town stands on the Neckar near its confluence with the Rhine. For nearly six hundred years it has enjoyed a world-wide reputation as a seat of learning, and it still retains many old buildings which preserve the medieval appearance of the town. The ruined castle is one of the chief monuments of Germany.

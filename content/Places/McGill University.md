@@ -1,11 +1,16 @@
 ---
 publish: true
-title: McGill University
-created: 2026-11-21
-modified: 2026-11-22T05:23:41.430Z
-published: 2026-11-22T05:23:41.430Z
 aliases:
   - McGill
+title: McGill University
+created: 2026-11-21
+modified: 2026-11-22T05:23:41.000Z
+published: 2026-11-22T05:23:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/McGill University.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 45.505
   - -73.5775
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montreal]]"
 image: Attachments/Places/McGill University.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/McGill University.svg
 University in downtown [[Montreal]], Quebec. In _A Short History of Nearly Everything_ it is where Rutherford's rise begins.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | journey waypoint | Feeling stuck at the Cavendish, Rutherford takes a post here and begins his long, steady rise. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.505&mlon=-73.5775#map=16/45.505/-73.5775) · [Google Maps](https://www.google.com/maps/search/?api=1&query=45.505,-73.5775)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=45.505\&mlon=-73.5775#map=16/45.505/-73.5775) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=45.505,-73.5775)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

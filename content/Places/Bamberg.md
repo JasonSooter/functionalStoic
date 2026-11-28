@@ -2,8 +2,13 @@
 publish: true
 title: Bamberg
 created: 2026-11-17
-modified: 2026-11-24T02:20:50.894Z
-published: 2026-11-24T02:20:50.894Z
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bamberg.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -17,10 +22,6 @@ icon: book
 location:
   - 49.8914
   - 10.8869
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Bavaria]]"
 image: Attachments/Places/Bamberg.svg
 ---
@@ -36,6 +37,7 @@ Old cathedral town in Upper Franconia, northern [[Bavaria]]. In _The Son and Hei
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Wounded in the leg, Frans sends Wera a telegram from a hospital in Bamberg and greets her with a sarcastic "Heil Hitlerchen". |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9k1fpbz2z7rkg6b34fhq)
 
 > Before long, my father was wounded in the leg and taken to a hospital in Bamberg.

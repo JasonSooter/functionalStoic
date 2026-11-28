@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Groot Hertoginnelaan
-created: 2026-11-17
-modified: 2026-11-24T02:20:51.046Z
-published: 2026-11-24T02:20:51.046Z
 aliases:
   - Groot Hertoginnelaan 128
+title: Groot Hertoginnelaan
+created: 2026-11-17
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Groot Hertoginnelaan.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.0842
   - 4.2806
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[The Hague]]"
 image: Attachments/Places/Groot Hertoginnelaan.svg
 ---
@@ -37,6 +38,7 @@ Elegant avenue in the Duinoord and Zorgvliet area of [[The Hague]]. In _The Son 
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | Forced out of the family villa in 1950, Wera keeps house at a guesthouse at no. 128 and shares a divided attic room with her son. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85na156xwvyzatetxtdpfbj)
 
 > Life on The Hague’s elegant Groot Hertoginnelaan was extremely difficult for my mother and me.

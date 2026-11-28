@@ -1,16 +1,20 @@
 ---
 publish: true
-title: Zuckerman Farm
-created: 2026-01-04
-modified: 2026-11-27T17:18:27.056Z
-published: 2026-11-27T17:18:27.056Z
 aliases:
   - Homer Zuckerman's farm
   - Zuckerman place
   - Zuckerman's barn
+title: Zuckerman Farm
+created: 2026-01-04
+modified: 2026-11-27T17:18:27.000Z
+published: 2026-11-27T17:18:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Zuckerman Farm.svg
 books:
   - "[[Charlotte's Web]]"
-  - "[[Great Short Books]]"
 categories:
   - "[[Places]]"
 color: purple
@@ -22,10 +26,6 @@ icon: book
 location:
   - 44.2942
   - -68.555
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Maine]]"
 image: Attachments/Places/Zuckerman Farm.svg
 ---
@@ -41,9 +41,10 @@ Fictional farm in E. B. White's _Charlotte's Web_, pinned at its real-world mode
 | [[Charlotte's Web]] | E. B. White | setting | Wilbur goes to live in the manure pile in the cellar of Zuckerman's barn, where he meets Charlotte, Templeton and the other animals. |
 | [[Great Short Books]] | Kenneth C. Davis | setting | The "extraordinary universe" of Zuckerman's barn, and White's saltwater farm in North Brooklin, Maine, where the book was inspired. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.2942&mlon=-68.555#map=16/44.2942/-68.555) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.2942,-68.555)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.2942\&mlon=-68.555#map=16/44.2942/-68.555) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.2942,-68.555)
 
 ## Charlotte's Web — E. B. White (1952)
+
 Source: [[Charlotte's Web]] · [Original](https://openlibrary.org/works/OL483391W) · [Readwise highlight](https://read.readwise.io/read/01m5dr0ps63srz2ytrjxmm62m2)
 
 > It was the kind of barn that children like to play in. And the whole thing was owned by Fern’s uncle, Mr. Homer L. Zuckerman.

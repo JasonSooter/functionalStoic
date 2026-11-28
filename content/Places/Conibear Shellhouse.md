@@ -2,8 +2,13 @@
 publish: true
 title: Conibear Shellhouse
 created: 2026-11-17
-modified: 2026-11-24T20:21:43.763Z
-published: 2026-11-24T20:21:43.763Z
+modified: 2026-11-24T20:21:44.000Z
+published: 2026-11-24T20:21:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Conibear Shellhouse.svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -16,10 +21,6 @@ icon: book
 location:
   - 47.6528
   - -122.2998
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[University of Washington]]"
 image: Attachments/Places/Conibear Shellhouse.svg
 ---
@@ -29,13 +30,15 @@ image: Attachments/Places/Conibear Shellhouse.svg
 The University of Washington's rowing boathouse on Union Bay, built in 1949, at the [[University of Washington]] in Seattle. In _The Boys in the Boat_ the gold-medal shell Husky Clipper hangs from its dining-commons ceiling today.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | The Husky Clipper hangs over the dining commons, where each October the freshman coach tells new rowers her story. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6528&mlon=-122.2998#map=17/47.6528/-122.2998) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.6528,-122.2998)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6528\&mlon=-122.2998#map=17/47.6528/-122.2998) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.6528,-122.2998)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m87k3rnreenb1aj66jwkbtdv)
 
 > Today she is in Washington’s Conibear Shellhouse, a spacious open building built in 1949 and recently renovated.

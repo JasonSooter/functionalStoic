@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Agra Fort
-created: 2026-11-26
-modified: 2026-11-27T12:31:13.665Z
-published: 2026-11-27T12:31:13.665Z
 aliases:
   - Agra
+title: Agra Fort
+created: 2026-11-26
+modified: 2026-11-27T12:31:14.000Z
+published: 2026-11-27T12:31:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Agra Fort.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 27.1795
   - 78.0211
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[India]]"
 image: Attachments/Places/Agra Fort.svg
 ---

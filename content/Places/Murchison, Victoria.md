@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Murchison, Victoria
-created: 2026-11-21
-modified: 2026-11-22T14:19:57.081Z
-published: 2026-11-22T14:19:57.081Z
 aliases:
   - Murchison
+title: Murchison, Victoria
+created: 2026-11-21
+modified: 2026-11-22T14:19:57.000Z
+published: 2026-11-22T14:19:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Murchison, Victoria.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -36.6167
   - 145.2167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Australia]]"
 image: Attachments/Places/Murchison, Victoria.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Murchison, Victoria.svg
 Small town in the Goulburn Valley of Victoria, [[Australia]]. In _A Short History of Nearly Everything_ it is where the Murchison meteorite fell in 1969, carrying amino acids from space.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | A 1969 fireball rains carbonaceous chondrite on the town; the fragments hold 74 amino acids. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-36.6167&mlon=145.2167#map=16/-36.6167/145.2167) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-36.6167,145.2167)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-36.6167\&mlon=145.2167#map=16/-36.6167/145.2167) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-36.6167,145.2167)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

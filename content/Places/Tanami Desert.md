@@ -2,8 +2,13 @@
 publish: true
 title: Tanami Desert
 created: 2026-11-21
-modified: 2026-11-22T05:27:18.886Z
-published: 2026-11-22T05:27:18.886Z
+modified: 2026-11-22T05:27:19.000Z
+published: 2026-11-22T05:27:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Tanami Desert.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -17,10 +22,6 @@ icon: book
 location:
   - -20
   - 130
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Northern Territory]]"
 image: Attachments/Places/Tanami Desert.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Tanami Desert.svg
 A remote desert in Australia's [[Northern Territory]]. In _A Short History of Nearly Everything_ Eugene Shoemaker dies there in a car crash.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Searching the outback for impact sites, Shoemaker is killed in a collision on a dirt track. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-20.0&mlon=130.0#map=5/-20.0/130.0) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-20.0,130.0)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-20.0\&mlon=130.0#map=5/-20.0/130.0) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-20.0,130.0)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

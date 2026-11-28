@@ -1,11 +1,16 @@
 ---
 publish: true
-title: East Pintler Peak
-created: 2026-11-21
-modified: 2026-11-26T08:18:33.134Z
-published: 2026-11-26T08:18:33.134Z
 aliases:
   - East Pintlar Peak
+title: East Pintler Peak
+created: 2026-11-21
+modified: 2026-11-26T08:18:33.000Z
+published: 2026-11-26T08:18:33.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/East Pintler Peak.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/East Pintler Peak.svg
 location:
   - 45.9483
   - -113.5003
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -36,6 +37,7 @@ Summit in the Anaconda-Pintler Wilderness, Montana (the book spells it Pintlar).
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Eric insists on the summit in the rain ("I'm going to get above the clouds if it kills me") and is rewarded with a golden sunset. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berytf87k9pg5p2k3hbsfk)
 
 > East Pintlar Peak stood just south of us, and beyond the towering mountain I could see patches of blue sky.

@@ -2,8 +2,13 @@
 publish: true
 title: Great Divide Basin
 created: 2026-11-21
-modified: 2026-11-26T11:16:27.888Z
-published: 2026-11-26T11:16:27.888Z
+modified: 2026-11-26T11:16:28.000Z
+published: 2026-11-26T11:16:28.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Great Divide Basin.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -18,10 +23,6 @@ image: Attachments/Places/Great Divide Basin.svg
 location:
   - 42.0003
   - -107.9839
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Wyoming]]"
 ---
 
@@ -36,6 +37,7 @@ Endorheic basin in south-central Wyoming where the Continental Divide splits in 
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | subject | Lost, out of water and drinking from a kerosene barrel before reaching Highway 80. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs27wc44nsw4vev4xhac8d)
 
 > Tim stood atop the ridge, his arms thrust skyward before the wasteland of the Great Divide Basin, which stretched to the horizon.

@@ -2,12 +2,16 @@
 publish: true
 title: Georges Bank
 created: 2025-08-29
-modified: 2026-11-22T08:23:32.165Z
-published: 2026-11-22T08:23:32.165Z
+modified: 2026-11-22T08:23:32.000Z
+published: 2026-11-22T08:23:32.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Georges Bank.svg
 aliases: []
 books:
   - "[[Cod]]"
-  - A Short History of Nearly Everything
 categories:
   - "[[Places]]"
 color: purple
@@ -18,10 +22,6 @@ icon: book
 location:
   - 41.21
   - -67.3811
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Massachusetts]]"
 image: Attachments/Places/Georges Bank.svg
 ---
@@ -37,9 +37,10 @@ Shallow fishing bank in the Atlantic off Cape Cod and Nova Scotia. In _Cod_ it i
 | [[Cod]] | Mark Kurlansky | subject | Gloucester's deadly cod ground, split with Canada and, by the 1990s, the last Atlantic bank still fished for cod. |
 | A Short History of Nearly Everything | Bill Bryson | subject | One of the vast cod banks Cabot found, bigger than Massachusetts; part of Bryson's story of overfishing. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.21&mlon=-67.3811#map=10/41.21/-67.3811) · [Google Maps](https://www.google.com/maps/search/?api=1&query=41.21,-67.3811)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.21\&mlon=-67.3811#map=10/41.21/-67.3811) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=41.21,-67.3811)
 
 ## Cod: A Biography of the Fish That Changed the World — Mark Kurlansky (1997)
+
 Source: [[Cod]] · [Original](https://www.penguin.co.uk/books/1032753/cod) · [Readwise highlight](https://read.readwise.io/read/01m5kksda6y3nd3gzvjx24088v)
 
 > From Newfoundland to southern New England, there is a series of shallow areas called banks, the southernmost being Georges Bank off of Massachusetts, which is larger than the state.

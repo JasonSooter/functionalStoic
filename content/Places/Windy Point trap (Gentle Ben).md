@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Windy Point trap (Gentle Ben)
-created: 2026-11-23
-modified: 2026-11-27T02:14:39.163Z
-published: 2026-11-27T02:14:39.163Z
 aliases:
   - Windy Point trap
   - Windy Point
+title: Windy Point trap (Gentle Ben)
+created: 2026-11-23
+modified: 2026-11-27T02:14:39.000Z
+published: 2026-11-27T02:14:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Windy Point trap (Gentle Ben).svg
 books:
   - Gentle Ben
 categories:
@@ -14,19 +19,13 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 60.3819,-146.4569
-geo_note: "inferred: the trap's spawning-stream meadow is the one Jones finds Ben\
-  \ in on the seaward side of Hinchinbrook Island, an hour from Constantine Harbor;\
-  \ pinned at the island's representative point"
+geo_note: "inferred: the trap's spawning-stream meadow is the one Jones finds Ben in on the seaward side of Hinchinbrook Island, an hour from Constantine Harbor; pinned at the island's representative point"
 geo_source: Wikipedia (en)
 icon: book
 image: Attachments/Places/Windy Point trap (Gentle Ben).svg
 location:
   - 60.3819
   - -146.4569
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Hinchinbrook Island (Alaska)]]"
 ---
 
@@ -35,6 +34,7 @@ within: "[[Hinchinbrook Island (Alaska)]]"
 Fictional salmon fish trap and shore cabin on a brown-bear island in Prince William Sound, pinned on [[Hinchinbrook Island (Alaska)|Hinchinbrook Island]]. In _Gentle Ben_ it is where the Andersens spend their second summer, find Ben again and settle his fate.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Gentle Ben | Walt Morey | setting | Karl watches the trap from a log cabin a mile from Ben's spawning stream; Ben saves the trap and the lumberman King, and the ending is settled here. |

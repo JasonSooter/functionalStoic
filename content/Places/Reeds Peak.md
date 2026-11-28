@@ -2,8 +2,13 @@
 publish: true
 title: Reeds Peak
 created: 2026-11-21
-modified: 2026-11-26T11:17:15.476Z
-published: 2026-11-26T11:17:15.476Z
+modified: 2026-11-26T11:17:15.000Z
+published: 2026-11-26T11:17:15.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Reeds Peak.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Reeds Peak.svg
 location:
   - 33.1426
   - -107.8542
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Mexico]]"
 ---
 
@@ -35,6 +36,7 @@ Highest peak of the Black Range in the Gila National Forest, New Mexico. Eric's 
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | The last summit: a fire-tower view over the Black Range before the descent to the desert. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2x4t6hgd3pk2cc42r9qw)
 
 > Not having anticipated the difficulty of the terrain, my progress toward Reeds Peak ran three hours overtime, and I didn't arrive at a good point of attack for the summit until early afternoon.

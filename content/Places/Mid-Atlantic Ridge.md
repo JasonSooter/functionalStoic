@@ -2,8 +2,13 @@
 publish: true
 title: Mid-Atlantic Ridge
 created: 2026-11-21
-modified: 2026-11-22T05:28:08.011Z
-published: 2026-11-22T05:28:08.011Z
+modified: 2026-11-22T05:28:08.000Z
+published: 2026-11-22T05:28:08.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mid-Atlantic Ridge.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -17,10 +22,6 @@ icon: book
 location:
   - 71.1
   - -8.2
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Mid-Atlantic Ridge.svg
 ---
 
@@ -29,11 +30,12 @@ image: Attachments/Places/Mid-Atlantic Ridge.svg
 The undersea mountain range running down the middle of the Atlantic Ocean. In _A Short History of Nearly Everything_ its central rift leads to the theory of seafloor spreading.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | A rift down the ridge's middle and 1960 cores show new seafloor forming there: the road to plate tectonics. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=71.1&mlon=-8.2#map=5/71.1/-8.2) · [Google Maps](https://www.google.com/maps/search/?api=1&query=71.1,-8.2)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=71.1\&mlon=-8.2#map=5/71.1/-8.2) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=71.1,-8.2)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

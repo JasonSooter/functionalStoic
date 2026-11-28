@@ -1,12 +1,17 @@
 ---
 publish: true
-title: UFA-Palast am Zoo
-created: 2026-11-17
-modified: 2026-11-24T20:21:43.743Z
-published: 2026-11-24T20:21:43.743Z
 aliases:
   - Ufa-Palast am Zoo
   - Zoo Palast
+title: UFA-Palast am Zoo
+created: 2026-11-17
+modified: 2026-11-24T20:21:44.000Z
+published: 2026-11-24T20:21:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/UFA-Palast am Zoo.svg
 books:
   - The Boys in the Boat
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.5061
   - 13.3342
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/UFA-Palast am Zoo.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/UFA-Palast am Zoo.svg
 Grand cinema by Berlin's Zoologischer Garten in Charlottenburg, [[Berlin]]. In _The Boys in the Boat_ Leni Riefenstahl's _Olympia_ premieres there in April 1938 before Hitler and the Nazi elite.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | turning point | Olympia premieres to wild applause on April 20, 1938; the next day Hitler plans the seizure of the Sudetenland. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5061&mlon=13.3342#map=17/52.5061/13.3342) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.5061,13.3342)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5061\&mlon=13.3342#map=17/52.5061/13.3342) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.5061,13.3342)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m87k3q3g2a9gj2mb4ewf40af)
 
 > Hitler and the entire Nazi elite were there, along with ambassadors and envoys from more than forty nations, including the United States and Great Britain.

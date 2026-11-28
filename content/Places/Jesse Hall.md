@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Jesse Hall
-created: 2026-11-21
-modified: 2026-11-26T05:12:45.549Z
-published: 2026-11-26T05:12:45.549Z
 aliases:
   - Francis Quadrangle columns
   - The Columns
+title: Jesse Hall
+created: 2026-11-21
+modified: 2026-11-26T05:12:46.000Z
+published: 2026-11-26T05:12:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Jesse Hall.svg
 books:
   - Stoner
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 38.9453
   - -92.3288
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[University of Missouri]]"
 image: Attachments/Places/Jesse Hall.svg
 ---

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: St. Louis
-created: 2026-10-20T13:52:39.000Z
-modified: 2026-11-28T14:15:08.211Z
-published: 2026-11-28T14:15:08.211Z
 aliases:
   - Saint Louis
+title: St. Louis
+created: 2026-11-21
+modified: 2026-11-28T14:15:08.000Z
+published: 2026-11-28T14:15:08.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/St Louis.svg
 books:
   - Stoner
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 38.6272
   - -90.1978
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/St Louis.svg
 ---
 

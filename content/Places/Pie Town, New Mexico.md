@@ -2,8 +2,13 @@
 publish: true
 title: Pie Town, New Mexico
 created: 2026-11-21
-modified: 2026-11-26T11:17:11.992Z
-published: 2026-11-26T11:17:11.992Z
+modified: 2026-11-26T11:17:12.000Z
+published: 2026-11-26T11:17:12.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Pie Town, New Mexico.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Pie Town, New Mexico.svg
 location:
   - 34.34
   - -108.1708
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Mexico]]"
 ---
 
@@ -35,6 +36,7 @@ Small town on US 60 in Catron County, New Mexico. Eric camps beyond it before th
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | A forest camp beyond Pie Town, then the storms of the Alegros summits. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2w01bv8sskeda75r6ben)
 
 > That night I camped in a forest beyond Pie Town at the base of Alegros Mountain, and the next morning, I climbed the trails of the 9,000-foot summits beyond Alegros.

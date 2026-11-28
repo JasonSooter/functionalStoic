@@ -2,8 +2,13 @@
 publish: true
 title: Mauritius
 created: 2026-11-21
-modified: 2026-11-23T05:22:40.144Z
-published: 2026-11-23T05:22:40.144Z
+modified: 2026-11-23T05:22:40.000Z
+published: 2026-11-23T05:22:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mauritius.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -17,10 +22,6 @@ icon: book
 location:
   - -20.2
   - 57.5
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Mauritius.svg
 ---
 
@@ -29,13 +30,15 @@ image: Attachments/Places/Mauritius.svg
 Island nation in the Indian Ocean, east of Madagascar. In _A Short History of Nearly Everything_ it is where the dodo was hunted out of existence in the 1680s.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | While Halley and Newton were finishing the Principia, the last dodos were being killed off here by sailors and their animals. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-20.2&mlon=57.5#map=9/-20.2/57.5) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-20.2,57.5)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-20.2\&mlon=57.5#map=9/-20.2/57.5) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-20.2,57.5)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m83dbc0szw3pp2frhyex7bn0)
 
 > a rather less desirable milestone was being passed on the island of Mauritius, far out in the Indian Ocean some eight hundred miles off the east coast of Madagascar.

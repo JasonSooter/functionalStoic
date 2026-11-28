@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mount St Helens
-created: 2026-11-21
-modified: 2026-11-22T14:19:57.037Z
-published: 2026-11-22T14:19:57.037Z
 aliases:
   - Mount St. Helens
   - Mt St Helens
+title: Mount St Helens
+created: 2026-11-21
+modified: 2026-11-22T14:19:57.000Z
+published: 2026-11-22T14:19:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount St Helens.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 46.1912
   - -122.1944
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington (state)]]"
 image: Attachments/Places/Mount St Helens.svg
 ---
@@ -31,11 +32,12 @@ image: Attachments/Places/Mount St Helens.svg
 Volcano in the Cascade Range of [[Washington (state)|Washington]], USA. In _A Short History of Nearly Everything_ its 1980 eruption is the case study of a volcano everyone misread.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Two months of rumbling, a bulging flank nobody read correctly, then the lateral blast of 18 May 1980. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.1912&mlon=-122.1944#map=16/46.1912/-122.1944) · [Google Maps](https://www.google.com/maps/search/?api=1&query=46.1912,-122.1944)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=46.1912\&mlon=-122.1944#map=16/46.1912/-122.1944) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=46.1912,-122.1944)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

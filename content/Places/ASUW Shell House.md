@@ -1,12 +1,17 @@
 ---
 publish: true
-title: ASUW Shell House
-created: 2026-11-17
-modified: 2026-11-24T17:17:13.438Z
-published: 2026-11-24T17:17:13.438Z
 aliases:
   - Washington shell house
   - Conibear Shellhouse (old)
+title: ASUW Shell House
+created: 2026-11-17
+modified: 2026-11-24T17:17:13.000Z
+published: 2026-11-24T17:17:13.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/ASUW Shell House.svg
 books:
   - The Boys in the Boat
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/ASUW Shell House.svg
 location:
   - 47.6478
   - -122.3
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[University of Washington]]"
 ---
 
@@ -36,7 +37,7 @@ Former Navy seaplane hangar on the Montlake Cut at the [[University of Washingto
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | Freshmen sign up in the old seaplane hangar; in its loft Pocock teaches Joe to trust his crew, and christens the Husky Clipper. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6478&mlon=-122.3#map=16/47.6478/-122.3) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.6478,-122.3)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6478\&mlon=-122.3#map=16/47.6478/-122.3) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.6478,-122.3)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

@@ -1,11 +1,15 @@
 ---
 publish: true
-title: Sunnyside Piazza
-created: 2026-11-15
-modified: 2026-11-23T17:17:12.151Z
-published: 2026-11-23T17:17:12.151Z
 aliases:
   - SE 33rd Avenue and SE Yamhill Street (Portland)
+title: Sunnyside Piazza
+created: 2026-11-15
+modified: 2026-11-23T17:17:12.000Z
+published: 2026-11-23T17:17:12.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books:
   - Happy City
 categories:
@@ -13,10 +17,6 @@ categories:
 color: purple
 geo_status: needs-pin
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Portland, Oregon]]"
 ---
 
@@ -25,11 +25,13 @@ within: "[[Portland, Oregon]]"
 Intersection repair at SE 33rd Avenue and SE Yamhill Street in the Sunnyside neighbourhood of [[Portland, Oregon]]. In _Happy City_ it is where a public-health researcher measured what painting a street does to a neighbourhood.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | case study | A sunflower mural, cob wall and gazebo; surveys show less depression and crime after the repair. |
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84ph8y25t69cbwcqcn3edsv)
 
 > In 2001, after nine months of potlucks, workshops, and block parties, dozens of neighbors came together to paint a giant sunflower mural across the intersection of Southeast Thirty-third Avenue and Yamhill Street.

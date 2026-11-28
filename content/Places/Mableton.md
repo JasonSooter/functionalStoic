@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Mableton
-created: 2026-11-15
-modified: 2026-11-23T17:18:41.285Z
-published: 2026-11-23T17:18:41.285Z
 aliases:
   - Mableton, Georgia
+title: Mableton
+created: 2026-11-15
+modified: 2026-11-23T17:18:41.000Z
+published: 2026-11-23T17:18:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mableton.svg
 books:
   - Happy City
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 33.8183
   - -84.5761
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Atlanta]]"
 image: Attachments/Places/Mableton.svg
 ---
@@ -35,9 +36,10 @@ Suburban community in Cobb County, west of [[Atlanta]], Georgia, USA. In _Happy 
 |---|---|---|---|
 | Happy City | Charles Montgomery | setting | A town square is illegal under Cobb County rules, so residents write a new form-based code, and the county adopts it. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.8183&mlon=-84.5761#map=13/33.8183/-84.5761) · [Google Maps](https://www.google.com/maps/search/?api=1&query=33.8183,-84.5761)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.8183\&mlon=-84.5761#map=13/33.8183/-84.5761) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=33.8183,-84.5761)
 
 ## Sub-places
+
 _None yet._
 
 ## Happy City — Charles Montgomery (2013)

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Ngurdoto Mountain Lodge
-created: 2026-11-24
-modified: 2026-11-27T11:20:05.238Z
-published: 2026-11-27T11:20:05.238Z
 aliases:
   - TEDGlobal 2007
   - Arusha
+title: Ngurdoto Mountain Lodge
+created: 2026-11-24
+modified: 2026-11-27T11:20:05.000Z
+published: 2026-11-27T11:20:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ngurdoto Mountain Lodge.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -3.3431
   - 36.8675
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Tanzania]]"
 image: Attachments/Places/Ngurdoto Mountain Lodge.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Ngurdoto Mountain Lodge.svg
 Conference hotel about thirty kilometres outside Arusha, in northern Tanzania. In _The Boy Who Harnessed the Wind_ it hosts the 2007 TED conference where William Kamkwamba gets a standing ovation.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | turning point | TEDGlobal 2007: William's first internet search, his halting talk and the standing ovation that changes his life. |
 
 ## The Boy Who Harnessed the Wind — William Kamkwamba and Bryan Mealer (2009)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/314792/the-boy-who-harnessed-the-wind-by-william-kamkwamba-and-bryan-mealer/9780593866894) · [Readwise highlight](https://read.readwise.io/read/01m8ebddasrda013wpeep62rzx)
 
 > The conference was held at the Ngurdoto Mountain Lodge about thirty kilometers outside Arusha.

@@ -2,8 +2,13 @@
 publish: true
 title: Peachtree Center
 created: 2026-11-15
-modified: 2026-11-23T11:24:23.113Z
-published: 2026-11-23T11:24:23.113Z
+modified: 2026-11-23T11:24:23.000Z
+published: 2026-11-23T11:24:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Peachtree Center.svg
 aliases: []
 books:
   - Happy City
@@ -16,10 +21,6 @@ icon: book
 location:
   - 33.7604
   - -84.3877
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Atlanta]]"
 image: Attachments/Places/Peachtree Center.svg
 ---
@@ -29,13 +30,15 @@ image: Attachments/Places/Peachtree Center.svg
 Office and retail complex linked by skyways in downtown [[Atlanta]]. In _Happy City_ its food court is where the author meets a commuter who walks about three hundred steps a day.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | setting | Lucy drives in from Clayton County, parks in a deck and takes a skyway to her desk: maybe three hundred footsteps. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.7604&mlon=-84.3877#map=17/33.7604/-84.3877) · [Google Maps](https://www.google.com/maps/search/?api=1&query=33.7604,-84.3877)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.7604\&mlon=-84.3877#map=17/33.7604/-84.3877) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=33.7604,-84.3877)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m841xnp7hzye52b19prfy84e)
 
 > I was naive enough to ask that question of a fellow diner I met in the food court of the bunkerlike Peachtree Center in downtown Atlanta.

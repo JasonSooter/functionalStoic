@@ -1,12 +1,16 @@
 ---
 publish: true
-title: Berolina (Berlin)
-created: 2026-11-15
-modified: 2026-11-23T08:17:22.825Z
-published: 2026-11-23T08:17:22.825Z
 aliases:
   - Berolina housing cooperative
   - Wohnungsbaugenossenschaft Berolina
+title: Berolina (Berlin)
+created: 2026-11-15
+modified: 2026-11-23T08:17:23.000Z
+published: 2026-11-23T08:17:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books:
   - Happy City
 categories:
@@ -14,10 +18,6 @@ categories:
 color: purple
 geo_status: needs-pin
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 ---
 
@@ -26,11 +26,13 @@ within: "[[Berlin]]"
 Large housing cooperative of modernist blocks in the former East [[Berlin]]. In _Happy City_ its residents turn an unused lawn into a community garden.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | setting | Elderly residents plant a garden on the lawn between long modernist blocks, turning dead space into a "social machine". |
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m83qjhbq2650r5p8bejz0r95)
 
 > In the summer of 2012, I met up with a group of elderly women on a lawn in the heart of Berolina, a massive Soviet housing cooperative in the former East Berlin.

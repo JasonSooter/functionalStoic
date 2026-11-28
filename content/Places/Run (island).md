@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Run
-created: 2026-11-22
-modified: 2026-11-27T12:27:23.620Z
-published: 2026-11-27T12:27:23.620Z
 aliases:
   - Pulau Run
   - Rhun
   - Pulorin
+title: Run
+created: 2026-11-22
+modified: 2026-11-27T12:27:24.000Z
+published: 2026-11-27T12:27:24.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Run (island).svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - -4.5572
   - 129.6838
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Banda Islands]]"
 image: Attachments/Places/Run (island).svg
 ---

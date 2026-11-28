@@ -2,17 +2,17 @@
 publish: true
 title: Nebraska
 created: 2026-10-23T22:34:56.000Z
-modified: 2026-11-28T05:15:28.862Z
-published: 2026-11-28T05:15:28.862Z
+modified: 2026-11-28T05:15:29.000Z
+published: 2026-11-28T05:15:29.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Nebraska

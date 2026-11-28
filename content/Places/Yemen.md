@@ -1,19 +1,19 @@
 ---
 publish: true
 title: Yemen
-created: 2026-11-27T12:25:48.118Z
-modified: 2026-11-27T12:25:48.118Z
-published: 2026-11-27T12:25:48.118Z
+created: 2026-11-27T12:25:48.000Z
+modified: 2026-11-27T12:25:48.000Z
+published: 2026-11-27T12:25:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Yemen

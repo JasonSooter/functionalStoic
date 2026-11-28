@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Big Bone Lick
-created: 2026-11-21
-modified: 2026-11-22T02:23:59.666Z
-published: 2026-11-22T02:23:59.666Z
 aliases:
   - Big Bone Lick State Historic Site
+title: Big Bone Lick
+created: 2026-11-21
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Big Bone Lick.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 38.8814
   - -84.7445
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Kentucky]]"
 image: Attachments/Places/Big Bone Lick.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Big Bone Lick.svg
 Salt-lick site in Boone County, [[Kentucky]]. In _A Short History of Nearly Everything_ it yields the first bones of the "great American incognitum," the mastodon.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | First bones of the "great American incognitum" come from here, ammunition for Americans against Buffon's claim of puny New World fauna. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=38.8814&mlon=-84.7445#map=16/38.8814/-84.7445) · [Google Maps](https://www.google.com/maps/search/?api=1&query=38.8814,-84.7445)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=38.8814\&mlon=-84.7445#map=16/38.8814/-84.7445) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=38.8814,-84.7445)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

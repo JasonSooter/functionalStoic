@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Founders' Hall
-created: 2026-11-22
-modified: 2026-11-22T20:27:25.877Z
-published: 2026-11-22T20:27:25.877Z
 aliases:
   - Founders Hall
   - Founders' Hall
+title: Founders' Hall
+created: 2026-11-22
+modified: 2026-11-22T20:27:26.000Z
+published: 2026-11-22T20:27:26.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Founders' Hall (Lothbury).svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 51.5147
   - -0.0894
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[City of London]]"
 image: Attachments/Places/Founders' Hall (Lothbury).svg
 ---

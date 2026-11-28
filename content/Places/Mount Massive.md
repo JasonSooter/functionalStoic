@@ -2,8 +2,13 @@
 publish: true
 title: Mount Massive
 created: 2026-11-21
-modified: 2026-11-26T11:16:54.532Z
-published: 2026-11-26T11:16:54.532Z
+modified: 2026-11-26T11:16:55.000Z
+published: 2026-11-26T11:16:55.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Massive.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Mount Massive.svg
 location:
   - 39.1875
   - -106.4757
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Colorado]]"
 ---
 
@@ -35,6 +36,7 @@ Second-highest peak in Colorado, in the Sawatch Range near Leadville. Eric nearl
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Eric quits on the endless slope, tries once more at sunset and sees 'all of Colorado'. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2ksk2f0vrfbv1a0ke9ks)
 
 > But the view was not really what drove me upward; Massive was a landmark, and I had to leave my footprints upon its summit.

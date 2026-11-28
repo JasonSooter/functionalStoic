@@ -2,18 +2,18 @@
 publish: true
 title: Czech Republic
 created: 2026-10-21T14:12:18.000Z
-modified: 2026-11-23T23:16:08.845Z
-published: 2026-11-23T23:16:08.845Z
+modified: 2026-11-23T23:16:09.000Z
+published: 2026-11-23T23:16:09.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Czech Republic

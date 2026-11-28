@@ -2,8 +2,13 @@
 publish: true
 title: Bacharach
 created: 2026-11-26
-modified: 2026-11-27T14:16:52.305Z
-published: 2026-11-27T14:16:52.305Z
+modified: 2026-11-27T14:16:52.000Z
+published: 2026-11-27T14:16:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bacharach.svg
 aliases: []
 books:
   - "[[German - How to Speak and Write It]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 50.0667
   - 7.7667
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rhineland-Palatinate]]"
 image: Attachments/Places/Bacharach.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Bacharach.svg
 Small wine town in the Rhine Gorge, [[Rhineland-Palatinate]]. In _German: How to Speak and Write It_ it is the viewpoint of the book's frontispiece, a picture of the Rhine taken from the vineyard terraces above the town.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German - How to Speak and Write It\|German: How to Speak and Write It]] | Joseph Rosenberg | subject | The frontispiece shows the Rhine, "chief waterway of Germany", from the vineyard terraces above Bacharach in the gorge. |
 
 ## German: How to Speak and Write It — Joseph Rosenberg (1962)
+
 Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://read.readwise.io/read/01kn8qvmp0nfpexh4f1ktnk4s7)
 
 > This picture is taken from the steep vineyard terraces above the little town of Bacharach, in the picturesque 80-mile gorge through which the river flows.

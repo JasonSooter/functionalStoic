@@ -1,20 +1,20 @@
 ---
 publish: true
-title: Kenai, Alaska
-created: 2026-11-26T23:15:11.278Z
-modified: 2026-11-27T02:14:51.939Z
-published: 2026-11-27T02:14:51.939Z
 aliases:
   - Kenai
+title: Kenai, Alaska
+created: 2026-11-27T02:14:52.000Z
+modified: 2026-11-27T02:14:52.000Z
+published: 2026-11-27T02:14:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Alaska]]"
 ---
 

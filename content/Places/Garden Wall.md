@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Garden Wall
-created: 2026-11-21
-modified: 2026-11-26T08:17:56.620Z
-published: 2026-11-26T08:17:56.620Z
 aliases:
   - The Garden Wall
+title: Garden Wall
+created: 2026-11-21
+modified: 2026-11-26T08:17:57.000Z
+published: 2026-11-26T08:17:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Garden Wall.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Garden Wall.svg
 location:
   - 48.7435
   - -113.7197
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Glacier National Park]]"
 ---
 
@@ -36,6 +37,7 @@ Knife-edge arête along the Continental Divide in Glacier National Park, Montana
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Trying a ledge route toward the wall, Eric breaks through the ice into a sub-glacier stream and Tim hauls him out; they retreat. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berfgfcqmp3dy9nze476ae)
 
 > "See that rock face?" I asked, pointing into the misty distance, "that's the Garden Wall.

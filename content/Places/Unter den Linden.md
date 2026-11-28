@@ -2,8 +2,13 @@
 publish: true
 title: Unter den Linden
 created: 2026-11-17
-modified: 2026-11-24T20:17:40.258Z
-published: 2026-11-24T20:17:40.258Z
+modified: 2026-11-24T20:17:40.000Z
+published: 2026-11-24T20:17:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Unter den Linden.svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -16,10 +21,6 @@ icon: book
 location:
   - 52.5167
   - 13.3892
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Unter den Linden.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Unter den Linden.svg
 Berlin's grand central boulevard, running east from the [[Brandenburg Gate]]. In _The Boys in the Boat_ its lindens are replaced by swastika banners as the Nazis dress the city for the 1936 Olympics.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | subject | Swastika banners replace the lindens as Berlin is turned into a 'movie set' for the Games, its Roma and Jews hidden away. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5167&mlon=13.3892#map=15/52.5167/13.3892) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.5167,13.3892)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5167\&mlon=13.3892#map=15/52.5167/13.3892) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.5167,13.3892)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

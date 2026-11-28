@@ -2,8 +2,13 @@
 publish: true
 title: Bone Cabin Quarry
 created: 2026-11-21
-modified: 2026-11-22T02:23:59.686Z
-published: 2026-11-22T02:23:59.686Z
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bone Cabin Quarry.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 41.9671
   - -106.291
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Wyoming]]"
 image: Attachments/Places/Bone Cabin Quarry.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Bone Cabin Quarry.svg
 Fossil site near Como Bluff in [[Wyoming]]. In _A Short History of Nearly Everything_ it is the 1898 bonanza where bones were so plentiful someone built a cabin from them.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | 1898 bonanza near Como Bluff: so many bones that someone built a cabin of them; 100,000 lb dug in two seasons. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.9671&mlon=-106.291#map=16/41.9671/-106.291) · [Google Maps](https://www.google.com/maps/search/?api=1&query=41.9671,-106.291)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=41.9671\&mlon=-106.291#map=16/41.9671/-106.291) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=41.9671,-106.291)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

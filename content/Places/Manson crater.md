@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Manson crater
-created: 2026-11-21
-modified: 2026-11-22T05:27:18.770Z
-published: 2026-11-22T05:27:18.770Z
 aliases:
   - Manson impact structure
   - Manson, Iowa
+title: Manson crater
+created: 2026-11-21
+modified: 2026-11-22T05:27:19.000Z
+published: 2026-11-22T05:27:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Manson crater.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 42.5833
   - -94.55
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Iowa]]"
 image: Attachments/Places/Manson crater.svg
 ---
@@ -32,11 +33,12 @@ image: Attachments/Places/Manson crater.svg
 A buried impact crater under the town of Manson in north-west [[Iowa]]. In _A Short History of Nearly Everything_ it is briefly the most geologically exciting place on Earth.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Odd rock and soft water under a farm town turn out to mark a buried impact crater, briefly a candidate dinosaur killer. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=42.5833&mlon=-94.55#map=16/42.5833/-94.55) · [Google Maps](https://www.google.com/maps/search/?api=1&query=42.5833,-94.55)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=42.5833\&mlon=-94.55#map=16/42.5833/-94.55) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=42.5833,-94.55)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

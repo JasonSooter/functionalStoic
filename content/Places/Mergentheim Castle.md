@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mergentheim Castle
-created: 2026-11-17
-modified: 2026-11-24T05:16:54.358Z
-published: 2026-11-24T05:16:54.358Z
 aliases:
   - Residenzschloss Mergentheim
   - Deutschordensschloss Bad Mergentheim
+title: Mergentheim Castle
+created: 2026-11-17
+modified: 2026-11-24T05:16:54.000Z
+published: 2026-11-24T05:16:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mergentheim Castle.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Mergentheim Castle.svg
 location:
   - 49.4912
   - 9.7764
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Baden-Württemberg]]"
 ---
 
@@ -37,6 +38,7 @@ Former residence of the Teutonic Order in Bad Mergentheim, [[Baden-Württemberg]
 | The Son and Heir: A Memoir | Alexander Münninghoff | setting | At a wedding of Russian exiles the day after visiting Wera, a ballad moves the author to tears for his two grandmothers. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85zmyg7vc9hxz25g3g31dsc)
 
 > Nearly every member of the exiled Russian nobility in Europe was invited, and the reception was set to be held at the castle of Bad Mergentheim, not far from Würzburg.

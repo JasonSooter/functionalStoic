@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Chicxulub crater
-created: 2026-11-21
-modified: 2026-11-22T05:27:18.826Z
-published: 2026-11-22T05:27:18.826Z
 aliases:
   - Chicxulub
+title: Chicxulub crater
+created: 2026-11-21
+modified: 2026-11-22T05:27:19.000Z
+published: 2026-11-22T05:27:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Chicxulub crater.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 21.4
   - -89.5
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Mexico]]"
 image: Attachments/Places/Chicxulub crater.svg
 ---
@@ -31,11 +32,12 @@ image: Attachments/Places/Chicxulub crater.svg
 A buried impact crater under Mexico's Yucatán Peninsula and the Gulf coast. In _A Short History of Nearly Everything_ it is confirmed as the dinosaur-killing impact site.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Pemex found the ring in 1952 and called it volcanic; Hildebrand visits and by 1991 it is accepted as the impact site. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=21.4&mlon=-89.5#map=16/21.4/-89.5) · [Google Maps](https://www.google.com/maps/search/?api=1&query=21.4,-89.5)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=21.4\&mlon=-89.5#map=16/21.4/-89.5) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=21.4,-89.5)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

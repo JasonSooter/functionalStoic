@@ -2,8 +2,13 @@
 publish: true
 title: Weston Ranch
 created: 2026-11-15
-modified: 2026-11-23T08:18:39.971Z
-published: 2026-11-23T08:18:39.971Z
+modified: 2026-11-23T08:18:40.000Z
+published: 2026-11-23T08:18:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Weston Ranch.svg
 aliases: []
 books:
   - Happy City
@@ -17,10 +22,6 @@ image: Attachments/Places/Weston Ranch.svg
 location:
   - 37.9065
   - -121.3008
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Stockton, California]]"
 ---
 
@@ -29,13 +30,15 @@ within: "[[Stockton, California]]"
 Subdivision of tract homes in the south-west of [[Stockton, California|Stockton]], California. In _Happy City_ it is Montgomery's worked example of how distance and car dependence made the foreclosure crisis bite, and left teenagers stranded.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | FOR SALE signs fill a tract miles from shops and jobs; by 2010, stranded teens and gangs fill the gap left by commuting parents. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.9065&mlon=-121.3008#map=15/37.9065/-121.3008) · [Google Maps](https://www.google.com/maps/search/?api=1&query=37.9065,-121.3008)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=37.9065\&mlon=-121.3008#map=15/37.9065/-121.3008) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=37.9065,-121.3008)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m83dce46tawdxy65keynfn62)
 
 > Imagine you lived, say, along the gentle curve of Erickson Circle in Weston Ranch, a collection of several hundred modest 2,500-square-foot homes just off I-5, south of Stockton.

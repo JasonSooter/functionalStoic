@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Margarethenhöhe
-created: 2026-11-15
-modified: 2026-11-17T02:19:14.158Z
-published: 2026-11-17T02:19:14.158Z
 aliases:
   - Essen-Margarethenhöhe
+title: Margarethenhöhe
+created: 2026-11-15
+modified: 2026-11-17T02:19:14.000Z
+published: 2026-11-17T02:19:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Margarethenhöhe.svg
 books:
   - "[[Die Stadt Der Viertelstunde]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.4324
   - 6.9771
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Essen]]"
 image: Attachments/Places/Margarethenhöhe.svg
 ---
@@ -30,12 +31,14 @@ image: Attachments/Places/Margarethenhöhe.svg
 Garden-city district on the south-western edge of [[Essen]]. In the BBSR's 15-minute-city report it stands out less for proximity than for the strength of its neighbourhood.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Die Stadt Der Viertelstunde]] | Björn Schwarze et al. (BBSR) | subject | A garden city with weaker local shopping but the strongest neighbourly ties and local volunteering of all case studies. |
 
 ## Die Stadt Der Viertelstunde — Björn Schwarze et al. (BBSR) (2025)
-Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmj6nn0mkcawzmvbryb2hj)
+
+Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2025/bbsr-online-027-2025-dl.pdf?__blob=publicationFile\&v=2) · [Readwise highlight](https://read.readwise.io/read/01m7kmj6nn0mkcawzmvbryb2hj)
 
 > Besonders auffallend ist dies in Essen-Margarethenhöhe, wo auch die lokale Verbundenheit außerordentlich stark ausgeprägt ist.
 

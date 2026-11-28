@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Olorgesailie
-created: 2026-11-21
-modified: 2026-11-23T05:22:40.124Z
-published: 2026-11-23T05:22:40.124Z
 aliases:
   - Olorgesailie Prehistoric Site
+title: Olorgesailie
+created: 2026-11-21
+modified: 2026-11-23T05:22:40.000Z
+published: 2026-11-23T05:22:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Olorgesailie.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -1.5778
   - 36.4445
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Kenya]]"
 image: Attachments/Places/Olorgesailie.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Olorgesailie.svg
 Prehistoric site on the floor of the Great Rift Valley, about forty miles from [[Nairobi]] in [[Kenya]]. In _A Short History of Nearly Everything_ Bryson visits its vast scatter of hand-axes, a tool "factory" that left no human bones.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Bryson tours a lakeside hand-axe "factory" used for a million years, where no human bone has ever been found. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-1.5778&mlon=36.4445#map=14/-1.5778/36.4445) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-1.5778,36.4445)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-1.5778\&mlon=36.4445#map=14/-1.5778/36.4445) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-1.5778,36.4445)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > Here, perhaps forty miles out of Nairobi, along the baking valley floor, is an ancient site called Olorgesailie, which once stood beside a large and pleasant lake.

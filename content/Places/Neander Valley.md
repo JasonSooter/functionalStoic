@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Neander Valley
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.771Z
-published: 2026-11-23T02:27:45.771Z
 aliases:
   - Neandertal
   - Neanderthal
   - Neandertal valley
+title: Neander Valley
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Neander Valley.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 51.2261
   - 6.9511
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Germany]]"
 image: Attachments/Places/Neander Valley.svg
 ---
@@ -32,13 +33,15 @@ image: Attachments/Places/Neander Valley.svg
 Valley of the Düssel near Düsseldorf, [[Germany]]. In _A Short History of Nearly Everything_ quarrymen find bones here in 1856 that give the Neandertals their name.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Quarrymen find curious bones above the Düssel in 1856; a schoolteacher sees a new kind of human. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.2261&mlon=6.9511#map=14/51.2261/6.9511) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.2261,6.9511)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.2261\&mlon=6.9511#map=14/51.2261/6.9511) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.2261,6.9511)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m8332re7wmy9swnc4sr1k3j8)
 
 > So instead the name and credit for the discovery of the first early humans went to the Neander Valley in Germany

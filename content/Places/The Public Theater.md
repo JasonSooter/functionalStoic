@@ -1,12 +1,17 @@
 ---
 publish: true
-title: The Public Theater
-created: 2026-09-25
-modified: 2026-11-28T05:17:05.777Z
-published: 2026-11-28T05:17:05.777Z
 aliases:
   - Public Theater
   - Astor Library Building
+title: The Public Theater
+created: 2026-09-25
+modified: 2026-11-28T05:17:06.000Z
+published: 2026-11-28T05:17:06.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/The Public Theater.svg
 books:
   - "[[How to Know a Person]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 40.7292
   - -73.9917
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Manhattan]]"
 image: Attachments/Places/The Public Theater.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/The Public Theater.svg
 New York theater company in the former Astor Library on Lafayette Street, Lower Manhattan. In David Brooks's _How to Know a Person_, an emotional panel there is the start of his turn away from a reserved, detached life.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[How to Know a Person]] | David Brooks | turning point | A group-hug arts panel with Anne Hathaway and Bill Irwin, where Brooks starts "emoting things", begins his change. |
 
 ## How to Know a Person — David Brooks (2023)
+
 Source: [[How to Know a Person]] · [Original](https://www.penguinrandomhouse.com/books/652822/how-to-know-a-person-by-david-brooks/) · [Readwise highlight](https://read.readwise.io/read/01m8g94xhkqxefwdc6h4nzayx6)
 
 > But on this particular day, I was invited to appear on a panel at the Public Theater in New York

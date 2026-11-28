@@ -1,29 +1,29 @@
 ---
 publish: true
-title: February House
-created: 2026-11-03
-modified: 2026-11-27T17:21:53.567Z
-published: 2026-11-27T17:21:53.567Z
 aliases:
   - 7 Middagh Street
   - Middagh Street commune
+title: February House
+created: 2026-11-03
+modified: 2026-11-27T17:21:54.000Z
+published: 2026-11-27T17:21:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/February House.svg
 books:
   - "[[Great Short Books]]"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 40.7002,-73.9922
-geo_note: approximate (Middagh Street, Brooklyn Heights; the house at 7 Middagh Street
-  was demolished for the Brooklyn-Queens Expressway)
+geo_note: approximate (Middagh Street, Brooklyn Heights; the house at 7 Middagh Street was demolished for the Brooklyn-Queens Expressway)
 geo_source: OSM way 5678759
 icon: book
 location:
   - 40.7002
   - -73.9922
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Brooklyn]]"
 image: Attachments/Places/February House.svg
 ---
@@ -33,11 +33,13 @@ image: Attachments/Places/February House.svg
 Former artists' commune at 7 Middagh Street in Brooklyn Heights, [[Brooklyn]], since demolished. In _Great Short Books_ it is where Carson McCullers, living alongside W. H. Auden, was inspired to write _The Ballad of the Sad Café_.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Great Short Books]] | Kenneth C. Davis | turning point | The bohemian Brooklyn house where McCullers, after a night in a bar with Auden, found the idea for The Ballad of the Sad Café. |
 
 ## Great Short Books — Kenneth C. Davis (2022)
+
 Source: [[Great Short Books]] · [Readwise highlight](https://read.readwise.io/read/01m8f01ktebqz4qpnek0ka2ej5)
 
 > She later moved into a Brooklyn house rented by George Davis, a prominent literary editor, and shared with the British poet W. H. Auden and his lover. Known as “February House,” it emerged as a bohemian commune whose luminary residents included composer Benjamin Britten, the children of Thomas Mann, and poet Paul Bowles.

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Sequim
-created: 2026-11-17
-modified: 2026-11-24T08:16:41.542Z
-published: 2026-11-24T08:16:41.542Z
 aliases:
   - Sequim, Washington
+title: Sequim
+created: 2026-11-17
+modified: 2026-11-24T08:16:42.000Z
+published: 2026-11-24T08:16:42.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sequim.svg
 books:
   - The Boys in the Boat
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Sequim.svg
 location:
   - 48.0736
   - -123.1122
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington (state)]]"
 ---
 
@@ -30,17 +31,19 @@ within: "[[Washington (state)]]"
 Small town on the northern Olympic Peninsula, Washington. In _The Boys in the Boat_ it is where Joe Rantz grows up and is left to fend for himself at fifteen.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | Dry prairie town where the Rantzes run a tyre shop, then a stump farm; Joe busks on Washington Street. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.0736&mlon=-123.1122#map=13/48.0736/-123.1122) · [Google Maps](https://www.google.com/maps/search/?api=1&query=48.0736,-123.1122)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.0736\&mlon=-123.1122#map=13/48.0736/-123.1122) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=48.0736,-123.1122)
 
 ## Sub-places
 
 - [[Rantz farm (Silberhorn Road)]]
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m869xyprj7mkesdhd9jgtwqy)
 
 > Sequim sat on a wide expanse of prairie between the snowcapped Olympic Mountains to the south and the broad, blue Strait of Juan de Fuca to the north.

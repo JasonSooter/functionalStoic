@@ -1,11 +1,16 @@
 ---
 publish: true
-title: American Museum of Natural History
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.871Z
-published: 2026-11-23T02:27:45.871Z
 aliases:
   - AMNH
+title: American Museum of Natural History
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/American Museum of Natural History.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 40.7808
   - -73.9744
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New York City]]"
 image: Attachments/Places/American Museum of Natural History.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/American Museum of Natural History.svg
 Natural history museum on the Upper West Side of [[New York City]]. In _A Short History of Nearly Everything_ Bryson visits its curator Ian Tattersall and his Laetoli diorama.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Curator Ian Tattersall admits almost everything in the Laetoli diorama above the footprints is supposition. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7808&mlon=-73.9744#map=17/40.7808/-73.9744) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.7808,-73.9744)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7808\&mlon=-73.9744#map=17/40.7808/-73.9744) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.7808,-73.9744)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > The American Museum of Natural History in New York has an absorbing diorama that records the moment of their passing.

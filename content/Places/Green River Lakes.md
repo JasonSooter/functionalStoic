@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Green River Lakes
-created: 2026-11-21
-modified: 2026-11-26T08:19:11.659Z
-published: 2026-11-26T08:19:11.659Z
 aliases:
   - Lower Green River Lake
+title: Green River Lakes
+created: 2026-11-21
+modified: 2026-11-26T08:19:12.000Z
+published: 2026-11-26T08:19:12.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Green River Lakes.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Green River Lakes.svg
 location:
   - 43.3008
   - -109.8486
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Wyoming]]"
 ---
 
@@ -37,6 +38,7 @@ Pair of lakes at the head of the Green River at the north end of Wyoming's Wind 
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | End of the 48-hour marathon: they reach the larger lake, and Eric pushes on along the shore instead of resting. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8besfbwf881a1dwz26t1bm9)
 
 > We spent the remainder of the morning and the early afternoon charging over stretches of high scrub and through groves of quivering aspen toward the Green River Lakes.

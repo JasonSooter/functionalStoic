@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Lincoln, Montana
-created: 2026-11-21
-modified: 2026-11-26T08:18:16.399Z
-published: 2026-11-26T08:18:16.399Z
 aliases:
   - Lincoln
+title: Lincoln, Montana
+created: 2026-11-21
+modified: 2026-11-26T08:18:16.000Z
+published: 2026-11-26T08:18:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lincoln, Montana.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Lincoln, Montana.svg
 location:
   - 46.9556
   - -112.6728
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -36,6 +37,7 @@ Small town in Lewis and Clark County, Montana, near the Continental Divide. It i
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | First food drop: Tim's idea of civilization ("a milkshake, a telephone"), a night in the postmaster's home, and a tip about wildflowers. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berq19v8khh5trmjk9p1ta)
 
 > as we proceeded along the road to Lincoln, Tim was cheerily defining civilization as "a milkshake, a telephone and a peanut butter-and-jelly sandwich."

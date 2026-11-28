@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Hotel Adlon
-created: 2026-11-17
-modified: 2026-11-24T20:21:43.723Z
-published: 2026-11-24T20:21:43.723Z
 aliases:
   - Adlon
   - Hotel Adlon Kempinski
+title: Hotel Adlon
+created: 2026-11-17
+modified: 2026-11-24T20:21:44.000Z
+published: 2026-11-24T20:21:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hotel Adlon.svg
 books:
   - The Boys in the Boat
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.5158
   - 13.3806
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Hotel Adlon.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Hotel Adlon.svg
 Luxury hotel on Pariser Platz at the head of [[Unter den Linden]], by the [[Brandenburg Gate]] in [[Berlin]]. In _The Boys in the Boat_ the Washington crew dines there in their sweaters among Olympic officials and SS officers in August 1936.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | In W sweaters the boys dine amid silk gowns, Olympic grandees and SS officers at their own tables. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5158&mlon=13.3806#map=17/52.5158/13.3806) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.5158,13.3806)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5158\&mlon=13.3806#map=17/52.5158/13.3806) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.5158,13.3806)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m87k3nnbpyz855d9k023hxns)
 
 > When the athletic director from Stanford, Jack Rice, invited them to dinner at the posh Adlon hotel, they jumped at the chance.

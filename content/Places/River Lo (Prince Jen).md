@@ -1,13 +1,18 @@
 ---
 publish: true
-title: River Lo (Prince Jen)
-created: 2026-11-17
-modified: 2026-11-25T02:15:01.677Z
-published: 2026-11-25T02:15:01.677Z
 aliases:
   - River Lo
   - Lo River
   - Chen-yeh
+title: River Lo (Prince Jen)
+created: 2026-11-17
+modified: 2026-11-25T02:15:02.000Z
+published: 2026-11-25T02:15:02.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/River Lo (Prince Jen).svg
 books:
   - The Remarkable Journey of Prince Jen
 categories:
@@ -15,18 +20,12 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 34.8379,113.07
-geo_note: "inferred: the book's River Lo, reached through the T'ung Pass, matches\
-  \ the real Luo River east of Tongguan; approximate (the article's point, near the\
-  \ Luo's mouth on the Yellow River)"
+geo_note: "inferred: the book's River Lo, reached through the T'ung Pass, matches the real Luo River east of Tongguan; approximate (the article's point, near the Luo's mouth on the Yellow River)"
 geo_source: Wikipedia (en) Luo River (Henan)
 icon: book
 location:
   - 34.8379
   - 113.07
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Henan]]"
 image: Attachments/Places/River Lo (Prince Jen).svg
 ---
@@ -36,11 +35,13 @@ image: Attachments/Places/River Lo (Prince Jen).svg
 The broad river Prince Jen must cross to reach T'ien-kuo in Lloyd Alexander's fairy-tale China. It is pinned at the real Luo River in [[Henan]], which, like the book's Lo, lies beyond the T'ung Pass. A storm capsizes the ferry here and scatters the travellers.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Remarkable Journey of Prince Jen | Lloyd Alexander | turning point | A storm overturns the ferry mid-river, sweeping Jen downstream and separating him from Voyaging Moon. |
 
 ## The Remarkable Journey of Prince Jen — Lloyd Alexander (1991)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/319277/the-remarkable-journey-of-prince-jen-by-lloyd-alexander/9780142402252) · [Readwise highlight](https://read.readwise.io/read/01m887mppppd3t0zk2j6qsg4hh)
 
 > The wind had freshened; the waters of the Lo turned choppy. Well before the boat reached midstream, the waves began snatching at it.

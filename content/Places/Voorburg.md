@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Voorburg
-created: 2026-11-17
-modified: 2026-11-24T05:18:20.780Z
-published: 2026-11-24T05:18:20.780Z
 aliases:
   - Briva Latvija
+title: Voorburg
+created: 2026-11-17
+modified: 2026-11-24T05:18:21.000Z
+published: 2026-11-24T05:18:21.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Voorburg.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.07
   - 4.355
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[The Hague]]"
 image: Attachments/Places/Voorburg.svg
 ---

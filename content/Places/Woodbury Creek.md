@@ -2,8 +2,13 @@
 publish: true
 title: Woodbury Creek
 created: 2026-11-21
-modified: 2026-11-22T02:23:59.630Z
-published: 2026-11-22T02:23:59.630Z
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Woodbury Creek.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -17,10 +22,6 @@ icon: book
 location:
   - 39.8487
   - -75.1761
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Jersey]]"
 image: Attachments/Places/Woodbury Creek.svg
 ---
@@ -30,11 +31,12 @@ image: Attachments/Places/Woodbury Creek.svg
 Creek in Gloucester County, [[New Jersey]], flowing to the Delaware. In _A Short History of Nearly Everything_ it is where the first dinosaur bone was found in 1787, and promptly lost.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | A huge thighbone sticks out of the creek bank in 1787: the first dinosaur bone found, and the first one lost. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.8487&mlon=-75.1761#map=16/39.8487/-75.1761) · [Google Maps](https://www.google.com/maps/search/?api=1&query=39.8487,-75.1761)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.8487\&mlon=-75.1761#map=16/39.8487/-75.1761) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=39.8487,-75.1761)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

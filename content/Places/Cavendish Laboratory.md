@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Cavendish Laboratory
-created: 2026-11-21
-modified: 2026-11-23T02:20:05.586Z
-published: 2026-11-23T02:20:05.586Z
 aliases:
   - Cavendish Lab
   - the Cavendish
+title: Cavendish Laboratory
+created: 2026-11-21
+modified: 2026-11-23T02:20:06.000Z
+published: 2026-11-23T02:20:06.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Cavendish Laboratory.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.2092
   - 0.0925
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cambridge]]"
 image: Attachments/Places/Cavendish Laboratory.svg
 ---
@@ -36,7 +37,7 @@ The University of Cambridge's physics laboratory, England. In _A Short History o
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Rutherford, Wilson's cloud chamber, and from 1951 Watson and Crick's untrained pursuit of DNA. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.2092&mlon=0.0925#map=16/52.2092/0.0925) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.2092,0.0925)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.2092\&mlon=0.0925#map=16/52.2092/0.0925) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.2092,0.0925)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

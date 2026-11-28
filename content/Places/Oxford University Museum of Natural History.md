@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Oxford University Museum of Natural History
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.467Z
-published: 2026-11-23T02:27:45.467Z
 aliases:
   - Oxford Zoological Museum
+title: Oxford University Museum of Natural History
+created: 2026-11-21
+modified: 2026-11-23T02:27:45.000Z
+published: 2026-11-23T02:27:45.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Oxford University Museum of Natural History.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.7586
   - -1.2557
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Oxford]]"
 image: Attachments/Places/Oxford University Museum of Natural History.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Oxford University Museum of Natural History.svg
 Natural history museum in central [[Oxford]], England. In _A Short History of Nearly Everything_ it hosts the 1860 Huxley–Wilberforce clash over Darwin.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | Huxley and Bishop Wilberforce clash over Darwin before a crowd of more than a thousand in 1860. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.7586&mlon=-1.2557#map=17/51.7586/-1.2557) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.7586,-1.2557)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.7586\&mlon=-1.2557#map=17/51.7586/-1.2557) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.7586,-1.2557)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > The meeting was held at the Oxford Zoological Museum. More than a thousand people crowded into the chamber; hundreds more were turned away.

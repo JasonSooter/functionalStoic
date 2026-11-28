@@ -2,8 +2,13 @@
 publish: true
 title: Milner Pass
 created: 2026-11-21
-modified: 2026-11-26T11:16:31.292Z
-published: 2026-11-26T11:16:31.292Z
+modified: 2026-11-26T11:16:31.000Z
+published: 2026-11-26T11:16:31.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Milner Pass.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Milner Pass.svg
 location:
   - 40.4197
   - -105.8114
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rocky Mountain National Park]]"
 ---
 
@@ -35,6 +36,7 @@ Continental Divide pass on Trail Ridge Road in Rocky Mountain National Park, Col
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Tim's trek ends at the Divide sign; four days later Eric returns here to go on alone. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs29ed36pz0xxfpj24e94r)
 
 > The next day we rose at dawn and, without breakfast, fought our way through the wooded valleys in order to arrive at Milner Pass before noon, when we had scheduled our rendezvous with the family.

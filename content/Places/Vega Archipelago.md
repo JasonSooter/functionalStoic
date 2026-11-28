@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Vega Archipelago
-created: 2026-11-14
-modified: 2026-11-22T14:27:39.571Z
-published: 2026-11-22T14:27:39.571Z
 aliases:
   - Vegaøyan
   - Vega islands
+title: Vega Archipelago
+created: 2026-11-14
+modified: 2026-11-22T14:27:40.000Z
+published: 2026-11-22T14:27:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Vega Archipelago.svg
 books:
   - "[[The Place of Tides]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 65.707
   - 11.846
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Norway]]"
 image: Attachments/Places/Vega Archipelago.svg
 ---
@@ -31,6 +32,7 @@ image: Attachments/Places/Vega Archipelago.svg
 Cluster of hundreds of small islands off the Helgeland coast of [[Norway]], just below the Arctic Circle. It is the world of James Rebanks's memoir of a spring spent with an eider-duck keeper.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Place of Tides]] | James Rebanks | setting | The Helgeland islands where women still tend wild eider ducks each spring. |
@@ -41,7 +43,7 @@ Cluster of hundreds of small islands off the Helgeland coast of [[Norway]], just
 - [[Måsøyvær (The Place of Tides)|Måsøyvær]]
 - [[Vega (Norway)|Vega]]
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=65.707&mlon=11.846#map=10/65.707/11.846) · [Google Maps](https://www.google.com/maps/search/?api=1&query=65.707,11.846)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=65.707\&mlon=11.846#map=10/65.707/11.846) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=65.707,11.846)
 
 ## The Place of Tides — James Rebanks (2024)
 

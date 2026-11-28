@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Cirque of the Towers
-created: 2026-11-21
-modified: 2026-11-26T11:16:21.056Z
-published: 2026-11-26T11:16:21.056Z
 aliases:
   - Lonesome Lake
+title: Cirque of the Towers
+created: 2026-11-21
+modified: 2026-11-26T11:16:21.000Z
+published: 2026-11-26T11:16:21.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Cirque of the Towers.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Cirque of the Towers.svg
 location:
   - 42.7833
   - -109.2318
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Wyoming]]"
 ---
 
@@ -36,6 +37,7 @@ Ring of granite peaks around Lonesome Lake in the southern Wind River Range, Wyo
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | journey waypoint | A night inside the ring of pinnacles at Lonesome Lake, the last big-mountain camp before the basin. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2529vx05cdry4b3ywyaa)
 
 > We spent a dry night within a magnificent ring of 11,000-foot pinnacles called Cirque of the Towers.

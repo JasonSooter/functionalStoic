@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Climax Mine
-created: 2026-11-21
-modified: 2026-11-26T11:16:51.187Z
-published: 2026-11-26T11:16:51.187Z
 aliases:
   - Climax Molybdenum Mine
+title: Climax Mine
+created: 2026-11-21
+modified: 2026-11-26T11:16:51.000Z
+published: 2026-11-26T11:16:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Climax Mine.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Climax Mine.svg
 location:
   - 39.3765
   - -106.1729
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Colorado]]"
 ---
 
@@ -36,6 +37,7 @@ Molybdenum mine at Fremont Pass near Leadville, Colorado. Eric Ryback finds a mo
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | subject | A mountain 'cut in half', set beside Anaconda and Lake Isabelle as industry's mark on the Divide. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2j9p5cx76tysdfn7hhf8)
 
 > At the base of its barren slopes, small buildings came into view, along with the sign "Climax Molybdenum Mine."

@@ -2,8 +2,13 @@
 publish: true
 title: Haarlem
 created: 2026-11-26
-modified: 2026-11-26T20:16:08.761Z
-published: 2026-11-26T20:16:08.761Z
+modified: 2026-11-26T20:16:09.000Z
+published: 2026-11-26T20:16:09.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Haarlem.svg
 aliases: []
 books:
   - Why Streets in the Netherlands are Made of Bricks
@@ -16,10 +21,6 @@ icon: video
 location:
   - 52.3814
   - 4.6356
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Netherlands]]"
 image: Attachments/Places/Haarlem.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Haarlem.svg
 City in North Holland, west of Amsterdam. Not Just Bikes uses its historic centre to show Dutch klinker (brick) paving: reused weathered bricks on the main square and smooth bricks on a busy cycle street.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Why Streets in the Netherlands are Made of Bricks | Not Just Bikes | subject | Haarlem's historic square, repaved with bricks saved from elsewhere in the city after the 1960s asphalt was torn up. |
 
 ## Why Streets in the Netherlands are Made of Bricks — Not Just Bikes (2025)
+
 Source: [Original](https://www.youtube.com/watch?v=Cq1kV6V_jvI) · [Readwise highlight](https://read.readwise.io/read/01m8cqw1ncnzy9cnbvbc721bwy)
 
 > This is the historic square in Haarlem. And you can see that there are these nice old and weathered klinkers.

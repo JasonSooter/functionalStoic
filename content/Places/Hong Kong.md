@@ -2,8 +2,13 @@
 publish: true
 title: Hong Kong
 created: 2020-02-20
-modified: 2026-11-24T20:18:28.754Z
-published: 2026-11-24T20:18:28.754Z
+modified: 2026-11-24T20:18:29.000Z
+published: 2026-11-24T20:18:29.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hong Kong.svg
 aliases: []
 books:
   - Jackie Chan’s Plan to Keep Kicking Forever
@@ -21,10 +26,6 @@ image: Attachments/Places/Hong Kong.svg
 location:
   - 22.3
   - 114.2
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[China]]"
 ---
 
@@ -41,7 +42,7 @@ Former British colony on China's south coast, now a special administrative regio
 | Around the World in Eighty Days | Jules Verne | setting | Fix drugs Passepartout in an opium den and they miss the Carnatic. |
 | The City That Never Stops Moving — Hong Kong – Nebula Original | Day Pass | subject | A city of double-decker trams, a near-kilometre escalator and harbour ferries. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=22.3&mlon=114.2#map=11/22.3/114.2) · [Google Maps](https://www.google.com/maps/search/?api=1&query=22.3,114.2)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=22.3\&mlon=114.2#map=11/22.3/114.2) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=22.3,114.2)
 
 ## Sub-places
 
@@ -50,6 +51,7 @@ Former British colony on China's south coast, now a special administrative regio
 - [[Kowloon Walled City]]
 
 ## Jackie Chan’s Plan to Keep Kicking Forever — Alex Pappademas (2017)
+
 Source: [Original](https://www.gq.com/story/jackie-chans-gq-profile-2017) · [Readwise highlight](https://read.readwise.io/read/01m5k7gs34paaps6afrfwnt0vs)
 
 > People say Jackie became a patriot when he got rich, or got rich because he was so willing to become a patriot. Either way, it's cost him some fans back in Hong Kong, the city of his birth.
@@ -59,6 +61,7 @@ Source: [Original](https://www.gq.com/story/jackie-chans-gq-profile-2017) · [Re
 - **Why it matters:** Hong Kong is the subject of a recurring argument about Chan's loyalties.
 
 ## Sapiens: A Brief History of Humankind — Yuval Noah Harari (2014)
+
 Source: [Original](https://openlibrary.org/works/OL17075811W) · [Readwise highlight](https://read.readwise.io/read/01m5m771zfb51547azpqtfe6zp)
 
 > Furthermore, the British demanded and received control of Hong Kong, which they proceeded to use as a secure base for drug trafficking (Hong Kong remained in British hands until 1997).
@@ -68,6 +71,7 @@ Source: [Original](https://openlibrary.org/works/OL17075811W) · [Readwise highl
 - **Why it matters:** A brief example of the state fighting for capitalists' interests.
 
 ## Around the World in Eighty Days — Jules Verne (1872)
+
 Source: [Original](https://openlibrary.org/works/OL1100007W) · [Readwise highlight](https://read.readwise.io/read/01m5ne3mgwpnphjd9k91v2svy5)
 
 > Hong Kong is an island which came into the possession of the English by the Treaty of Nankin, after the war of 1842; and the colonising genius of the English has created upon it an important city and an excellent port.
@@ -77,6 +81,7 @@ Source: [Original](https://openlibrary.org/works/OL1100007W) · [Readwise highli
 - **Why it matters:** It is the last British ground on Fogg's route, where Fix hopes for a warrant, and the opium den splits master and servant and loses them the steamer.
 
 ## The City That Never Stops Moving — Hong Kong – Nebula Original — Day Pass (2026)
+
 Source: [Original](https://nebula.tv/videos/daypass-s2e4/) · [Readwise highlight](https://read.readwise.io/read/01m850k0c4vz3h5jgh6jdmnm9h)
 
 > From double-decker trams, a nearly kilometer-long escalator, and iconic harbor ferries, Hong Kong is in a league of its own.

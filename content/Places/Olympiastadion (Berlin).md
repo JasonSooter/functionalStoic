@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Olympiastadion (Berlin)
-created: 2026-11-17
-modified: 2026-11-24T20:17:34.981Z
-published: 2026-11-24T20:17:34.981Z
 aliases:
   - Olympiastadion
   - Deutsches Stadion
   - Reichssportfeld
+title: Olympiastadion (Berlin)
+created: 2026-11-17
+modified: 2026-11-24T20:17:35.000Z
+published: 2026-11-24T20:17:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Olympiastadion (Berlin).svg
 books:
   - The Boys in the Boat
 categories:
@@ -20,10 +25,6 @@ image: Attachments/Places/Olympiastadion (Berlin).svg
 location:
   - 52.5146
   - 13.2398
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 ---
 
@@ -37,7 +38,7 @@ Olympic stadium on the western edge of [[Berlin]], by the Grunewald forest. In _
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | turning point | Hitler orders a stadium for 100,000; the crew marches in at the 1936 opening ceremony and returns to receive its gold medals. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5146&mlon=13.2398#map=16/52.5146/13.2398) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.5146,13.2398)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.5146\&mlon=13.2398#map=16/52.5146/13.2398) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.5146,13.2398)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
 

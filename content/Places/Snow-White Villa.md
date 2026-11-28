@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Snow-White Villa
-created: 2026-10-07
-modified: 2026-11-28T02:12:43.863Z
-published: 2026-11-28T02:12:43.863Z
 aliases:
   - Criseda
   - Villa Criseda
   - the white villa
+title: Snow-White Villa
+created: 2026-10-07
+modified: 2026-11-28T02:12:44.000Z
+published: 2026-11-28T02:12:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Snow-White Villa.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -15,17 +20,12 @@ categories:
 color: purple
 confidence: documented
 coordinates: 39.5798,19.9128
-geo_note: approximate (Perama village; the villa, Criseda, stands on a rise above
-  the Chalikiopoulou lagoon, plot not given)
+geo_note: approximate (Perama village; the villa, Criseda, stands on a rise above the Chalikiopoulou lagoon, plot not given)
 geo_source: OSM node 1771649741
 icon: book
 location:
   - 39.5798
   - 19.9128
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Snow-White Villa.svg
 ---

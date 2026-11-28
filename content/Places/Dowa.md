@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Dowa
-created: 2026-11-24
-modified: 2026-11-27T05:19:06.317Z
-published: 2026-11-27T05:19:06.317Z
 aliases:
   - Dowa Highlands
   - Dowa District Hall
+title: Dowa
+created: 2026-11-24
+modified: 2026-11-27T05:19:06.000Z
+published: 2026-11-27T05:19:06.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Dowa.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -13.6539
   - 33.9375
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Malawi]]"
 image: Attachments/Places/Dowa.svg
 ---
@@ -31,6 +32,7 @@ image: Attachments/Places/Dowa.svg
 District town in the hills of Malawi's Central Region, northeast of [[Lilongwe]]. In _The Boy Who Harnessed the Wind_ it is where Kamkwamba's father traded, fought, and found God before moving the family north.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | setting | The father's wild trader years at the Dowa market, his arrest and conversion, and the hills visible from home. |

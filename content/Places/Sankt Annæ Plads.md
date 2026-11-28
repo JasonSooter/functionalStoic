@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Sankt Annæ Plads
-created: 2026-11-15
-modified: 2026-11-18T02:23:48.229Z
-published: 2026-11-18T02:23:48.229Z
 aliases:
   - St. Annæ Plads
+title: Sankt Annæ Plads
+created: 2026-11-15
+modified: 2026-11-18T02:23:48.000Z
+published: 2026-11-18T02:23:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sankt Annæ Plads.svg
 books:
   - The Spy and the Traitor
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 55.6815
   - 12.592
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Copenhagen]]"
 image: Attachments/Places/Sankt Annæ Plads.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Sankt Annæ Plads.svg
 Long tree-lined square in central [[Copenhagen]], near Amalienborg. In _The Spy and the Traitor_ it is where Gordievsky first passes KGB microfilm to MI6 in a brush contact.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | setting | Spring 1977: the first microfilm brush contact, with the film copied and handed back 35 minutes later at the far end of the square. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6815&mlon=12.592#map=16/55.6815/12.592) · [Google Maps](https://www.google.com/maps/search/?api=1&query=55.6815,12.592)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6815\&mlon=12.592#map=16/55.6815/12.592) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=55.6815,12.592)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m7p6zv246pd8se04yqspwa4c)
 
 > Sankt Annæ Plads is a long, tree-lined public square in the center of Copenhagen, not far from the Royal Palace.

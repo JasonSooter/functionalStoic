@@ -1,28 +1,28 @@
 ---
 publish: true
-title: Brentford
-created: 2026-11-21
-modified: 2026-11-26T17:14:38.453Z
-published: 2026-11-26T17:14:38.453Z
 aliases:
   - Brentford factory
+title: Brentford
+created: 2026-11-21
+modified: 2026-11-26T17:14:38.000Z
+published: 2026-11-26T17:14:38.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Brentford.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 51.486,-0.31
-geo_note: approximate (town; the book gives no address for the railway arch or the
-  Kew Bridge factory)
+geo_note: approximate (town; the book gives no address for the railway arch or the Kew Bridge factory)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 51.486
   - -0.31
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Brentford.svg
 ---
@@ -32,14 +32,17 @@ image: Attachments/Places/Brentford.svg
 Town in west London on the Thames. Brompton built its bikes here twice: in a railway arch from 1988, and from 1998 in larger premises at [[Kew Bridge]], the "Brentford factory" where much of the book's early action happens.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | setting | The railway arch of 1988, then the Kew Bridge factory: brazers, a forgotten titanium frame, and a space that slowly strangled the company. |
 
 ## Sub-places
+
 - [[Unit 19 (Brentford)]]
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c38t2jzn6e5dzx0mm44vsx)
 
 > Eventually he guaranteed an overdraft and became chairman, and at last Andrew was able to raise enough money to restart work in a railway arch in Brentford, within pedalling distance from his flat.

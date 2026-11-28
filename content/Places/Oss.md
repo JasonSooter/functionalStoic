@@ -1,9 +1,14 @@
 ---
 publish: true
 title: Oss
-created: 2026-11-23T23:14:40.407Z
-modified: 2026-11-24T02:20:51.066Z
-published: 2026-11-24T02:20:51.066Z
+created: 2026-11-17
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Oss.svg
 aliases: []
 books:
   - "The Son and Heir: A Memoir"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 51.7696
   - 5.5254
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Netherlands]]"
 image: Attachments/Places/Oss.svg
 ---
@@ -39,6 +40,7 @@ Town in North Brabant, in the south of the [[Netherlands]]. In _The Son and Heir
 - [[Saint Nicholas Institute (Oss)]]
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9r12j96v5ps2xjhew520)
 
 > Frans stayed with Martha in Oss for no less than ten weeks.

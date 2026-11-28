@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Church of Saint Spyridon
-created: 2026-10-07
-modified: 2026-11-27T20:17:52.899Z
-published: 2026-11-27T20:17:52.899Z
 aliases:
   - Saint Spiridion
   - Agios Spyridon (Corfu)
+title: Church of Saint Spyridon
+created: 2026-10-07
+modified: 2026-11-27T20:17:53.000Z
+published: 2026-11-27T20:17:53.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Church of Saint Spyridon.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 39.6251
   - 19.9226
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu Town]]"
 image: Attachments/Places/Church of Saint Spyridon.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Church of Saint Spyridon.svg
 Church in the old town of [[Corfu Town]] that holds the relics of Saint Spyridon, the island's patron. In _My Family and Other Animals_ the family is swept into the crowd filing past his silver coffin.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[My Family and Other Animals]] | Gerald Durrell | setting | Caught in the saint's-day crowd, the family files past the upright coffin; Margo kisses the saint's feet and gets influenza |
 
 ## My Family and Other Animals — Gerald Durrell (1956)
+
 Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomhouse.com/books/289004/my-family-and-other-animals-by-gerald-durrell/) · [Readwise highlight](https://read.readwise.io/read/01m8fa9exeg0dpaz5277n333jj)
 
 > Saint Spiridion was the patron saint of the island. His mummified body was enshrined in a silver coffin in the church, and once a year he was carried in procession round the town.

@@ -2,8 +2,13 @@
 publish: true
 title: Ben Nevis
 created: 2026-11-21
-modified: 2026-11-22T05:27:18.730Z
-published: 2026-11-22T05:27:18.730Z
+modified: 2026-11-22T05:27:19.000Z
+published: 2026-11-22T05:27:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ben Nevis.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 56.7968
   - -5.0035
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Scotland]]"
 image: Attachments/Places/Ben Nevis.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Ben Nevis.svg
 The highest mountain in the British Isles, above Fort William in the Scottish Highlands. In _A Short History of Nearly Everything_ C. T. R. Wilson's climbs there lead to the cloud chamber.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | setting | C. T. R. Wilson tramps to the damp summit to study clouds and decides there must be an easier way. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=56.7968&mlon=-5.0035#map=16/56.7968/-5.0035) · [Google Maps](https://www.google.com/maps/search/?api=1&query=56.7968,-5.0035)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=56.7968\&mlon=-5.0035#map=16/56.7968/-5.0035) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=56.7968,-5.0035)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

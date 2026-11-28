@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Nørrebro Park
-created: 2026-11-15
-modified: 2026-11-23T14:27:48.118Z
-published: 2026-11-23T14:27:48.118Z
 aliases:
   - Nørrebroparken
+title: Nørrebro Park
+created: 2026-11-15
+modified: 2026-11-23T14:27:48.000Z
+published: 2026-11-23T14:27:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Nørrebro Park.svg
 books:
   - Happy City
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 55.6958
   - 12.5422
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Nørrebro]]"
 image: Attachments/Places/Nørrebro Park.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Nørrebro Park.svg
 Inner-city park in [[Nørrebro]], Copenhagen, Denmark. In _Happy City_ it is Charles Montgomery's example of a public space designed so that everyone, including the neighbourhood's drinkers, has a place in it.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | setting | Renovated park with a fenced hut for the local drinkers, who asked for a place to hang out and a toilet. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6958&mlon=12.5422#map=16/55.6958/12.5422) · [Google Maps](https://www.google.com/maps/search/?api=1&query=55.6958,12.5422)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6958\&mlon=12.5422#map=16/55.6958/12.5422) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=55.6958,12.5422)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84c82s0jd7jaefae75ramxm)
 
 > I realized this in Copenhagen when planners walked me through the recently renovated Nørrebro Park, an inner-city green space.

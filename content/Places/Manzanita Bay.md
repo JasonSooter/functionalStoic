@@ -2,8 +2,13 @@
 publish: true
 title: Manzanita Bay
 created: 2026-11-17
-modified: 2026-11-24T08:16:07.527Z
-published: 2026-11-24T08:16:07.527Z
+modified: 2026-11-24T08:16:08.000Z
+published: 2026-11-24T08:16:08.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Manzanita Bay.svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -17,10 +22,6 @@ image: Attachments/Places/Manzanita Bay.svg
 location:
   - 47.6724
   - -122.5667
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington (state)]]"
 ---
 
@@ -29,13 +30,15 @@ within: "[[Washington (state)]]"
 Cove on the west side of Bainbridge Island, Puget Sound, Washington. In _The Boys in the Boat_ it is where Roger Morris learned to row as a boy.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | backdrop | Roger Morris's boyhood summers rowing at the family cabin, the start of his fifteen-mile row home. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6724&mlon=-122.5667#map=14/47.6724/-122.5667) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.6724,-122.5667)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.6724\&mlon=-122.5667#map=14/47.6724/-122.5667) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.6724,-122.5667)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m869xqmh59bpqa5zhn6zt7qc)
 
 > As a boy Roger had idled away his summers rowing lazily about in Manzanita Bay, a lovely blue cove lying in the lee of the Olympic Mountains.

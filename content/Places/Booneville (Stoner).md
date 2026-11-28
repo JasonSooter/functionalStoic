@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Booneville (Stoner)
-created: 2026-11-21
-modified: 2026-11-26T02:12:38.512Z
-published: 2026-11-26T02:12:38.512Z
 aliases:
   - Booneville
   - Stoner farm
+title: Booneville (Stoner)
+created: 2026-11-21
+modified: 2026-11-26T02:12:39.000Z
+published: 2026-11-26T02:12:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Booneville (Stoner).svg
 books:
   - Stoner
 categories:
@@ -14,18 +19,12 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 38.9583,-92.7469
-geo_note: "inferred: the novel's \"village of Booneville\" in central Missouri, some\
-  \ forty miles from Columbia, matches the real town of Boonville in name and region;\
-  \ pinned at Boonville's town point, the farm itself is unlocated"
+geo_note: "inferred: the novel's \"village of Booneville\" in central Missouri, some forty miles from Columbia, matches the real town of Boonville in name and region; pinned at Boonville's town point, the farm itself is unlocated"
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 38.9583
   - -92.7469
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Boonville, Missouri]]"
 image: Attachments/Places/Booneville (Stoner).svg
 ---

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Klasies River Caves
-created: 2026-11-21
-modified: 2026-11-23T02:27:45.935Z
-published: 2026-11-23T02:27:45.935Z
 aliases:
   - Klasies River Mouth
+title: Klasies River Caves
+created: 2026-11-21
+modified: 2026-11-23T02:27:46.000Z
+published: 2026-11-23T02:27:46.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Klasies River Caves.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -34.1081
   - 24.3901
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[South Africa]]"
 image: Attachments/Places/Klasies River Caves.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/Klasies River Caves.svg
 Coastal cave site in the Eastern Cape, [[South Africa]]. In _A Short History of Nearly Everything_ it is the often-cited but disputed debut of modern humans.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | Often cited as modern humans' debut 120,000 years ago, though not everyone accepts the remains are modern. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-34.1081&mlon=24.3901#map=14/-34.1081/24.3901) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-34.1081,24.3901)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-34.1081\&mlon=24.3901#map=14/-34.1081/24.3901) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-34.1081,24.3901)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W) · [Readwise highlight](https://read.readwise.io/read/01m8333990wqk02bn36bmxk2w4)
 
 > Many books place their debut at about 120,000 years ago in the form of remains found at the Klasies River Mouth in South Africa, but not everyone accepts that these were fully modern people.

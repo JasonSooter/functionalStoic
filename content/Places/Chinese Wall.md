@@ -2,8 +2,13 @@
 publish: true
 title: Chinese Wall
 created: 2026-11-21
-modified: 2026-11-26T08:18:12.167Z
-published: 2026-11-26T08:18:12.167Z
+modified: 2026-11-26T08:18:12.000Z
+published: 2026-11-26T08:18:12.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Chinese Wall.svg
 aliases: []
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
@@ -17,10 +22,6 @@ image: Attachments/Places/Chinese Wall.svg
 location:
   - 47.656
   - -113.128
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 ---
 
@@ -35,6 +36,7 @@ Long limestone escarpment along the Continental Divide in Montana's Bob Marshall
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | subject | The landmark they never see: two days of searching in knee-deep snow and cloud, until Eric gives up and retreats to Rock Creek. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berngz89bcgy6ybnx72gs2)
 
 > We had battled for almost two entire days to see a huge and important granite formation which now seemed not to exist.

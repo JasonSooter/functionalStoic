@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Olympic Village (Vancouver)
-created: 2026-11-15
-modified: 2026-11-23T14:27:48.178Z
-published: 2026-11-23T14:27:48.178Z
 aliases:
   - The Village (Vancouver)
   - Southeast False Creek
   - Olympic Village
+title: Olympic Village (Vancouver)
+created: 2026-11-15
+modified: 2026-11-23T14:27:48.000Z
+published: 2026-11-23T14:27:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Olympic Village (Vancouver).svg
 books:
   - Happy City
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 49.2709
   - -123.1064
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vancouver]]"
 image: Attachments/Places/Olympic Village (Vancouver).svg
 ---
@@ -32,13 +33,15 @@ image: Attachments/Places/Olympic Village (Vancouver).svg
 Neighbourhood on the southeast shore of False Creek, [[Vancouver]], Canada, built as the athletes' village for the 2010 Winter Olympics. In _Happy City_ it is Charles Montgomery's showcase of green urbanism, heated partly by its own residents' wastewater.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | Former athletes' village whose homes are heated with energy recovered from the residents' own sewage. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.2709&mlon=-123.1064#map=16/49.2709/-123.1064) · [Google Maps](https://www.google.com/maps/search/?api=1&query=49.2709,-123.1064)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=49.2709\&mlon=-123.1064#map=16/49.2709/-123.1064) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=49.2709,-123.1064)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84c8d6yr4ksd2tvqz3xfhzy)
 
 > In its role as host city for the 2010 Olympic Winter Games, Vancouver built a village for athletes on the southeast shore of False Creek, a former industrial waterway on the edge of its downtown.

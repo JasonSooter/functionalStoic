@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Chamama
-created: 2026-11-24
-modified: 2026-11-27T08:14:39.364Z
-published: 2026-11-27T08:14:39.364Z
 aliases:
   - Chamama ADMARC
   - Chamama trading center
+title: Chamama
+created: 2026-11-24
+modified: 2026-11-27T08:14:39.000Z
+published: 2026-11-27T08:14:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Chamama.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -12.9215
   - 33.7649
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Kasungu]]"
 image: Attachments/Places/Chamama.svg
 ---
@@ -31,6 +32,7 @@ image: Attachments/Places/Chamama.svg
 Village and trading centre in Kasungu District, central Malawi, about fifteen kilometres from [[Wimbe]]. In _The Boy Who Harnessed the Wind_ its government maize depot is where the young Kamkwamba queues for food at the height of the famine.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | turning point | The ADMARC maize depot where William survives a starving crush, is shorted on his ration, and leaves as a riot breaks out. |

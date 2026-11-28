@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Phaleron
-created: 2026-11-21
-modified: 2026-11-25T23:12:47.774Z
-published: 2026-11-25T23:12:47.774Z
 aliases:
   - Phalerum
   - Phaleron port
   - Palaio Faliro
+title: Phaleron
+created: 2026-11-21
+modified: 2026-11-25T23:12:48.000Z
+published: 2026-11-25T23:12:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Phaleron.svg
 books:
   - Gates of Fire
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 37.9339
   - 23.6852
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Athens]]"
 image: Attachments/Places/Phaleron.svg
 ---

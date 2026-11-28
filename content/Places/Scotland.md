@@ -2,18 +2,18 @@
 publish: true
 title: Scotland
 created: 2026-10-20T13:48:08.000Z
-modified: 2026-11-22T05:22:55.073Z
-published: 2026-11-22T05:22:55.073Z
+modified: 2026-11-22T05:22:55.000Z
+published: 2026-11-22T05:22:55.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Scotland

@@ -2,8 +2,13 @@
 publish: true
 title: South Australian Museum
 created: 2026-11-21
-modified: 2026-11-22T23:20:50.200Z
-published: 2026-11-22T23:20:50.200Z
+modified: 2026-11-22T23:20:50.000Z
+published: 2026-11-22T23:20:50.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/South Australian Museum.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - -34.9208
   - 138.603
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Adelaide]]"
 image: Attachments/Places/South Australian Museum.svg
 ---
@@ -29,13 +30,15 @@ image: Attachments/Places/South Australian Museum.svg
 Natural history museum on North Terrace in [[Adelaide]]. In _A Short History of Nearly Everything_ it holds Reg Sprigg's Ediacaran fossils, some of the oldest animals known, in a quiet upstairs case.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | backdrop | Sprigg's Ediacaran specimens sit in an upstairs glass case that draws little attention. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-34.9208&mlon=138.603#map=17/-34.9208/138.603) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-34.9208,138.603)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-34.9208\&mlon=138.603#map=17/-34.9208/138.603) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-34.9208,138.603)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > can be seen in a glass case in an upstairs room of the stout and lovely South Australian Museum in Adelaide

@@ -2,28 +2,28 @@
 publish: true
 title: Stockholm
 created: 2025-03-16
-modified: 2026-11-24T02:16:57.592Z
-published: 2026-11-24T02:16:57.592Z
+modified: 2026-11-24T02:16:58.000Z
+published: 2026-11-24T02:16:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Stockholm.svg
 aliases: []
 books:
   - "[[There Are Places in the World Where Rules Are Less Important Than Kindness]]"
   - Every Metro System Should be this Beautiful
   - "[[How Stockholm Is Sprouting Healthy Trees From Concrete]]"
   - "\"Surely You're Joking, Mr. Feynman!\": Adventures of a Curious Character"
-  - "The Son and Heir: A Memoir"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 59.3294,18.0686
 icon: book
-image: Attachments/Places/Stockholm.svg
 location:
   - 59.3294
   - 18.0686
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
+image: Attachments/Places/Stockholm.svg
 ---
 
 # Stockholm
@@ -42,9 +42,10 @@ Not pinned yet: Djurgården, the island park where Bryson spends a Sunday mornin
 | "Surely You're Joking, Mr. Feynman!": Adventures of a Curious Character | Richard P. Feynman | setting | The Nobel ceremony and King's Dinner, where Feynman stumbles over royal protocol. |
 | The Son and Heir: A Memoir | Alexander Münninghoff | journey waypoint | Wartime "gas generator" trips by the Old Boss and Eduard Koning end with Koning flown out to the government in exile in London. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=59.3294&mlon=18.0686#map=11/59.3294/18.0686) · [Google Maps](https://www.google.com/maps/search/?api=1&query=59.3294,18.0686)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=59.3294\&mlon=18.0686#map=11/59.3294/18.0686) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=59.3294,18.0686)
 
 ## Sub-places
+
 - [[Djurgården]]
 - [[Gamla stan]]
 - [[Hötorget metro station]]
@@ -56,6 +57,7 @@ Not pinned yet: Djurgården, the island park where Bryson spends a Sunday mornin
 - [[Tensta metro station]]
 
 ## There Are Places in the World Where Rules Are Less Important Than Kindness — Carlo Rovelli (2020)
+
 Source: [[There Are Places in the World Where Rules Are Less Important Than Kindness]] · [Original](https://openlibrary.org/works/OL21681470W) · [Readwise highlight](https://read.readwise.io/read/01m5bevjcnefav552gwj0dxkgq)
 
 > The day after our meeting in Stockholm, where communication with him was so difficult and heartbreaking, Stephen gave a lecture in a huge theatre in the city.
@@ -65,6 +67,7 @@ Source: [[There Are Places in the World Where Rules Are Less Important Than Kind
 - **Why it matters:** The Stockholm scene is the concrete evidence for the essay's claim that Hawking's greatest lesson was one of humanity. The city itself does little work; the theatre is not named.
 
 ## Every Metro System Should be this Beautiful — Not Just Bikes (2026)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m5c3pebmc41qf2g1p533w7p1)
 
 > This is a metro station in Stockholm.
@@ -74,6 +77,7 @@ Source: [Readwise highlight](https://read.readwise.io/read/01m5c3pebmc41qf2g1p53
 - **Why it matters:** The whole video is about this city's metro; it argues that Stockholm shows what every system could be.
 
 ## How Stockholm Is Sprouting Healthy Trees From Concrete — Peter Yeung (2025)
+
 Source: [[How Stockholm Is Sprouting Healthy Trees From Concrete]] · [Original](https://reasonstobecheerful.world/stockholm-tree-pit-method/) · [Readwise highlight](https://read.readwise.io/read/01m5ebrsxbyqa21xbz216525j7)
 
 > When Stockholm’s Traffic Office conducted a general assessment of street traffic in the Swedish capital in 2001, it came to the shocking conclusion that two-thirds of all trees in the city center were dead or dying.
@@ -83,6 +87,7 @@ Source: [[How Stockholm Is Sprouting Healthy Trees From Concrete]] · [Original]
 - **Why it matters:** The article is about Stockholm's street trees and the pit method invented there; the dense, paved, pipe-filled centre is exactly what makes the problem and its solution. The second half widens to general urban forestry.
 
 ## "Surely You're Joking, Mr. Feynman!": Adventures of a Curious Character — Richard P. Feynman (1985)
+
 Source: [Original](https://openlibrary.org/works/OL514629W) · [Readwise highlight](https://read.readwise.io/read/01m5kfr1kdmhskyg6j8bb78psk)
 
 > During the King’s Dinner I was sitting next to a princess who had gone to college in the United States.
@@ -92,6 +97,7 @@ Source: [Original](https://openlibrary.org/works/OL514629W) · [Readwise highlig
 - **Why it matters:** The ceremony is the book's set piece on Feynman's discomfort with honours and protocol. ⚠️ The text names only Sweden and the King's Dinner; the Nobel ceremony is held in Stockholm.
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9mrphgmse2vh1tehfagy)
 
 > Despite its neutrality, the Swedish capital was swarming with spies, agents, and snitches, but Uncle Tom knew the city like the back of his hand and could shake followers and guide people to safe houses.

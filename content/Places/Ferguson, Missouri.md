@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Ferguson, Missouri
-created: 2026-11-26
-modified: 2026-11-28T14:16:24.754Z
-published: 2026-11-28T14:16:24.754Z
 aliases:
   - Ferguson
+title: Ferguson, Missouri
+created: 2026-11-26
+modified: 2026-11-28T14:16:25.000Z
+published: 2026-11-28T14:16:25.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ferguson, Missouri.svg
 books:
   - Of Boys and Men
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 38.7447
   - -90.3039
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[St Louis]]"
 image: Attachments/Places/Ferguson, Missouri.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Ferguson, Missouri.svg
 Suburb in St. Louis County, Missouri, where Michael Brown was killed by a police officer in 2014. In _Of Boys and Men_ it is the starting point for Reeves's argument that racial-equity work rarely names Black boys and men.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Of Boys and Men | Richard V. Reeves | turning point | After Michael Brown's death, Sean Joe founds Homegrown STL and finds the official Ferguson report silent on Black males. |
 
 ## Of Boys and Men — Richard V. Reeves (2022)
+
 Source: [Original](https://www.brookings.edu/books/of-boys-and-men/) · [Readwise highlight](https://read.readwise.io/read/01m8h82jnskejmm90f894dnq0f)
 
 > On August 9, 2014, Michael Brown, an unarmed Black teenager, was shot and killed by a white police officer in Ferguson, Missouri, part of the St. Louis metro area. The next day, August 10, Dr. Sean Joe arrived in the city.

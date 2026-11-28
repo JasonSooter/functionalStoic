@@ -2,18 +2,18 @@
 publish: true
 title: Russia
 created: 2026-10-21T04:45:19.000Z
-modified: 2026-11-27T12:27:52.671Z
-published: 2026-11-27T12:27:52.671Z
+modified: 2026-11-27T12:27:53.000Z
+published: 2026-11-27T12:27:53.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: newspaper
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Russia

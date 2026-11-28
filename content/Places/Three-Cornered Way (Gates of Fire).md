@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Three-Cornered Way (Gates of Fire)
-created: 2026-11-21
-modified: 2026-11-25T17:12:41.329Z
-published: 2026-11-25T17:12:41.329Z
 aliases:
   - Three-Cornered Way
   - Three Corners
+title: Three-Cornered Way (Gates of Fire)
+created: 2026-11-21
+modified: 2026-11-25T17:12:41.000Z
+published: 2026-11-25T17:12:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Three-Cornered Way (Gates of Fire).svg
 books:
   - Gates of Fire
 categories:
@@ -14,17 +19,12 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 38.0333,23.5333
-geo_note: "inferred: crossroads on the Attica–Megara frontier where the Athens, Delphi\
-  \ and Corinth roads split; pinned at Eleusis (approximate)"
+geo_note: "inferred: crossroads on the Attica–Megara frontier where the Athens, Delphi and Corinth roads split; pinned at Eleusis (approximate)"
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 38.0333
   - 23.5333
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Eleusis]]"
 image: Attachments/Places/Three-Cornered Way (Gates of Fire).svg
 ---

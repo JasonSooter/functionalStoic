@@ -1,9 +1,14 @@
 ---
 publish: true
 title: Atlanta
-created: 2026-10-20T07:34:58.000Z
-modified: 2026-11-23T17:17:50.982Z
-published: 2026-11-23T17:17:50.982Z
+created: 2026-11-15
+modified: 2026-11-23T17:17:51.000Z
+published: 2026-11-23T17:17:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Atlanta.svg
 aliases: []
 books:
   - Happy City
@@ -16,10 +21,6 @@ icon: book
 location:
   - 33.7489
   - -84.39
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Atlanta.svg
 ---
 
@@ -28,11 +29,12 @@ image: Attachments/Places/Atlanta.svg
 Capital of the US state of Georgia. In _Happy City_ it is the case study of how decades of highway building, ringed by the Perimeter beltway, fed sprawl and congestion instead of curing them.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | The Perimeter and thirty years of new lanes draw more drivers and sprawl; I-285 still jams at rush hour. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.7489&mlon=-84.39#map=11/33.7489/-84.39) · [Google Maps](https://www.google.com/maps/search/?api=1&query=33.7489,-84.39)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.7489\&mlon=-84.39#map=11/33.7489/-84.39) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=33.7489,-84.39)
 
 ## Sub-places
 
@@ -49,6 +51,7 @@ Capital of the US state of Georgia. In _Happy City_ it is the case study of how 
 - [[Smyrna Market Village]]
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m83qhx3jf0ke9k4qcsbt97kz)
 
 > Atlanta was encircled by a new beltway—known as the Perimeter—in 1969, and highway expansion programs continued for more than thirty years.

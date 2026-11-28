@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Prince William Sound
-created: 2026-11-21
-modified: 2026-11-27T02:14:50.751Z
-published: 2026-11-27T02:14:50.751Z
 aliases:
   - the Sound
+title: Prince William Sound
+created: 2026-11-21
+modified: 2026-11-27T02:14:51.000Z
+published: 2026-11-27T02:14:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Prince William Sound.svg
 books:
   - A Short History of Nearly Everything
   - Gentle Ben
@@ -20,10 +25,6 @@ image: Attachments/Places/Prince William Sound.svg
 location:
   - 60.615
   - -147.1681
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Alaska]]"
 ---
 
@@ -32,17 +33,20 @@ within: "[[Alaska]]"
 Sound on the Gulf of Alaska coast, [[Alaska]]. Bryson uses its glaciers and the 1964 earthquake to show the power of ice, and Walt Morey sets all of _Gentle Ben_ around its fishing towns and bear islands.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | subject | The 1964 magnitude 9.2 quake lifts the land twenty feet; the glaciers simply soak it up and keep moving. |
 | Gentle Ben | Walt Morey | backdrop | "The Sound" is the Andersens' world: salmon seining, fish traps, the mail-boat run and the brown-bear islands. |
 
 ## Sub-places
+
 - [[Hinchinbrook Island (Alaska)]]
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=60.615&mlon=-147.1681#map=9/60.615/-147.1681) · [Google Maps](https://www.google.com/maps/search/?api=1&query=60.615,-147.1681)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=60.615\&mlon=-147.1681#map=9/60.615/-147.1681) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=60.615,-147.1681)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
+
 Source: [Original](https://openlibrary.org/works/OL74128W)
 
 > In 1964, at Prince William Sound in Alaska, one of the largest glacial fields in North America was hit by the strongest earthquake ever recorded on the continent. It measured 9.2 on the Richter scale.
@@ -52,6 +56,7 @@ Source: [Original](https://openlibrary.org/works/OL74128W)
 - **Why it matters:** Bryson's measure of the power of ice: nothing humans could do would stop an advancing ice sheet.
 
 ## Gentle Ben — Walt Morey (1965)
+
 Source: [Original](https://openlibrary.org/books/OL9347710M/Gentle_Ben) · [Readwise highlight](https://read.readwise.io/read/01m8dcf4jv10maewhd3y4d8etm)
 
 > His Viking is the mail boat, you know. Twice a month he makes that five-hundred-mile swing around the Sound, delivering groceries, medicine, freight of all kinds, and mail.

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Nahá
-created: 2026-11-15
-modified: 2026-11-23T17:20:43.559Z
-published: 2026-11-23T17:20:43.559Z
 aliases:
   - Naja
   - Nahá, Chiapas
+title: Nahá
+created: 2026-11-15
+modified: 2026-11-23T17:20:44.000Z
+published: 2026-11-23T17:20:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Nahá.svg
 books:
   - Happy City
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 16.9774
   - -91.5815
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Mexico]]"
 image: Attachments/Places/Nahá.svg
 ---
@@ -31,13 +32,15 @@ image: Attachments/Places/Nahá.svg
 Lacandon village in the rainforest of Chiapas, [[Mexico]], near the border with Guatemala (spelled "Naja" in the book). In _Happy City_ it is where Mark Lakeman found the village form he went home to rebuild in Portland.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | turning point | Lakeman sees paths widen into circular gathering places and is told to go home and fix his own village. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=16.9774&mlon=-91.5815#map=14/16.9774/-91.5815) · [Google Maps](https://www.google.com/maps/search/?api=1&query=16.9774,-91.5815)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=16.9774\&mlon=-91.5815#map=14/16.9774/-91.5815) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=16.9774,-91.5815)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84ph5mn24djq7qez781df1w)
 
 > Lakeman found the quality he was looking for in an unpaved village called Naja.

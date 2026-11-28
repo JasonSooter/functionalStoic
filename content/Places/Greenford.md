@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Greenford
-created: 2026-11-21
-modified: 2026-11-26T17:14:43.983Z
-published: 2026-11-26T17:14:43.983Z
 aliases:
   - Greenford factory
+title: Greenford
+created: 2026-11-21
+modified: 2026-11-26T17:14:44.000Z
+published: 2026-11-26T17:14:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Greenford.svg
 books:
   - "[[The Brompton - Engineering for Change]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 51.5299
   - -0.3488
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Greenford.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Greenford.svg
 Suburb in the London Borough of Ealing, west London. Brompton moved into its current 100,000 sq ft factory here in 2015.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Brompton - Engineering for Change\|The Brompton: Engineering for Change]] | Will Butler-Adams and Dan Davies | setting | The present factory in Greenford Park, won after a board fight, where painting, wheels and a self-built line came in-house. |
 
 ## The Brompton: Engineering for Change — Will Butler-Adams (2022)
+
 Source: [[The Brompton - Engineering for Change]] · [Original](https://profilebooks.com/work/the-brompton/) · [Readwise highlight](https://read.readwise.io/read/01m8c38x880nhs8zxf8jggb48x)
 
 > Moving to the current factory in Greenford was a big physical and organisational change, but it also involved some big financial and managerial changes.

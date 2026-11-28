@@ -2,18 +2,18 @@
 publish: true
 title: Taiwan
 created: 2026-10-19T22:29:19.000Z
-modified: 2026-11-26T17:15:01.453Z
-published: 2026-11-26T17:15:01.453Z
+modified: 2026-11-26T17:15:01.000Z
+published: 2026-11-26T17:15:01.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Taiwan

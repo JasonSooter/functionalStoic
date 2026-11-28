@@ -1,20 +1,21 @@
 ---
 publish: true
 title: The Sweet Smell of Success
-created: 2015-02-02
-modified: 2026-11-28T18:07:28.000Z
-published: 2026-11-28T18:07:28.000Z
-linter-yaml-title-alias: The Sweet Smell of Success
-date created: 2026-10-16T21:17:04+02:00
-date modified: 2026-10-16T21:17:04+02:00
-date: 2015-02-02
 description: CNC Speeds High Volume Production of Custom MDF Picture Frames
+created: 2015-02-02
+modified: 2015-02-02
+published: 2015-02-02
 tags:
   - blog
   - cnc
   - the-organic-bloom
 cssclasses:
   - photo-led
+socialImage: Attachments/Blog/Organic Bloom 1.jpg
+linter-yaml-title-alias: The Sweet Smell of Success
+date created: 2026-10-16T21:17:04+02:00
+date modified: 2026-10-16T21:17:04+02:00
+date: 2015-02-02
 image: Attachments/Blog/Organic Bloom 1.jpg
 ---
 

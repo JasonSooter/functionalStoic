@@ -1,30 +1,30 @@
 ---
 publish: true
-title: Boulder City (Idaho)
-created: 2026-11-17
-modified: 2026-11-24T08:16:26.616Z
-published: 2026-11-24T08:16:26.616Z
 aliases:
   - Boulder City
   - Gold and Ruby mine
+title: Boulder City (Idaho)
+created: 2026-11-17
+modified: 2026-11-24T08:16:27.000Z
+published: 2026-11-24T08:16:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Boulder City (Idaho).svg
 books:
   - The Boys in the Boat
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 48.6066,-116.0805
-geo_note: approximate (point on lower Boulder Creek, Boundary County; the mining camp's
-  site is not mapped)
+geo_note: approximate (point on lower Boulder Creek, Boundary County; the mining camp's site is not mapped)
 geo_source: OSM way 236641341
 icon: book
 image: Attachments/Places/Boulder City (Idaho).svg
 location:
   - 48.6066
   - -116.0805
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Idaho]]"
 ---
 
@@ -33,13 +33,15 @@ within: "[[Idaho]]"
 Former mining camp on Boulder Creek above the Kootenai River in Idaho's far north. In _The Boys in the Boat_ it is where Joe Rantz, aged ten, is turned out of the family cabin and lives alone in the schoolhouse.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | The Gold and Ruby mining camp where Thula banishes ten-year-old Joe to sleep in the schoolhouse. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.6066&mlon=-116.0805#map=13/48.6066/-116.0805) · [Google Maps](https://www.google.com/maps/search/?api=1&query=48.6066,-116.0805)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.6066\&mlon=-116.0805#map=13/48.6066/-116.0805) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=48.6066,-116.0805)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m869xrz4qnn5p321h07see6a)
 
 > Virtually all of the company’s three dozen employees and their families lived in Schnatterly’s mining camp, Boulder City.

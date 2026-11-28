@@ -2,8 +2,13 @@
 publish: true
 title: 26 Fairmount Avenue
 created: 2026-11-21
-modified: 2026-11-26T23:17:18.157Z
-published: 2026-11-26T23:17:18.157Z
+modified: 2026-11-26T23:17:18.000Z
+published: 2026-11-26T23:17:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/26 Fairmount Avenue.svg
 aliases: []
 books:
   - 26 Fairmount Avenue
@@ -16,10 +21,6 @@ icon: book
 location:
   - 41.5279
   - -72.8179
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Meriden, Connecticut]]"
 image: Attachments/Places/26 Fairmount Avenue.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/26 Fairmount Avenue.svg
 House on Fairmount Avenue in South Meriden, Connecticut, that Tomie dePaola's family built and moved into in 1940. It is the title place of his childhood memoir, which follows the house from the 1938 hurricane to moving day.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | 26 Fairmount Avenue | Tomie dePaola | subject | The family builds the house on a dirt road after the 1938 hurricane and moves in just after New Year's 1940. |
 
 ## 26 Fairmount Avenue — Tomie dePaola (1999)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/351865/26-fairmount-avenue-by-tomie-depaola/) · [Readwise highlight](https://read.readwise.io/read/01m8d25n3pfbn0v8qhsveafbf4)
 
 > I didn’t always live in the house at 26 Fairmount Avenue. We moved there when I was five years old.

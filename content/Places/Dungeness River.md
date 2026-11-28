@@ -2,8 +2,13 @@
 publish: true
 title: Dungeness River
 created: 2026-11-17
-modified: 2026-11-24T11:16:04.291Z
-published: 2026-11-24T11:16:04.291Z
+modified: 2026-11-24T11:16:04.000Z
+published: 2026-11-24T11:16:04.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Dungeness River.svg
 aliases: []
 books:
   - The Boys in the Boat
@@ -18,10 +23,6 @@ image: Attachments/Places/Dungeness River.svg
 location:
   - 48.1508
   - -123.1356
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington (state)]]"
 ---
 
@@ -30,13 +31,15 @@ within: "[[Washington (state)]]"
 River flowing from the Olympic Mountains past Sequim into the Strait of Juan de Fuca, Washington. In _The Boys in the Boat_ it is where the abandoned Joe Rantz poaches salmon to survive, and where he proposes to Joyce.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boys in the Boat | Daniel James Brown | setting | Joe gaffs chinook salmon to sell until a game warden knocks him out on a gravel bar; he proposes to Joyce on its bank. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.1508&mlon=-123.1356#map=12/48.1508/-123.1356) · [Google Maps](https://www.google.com/maps/search/?api=1&query=48.1508,-123.1356)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.1508\&mlon=-123.1356#map=12/48.1508/-123.1356) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=48.1508,-123.1356)
 
 ## The Boys in the Boat — Daniel James Brown (2013)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/310727/the-boys-in-the-boat-by-daniel-james-brown/) · [Readwise highlight](https://read.readwise.io/read/01m869y2rnfq3yja2qmgknyjj1)
 
 > Months before, he and his friend Harry Secor had discovered a spot on the Dungeness River where huge chinook salmon—some as much as four feet long—lay in a deep, green, swirling pool, waiting to spawn.

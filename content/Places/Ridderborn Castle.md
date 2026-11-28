@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Ridderborn Castle
-created: 2026-11-17
-modified: 2026-11-24T02:20:50.962Z
-published: 2026-11-24T02:20:50.962Z
 aliases:
   - Ridderborn
   - Kasteel Ridderborn
   - Ridderborn Estate
+title: Ridderborn Castle
+created: 2026-11-17
+modified: 2026-11-24T02:20:51.000Z
+published: 2026-11-24T02:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ridderborn Castle.svg
 books:
   - "The Son and Heir: A Memoir"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 50.8595
   - 5.4354
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Belgium]]"
 image: Attachments/Places/Ridderborn Castle.svg
 ---
@@ -38,6 +39,7 @@ Castle estate at Vliermaalroot near Hasselt, in the hills of Belgian Limburg ([[
 | The Son and Heir: A Memoir | Alexander Münninghoff | turning point | Mimousse's cloister-like childhood home; she and Frans hide in a wing instead of sailing for South America, until police take them from their beds. |
 
 ## The Son and Heir: A Memoir — Alexander Münninghoff (2020)
+
 Source: [Original](https://www.letterenfonds.nl/en/books/heir-and-successor) · [Readwise highlight](https://read.readwise.io/read/01m85n9v7akwwsbndyfr6xba2v)
 
 > The baroness and her four children moved in with her parents on the Ridderborn Estate, tucked away deep in the hills of Belgian Limburg.

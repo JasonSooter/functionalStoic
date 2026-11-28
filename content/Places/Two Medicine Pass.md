@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Two Medicine Pass
-created: 2026-11-21
-modified: 2026-11-26T08:18:04.624Z
-published: 2026-11-26T08:18:04.624Z
 aliases:
   - Two Medicine Lakes
+title: Two Medicine Pass
+created: 2026-11-21
+modified: 2026-11-26T08:18:05.000Z
+published: 2026-11-26T08:18:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Two Medicine Pass.svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Two Medicine Pass.svg
 location:
   - 48.4263
   - -113.4197
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Glacier National Park]]"
 ---
 
@@ -36,6 +37,7 @@ Windswept pass above the Two Medicine valley in southern Glacier National Park, 
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | After a dispirited night at Two Medicine Lakes, a goat path up past Rockwell Falls brings them to the windswept pass and a sense of renewal. |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8berjygcfq4eyx2dhrgm46e)
 
 > The path abruptly leveled off and we found ourselves at the pass, a long ridge stripped of all but a thin carpeting of lichen, moss and tiny inch-high plants by the strong and unrelenting wind.

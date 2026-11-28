@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Strawberry-Pink Villa
-created: 2026-10-07
-modified: 2026-11-27T20:17:52.855Z
-published: 2026-11-27T20:17:52.855Z
 aliases:
   - Perama (Corfu)
+title: Strawberry-Pink Villa
+created: 2026-10-07
+modified: 2026-11-27T20:17:53.000Z
+published: 2026-11-27T20:17:53.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Strawberry-Pink Villa.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 39.5798
   - 19.9128
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Strawberry-Pink Villa.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Strawberry-Pink Villa.svg
 The Durrells' first house on [[Corfu]], at Perama on the coast south of [[Corfu Town]]. It is the setting of the first part of _My Family and Other Animals_, where Gerry begins studying the island's wildlife.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[My Family and Other Animals]] | Gerald Durrell | setting | Spiro finds the "villa with the bathrooms"; its garden is Gerry's first laboratory of spiders, earwigs and tortoises |
 
 ## My Family and Other Animals — Gerald Durrell (1956)
+
 Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomhouse.com/books/289004/my-family-and-other-animals-by-gerald-durrell/) · [Readwise highlight](https://read.readwise.io/read/01m8fa9brsp3rvbgnypf2za234)
 
 > Halfway up the slope, guarded by a group of tall, slim cypress trees, nestled a small strawberry-pink villa, like some exotic fruit lying in the greenery.

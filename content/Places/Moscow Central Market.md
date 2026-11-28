@@ -1,30 +1,30 @@
 ---
 publish: true
-title: Moscow Central Market
-created: 2026-11-15
-modified: 2026-11-21T02:19:49.977Z
-published: 2026-11-21T02:19:49.977Z
 aliases:
   - Central Market (Moscow)
   - Tsentralny Rynok
+title: Moscow Central Market
+created: 2026-11-15
+modified: 2026-11-21T02:19:50.000Z
+published: 2026-11-21T02:19:50.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Moscow Central Market.svg
 books:
   - The Spy and the Traitor
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 55.7667,37.6242
-geo_note: approximate (today's Tsentralny Rynok on Rozhdestvensky Boulevard; that
-  it stands on the site of the Soviet-era market the book describes is unverified)
+geo_note: approximate (today's Tsentralny Rynok on Rozhdestvensky Boulevard; that it stands on the site of the Soviet-era market the book describes is unverified)
 geo_source: OSM relation 19261758
 icon: book
 image: Attachments/Places/Moscow Central Market.svg
 location:
   - 55.7667
   - 37.6242
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Moscow]]"
 ---
 
@@ -33,13 +33,15 @@ within: "[[Moscow]]"
 Covered market in central [[Moscow]], just off the Garden Ring. In _The Spy and the Traitor_ its clock is the monthly meeting point where MI6 waits in case Gordievsky needs to make contact.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | setting | Every third Saturday an MI6 officer with a Harrods bag waits under the clock in case Gordievsky signals for a brush contact. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.7667&mlon=37.6242#map=17/55.7667/37.6242) · [Google Maps](https://www.google.com/maps/search/?api=1&query=55.7667,37.6242)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.7667\&mlon=37.6242#map=17/55.7667/37.6242) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=55.7667,37.6242)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m7rsbfda0bacbk8m9wh2arn0)
 
 > At 11 a.m., on the third Saturday of every month, MI6 would send an officer to loiter under the clock in Moscow’s Central Market just off the Garden Ring Road, a bustling spot where a foreigner would not look out of place.

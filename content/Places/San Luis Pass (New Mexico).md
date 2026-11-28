@@ -1,11 +1,16 @@
 ---
 publish: true
-title: San Luis Pass
-created: 2026-11-21
-modified: 2026-11-26T11:17:22.228Z
-published: 2026-11-26T11:17:22.228Z
 aliases:
   - San Luis Pass
+title: San Luis Pass
+created: 2026-11-21
+modified: 2026-11-26T11:17:22.000Z
+published: 2026-11-26T11:17:22.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/San Luis Pass (New Mexico).svg
 books:
   - The Ultimate Journey - Canada to Mexico Down the Continental Divide
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/San Luis Pass (New Mexico).svg
 location:
   - 31.3959
   - -108.7449
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Mexico]]"
 ---
 
@@ -36,6 +37,7 @@ Pass between the Animas and San Luis mountains near the Mexican border in New Me
 | The Ultimate Journey - Canada to Mexico Down the Continental Divide | Eric Ryback | turning point | Last camp before the border fence, where the trek ends with 'We did it, Tim.' |
 
 ## The Ultimate Journey - Canada to Mexico Down the Continental Divide — Eric Ryback (1973)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01m8bs2zwp7abg7qxc27cxvvte)
 
 > Then, the second night, I camped at the base of the San Luis Pass, near a water hole which abounded in desert plants.

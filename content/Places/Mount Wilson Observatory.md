@@ -2,8 +2,13 @@
 publish: true
 title: Mount Wilson Observatory
 created: 2026-11-21
-modified: 2026-11-22T05:23:41.350Z
-published: 2026-11-22T05:23:41.350Z
+modified: 2026-11-22T05:23:41.000Z
+published: 2026-11-22T05:23:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Wilson Observatory.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 34.2239
   - -118.0576
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Los Angeles]]"
 image: Attachments/Places/Mount Wilson Observatory.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Mount Wilson Observatory.svg
 Observatory on Mount Wilson in the San Gabriel Mountains above [[Los Angeles]]. In _A Short History of Nearly Everything_ it is where Hubble shows the universe is expanding.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Hubble arrives in 1919 and uses the hundred-inch Hooker telescope to show the galaxies are all moving away. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=34.2239&mlon=-118.0576#map=16/34.2239/-118.0576) · [Google Maps](https://www.google.com/maps/search/?api=1&query=34.2239,-118.0576)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=34.2239\&mlon=-118.0576#map=16/34.2239/-118.0576) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=34.2239,-118.0576)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Port of Hamburg
-created: 2026-11-26
-modified: 2026-11-27T14:16:52.281Z
-published: 2026-11-27T14:16:52.281Z
 aliases:
   - Hamburger Hafen
   - Hamburg harbour
+title: Port of Hamburg
+created: 2026-11-26
+modified: 2026-11-27T14:16:52.000Z
+published: 2026-11-27T14:16:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Port of Hamburg.svg
 books:
   - "[[German - How to Speak and Write It]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 53.54
   - 9.9828
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Hamburg]]"
 image: Attachments/Places/Port of Hamburg.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Port of Hamburg.svg
 Germany's largest seaport, on the lower Elbe in [[Hamburg]]. In Joseph Rosenberg's _German: How to Speak and Write It_ it is the subject of the first German reading text, "Im Hamburger Hafen", opening the course.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German - How to Speak and Write It\|German: How to Speak and Write It]] | Joseph Rosenberg | subject | The book's first German reading passage describes Hamburg as Germany's greatest trading port, 100 km up the Elbe from the North Sea. |
 
 ## German: How to Speak and Write It — Joseph Rosenberg (1962)
+
 Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://read.readwise.io/read/01m0q78y95e96cr2h2wryxfcm7)
 
 > Hamburg ist der grösste Handelshafen Deutschlands und einer der Haupthäfen des europäischen Kontinents. Hamburg liegt an der unteren Elbe und Alster, etwa 100 Kilometer von der Nordsee entfernt.

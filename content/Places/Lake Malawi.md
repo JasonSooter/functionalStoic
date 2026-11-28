@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Lake Malawi
-created: 2026-11-24
-modified: 2026-11-27T05:19:06.341Z
-published: 2026-11-27T05:19:06.341Z
 aliases:
   - Lake Nyasa
   - Mangochi
+title: Lake Malawi
+created: 2026-11-24
+modified: 2026-11-27T05:19:06.000Z
+published: 2026-11-27T05:19:06.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Malawi.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - -12
   - 34.5
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Lake Malawi.svg
 ---
 
@@ -31,6 +32,7 @@ image: Attachments/Places/Lake Malawi.svg
 Great Rift Valley lake along Malawi's eastern border. In _The Boy Who Harnessed the Wind_ it is the lake of Kamkwamba's father's trading trips and of William's love for his country.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | backdrop | The lake of the father's trading trips by steamer to Nkhotakota and Mangochi, first seen by William at twenty. |

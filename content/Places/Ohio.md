@@ -2,18 +2,18 @@
 publish: true
 title: Ohio
 created: 2026-10-21T04:45:15.000Z
-modified: 2026-11-23T08:18:56.708Z
-published: 2026-11-23T08:18:56.708Z
+modified: 2026-11-23T08:18:57.000Z
+published: 2026-11-23T08:18:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: newspaper
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Ohio

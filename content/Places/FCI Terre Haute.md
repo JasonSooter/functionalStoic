@@ -1,11 +1,16 @@
 ---
 publish: true
-title: FCI Terre Haute
-created: 2026-11-15
-modified: 2026-11-21T23:16:56.691Z
-published: 2026-11-21T23:16:56.691Z
 aliases:
   - Federal Correctional Institution, Terre Haute
+title: FCI Terre Haute
+created: 2026-11-15
+modified: 2026-11-21T23:16:57.000Z
+published: 2026-11-21T23:16:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/FCI Terre Haute.svg
 books:
   - The Spy and the Traitor
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 39.4122
   - -87.4533
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indiana]]"
 image: Attachments/Places/FCI Terre Haute.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/FCI Terre Haute.svg
 Federal prison complex in Terre Haute, [[Indiana]]. In _The Spy and the Traitor_ it is where Aldrich Ames, the CIA officer who betrayed Gordievsky, serves his life sentence.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | backdrop | The epilogue leaves Rick Ames here, Prisoner 40087-083, where Ted Koppel confronts him with Gordievsky's taped verdict. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.4122&mlon=-87.4533#map=16/39.4122/-87.4533) · [Google Maps](https://www.google.com/maps/search/?api=1&query=39.4122,-87.4533)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.4122\&mlon=-87.4533#map=16/39.4122/-87.4533) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=39.4122,-87.4533)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m8066nytmz25qe6mdm3ss6se)
 
 > Rick Ames, Prisoner 40087-083, is currently imprisoned at the Federal Correctional Institution in Terre Haute, Indiana.

@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Wu-shan (Prince Jen)
-created: 2026-11-17
-modified: 2026-11-25T05:12:42.269Z
-published: 2026-11-25T05:12:42.269Z
 aliases:
   - Wu-shan
   - Mountain of Sorcerers
   - Mount Wu-shan
+title: Wu-shan (Prince Jen)
+created: 2026-11-17
+modified: 2026-11-25T05:12:42.000Z
+published: 2026-11-25T05:12:42.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Wu-shan (Prince Jen).svg
 books:
   - The Remarkable Journey of Prince Jen
 categories:
@@ -15,18 +20,13 @@ categories:
 color: gray
 confidence: best-guess
 coordinates: 31.0769,109.8782
-geo_note: "best-guess: the book's magic Mountain of Sorcerers shares its name with\
-  \ the real Wu Mountains (Wushan) on the Yangtze; pinned at Wushan County (approximate)"
+geo_note: "best-guess: the book's magic Mountain of Sorcerers shares its name with the real Wu Mountains (Wushan) on the Yangtze; pinned at Wushan County (approximate)"
 geo_source: Wikipedia (en) Wushan County, Chongqing
 icon: book
 image: Attachments/Places/Wu-shan (Prince Jen).svg
 location:
   - 31.0769
   - 109.8782
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Chongqing]]"
 ---
 
@@ -35,11 +35,13 @@ within: "[[Chongqing]]"
 An enchanted mountain in Lloyd Alexander's fairy-tale China, pinned at the real Wu Mountains on the Yangtze in [[Chongqing]], whose name it shares. In the novel, General Li Kwang and his whole escort are turned to stone there, and the she-eagle Niang-niang nests on its tallest peak.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Remarkable Journey of Prince Jen | Lloyd Alexander | turning point | Li Kwang's escort is turned to stone in the Mountain of Sorcerers, home of the she-eagle Niang-niang and source of a magic ink stone. |
 
 ## The Remarkable Journey of Prince Jen — Lloyd Alexander (1991)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/319277/the-remarkable-journey-of-prince-jen-by-lloyd-alexander/9780142402252) · [Readwise highlight](https://read.readwise.io/read/01m887mn915dracg1eajv8ksv4)
 
 > You are in Wu-shan, Mountain of Sorcerers.

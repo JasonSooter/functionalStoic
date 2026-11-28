@@ -1,11 +1,15 @@
 ---
 publish: true
-title: Kilometer Post 836 turnout
-created: 2026-11-15
-modified: 2026-11-21T02:17:45.103Z
-published: 2026-11-21T02:17:45.103Z
 aliases:
   - KP 836 rendezvous
+title: Kilometer Post 836 turnout
+created: 2026-11-15
+modified: 2026-11-21T02:17:45.000Z
+published: 2026-11-21T02:17:45.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books:
   - The Spy and the Traitor
 categories:
@@ -13,10 +17,6 @@ categories:
 color: purple
 geo_status: needs-pin
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Russia]]"
 ---
 
@@ -25,11 +25,13 @@ within: "[[Russia]]"
 Roadside turnout south of Vyborg on the Leningrad–Vyborg highway, [[Russia]]. In _The Spy and the Traitor_ it is the rendezvous where the British diplomats pick up Gordievsky.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | turning point | A D-shaped turnout marked by a rock on the Leningrad–Vyborg road, where Gordievsky hides until the escape cars arrive. |
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m7xy64rss3b3m2y67k8rtkk9)
 
 > The entrance to the turnout was three hundred yards ahead, marked by the distinctive rock. It turned off in a wide D-shaped loop a hundred yards in length, with a screen of trees on the roadside and thick undergrowth of bracken and scrub.

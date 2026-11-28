@@ -1,30 +1,30 @@
 ---
 publish: true
-title: Wimbe
-created: 2026-11-24
-modified: 2026-11-27T11:16:49.211Z
-published: 2026-11-27T11:16:49.211Z
 aliases:
   - Masitala
   - Wimbe trading center
   - Wimbe Primary School
+title: Wimbe
+created: 2026-11-24
+modified: 2026-11-27T11:16:49.000Z
+published: 2026-11-27T11:16:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Wimbe.svg
 books:
   - The Boy Who Harnessed the Wind
 categories:
   - "[[Places]]"
 color: purple
 coordinates: -12.9854,33.6923
-geo_note: approximate (Wimbe village node; Masitala village, the family farm, lies
-  down the road and is not reliably in any gazetteer)
+geo_note: approximate (Wimbe village node; Masitala village, the family farm, lies down the road and is not reliably in any gazetteer)
 geo_source: OSM node 390743122
 icon: book
 location:
   - -12.9854
   - 33.6923
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Kasungu]]"
 image: Attachments/Places/Wimbe.svg
 ---

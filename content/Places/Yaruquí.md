@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Yaruquí
-created: 2026-11-21
-modified: 2026-11-22T02:23:59.550Z
-published: 2026-11-22T02:23:59.550Z
 aliases:
   - Yarouqui
+title: Yaruquí
+created: 2026-11-21
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Yaruquí.svg
 books:
   - A Short History of Nearly Everything
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -0.1626
   - -78.3179
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Quito]]"
 image: Attachments/Places/Yaruquí.svg
 ---
@@ -31,11 +32,12 @@ image: Attachments/Places/Yaruquí.svg
 Parish town east of [[Quito]] in the Ecuadorian Andes. In _A Short History of Nearly Everything_ it is the start of the French Academy's 1735 meridian survey, a nine-and-a-half-year ordeal.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | journey waypoint | Start of the French expedition's meridian line to Cuenca: mobs, murder and madness over nine and a half years in the Andes. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-0.1626&mlon=-78.3179#map=16/-0.1626/-78.3179) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-0.1626,-78.3179)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-0.1626\&mlon=-78.3179#map=16/-0.1626/-78.3179) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-0.1626,-78.3179)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

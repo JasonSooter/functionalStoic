@@ -2,12 +2,16 @@
 publish: true
 title: Mexico City
 created: 2024-12-22T21:32:36.142Z
-modified: 2026-11-23T14:20:50.862Z
-published: 2026-11-23T14:20:50.862Z
+modified: 2026-11-23T14:20:51.000Z
+published: 2026-11-23T14:20:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mexico City.svg
 books:
   - Retiring Abroad – Could We Do It?
   - Eating Our Way Across Mexico
-  - Happy City
 categories:
   - "[[Places]]"
 color: green
@@ -20,12 +24,8 @@ linter-yaml-title-alias: Mexico City
 location:
   - 19.4326
   - -99.1332
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Mexico]]"
-reading_icon: book
+reading_icon: newspaper
 image: Attachments/Places/Mexico City.svg
 ---
 
@@ -50,14 +50,15 @@ Capital of [[Mexico]], in the central highlands. In a Root of Good post it is th
 
 ## Costs
 
-- Flight for 5: $1,853.50
+- Flight for 5: \$1,853.50
 - Transportation to Airport
-	- Bustang: $35 (Adults: $10, Kids: $5)
-	- Train from Union Station → DIA: $20 (Kids are free)
+  - Bustang: $35 (Adults: $10, Kids: \$5)
+  - Train from Union Station → DIA: \$20 (Kids are free)
 
 ## Maria's Comments
 
 In [[Mexico City]], the things we enjoyed the most were:
+
 - Taking a hop on, hop off bus to get a lay of the land. There's a stop right in la Roma.
 - going to the ruins under the main cathedral in the Zocalo (main square)
 - we stayed at a hotel right on the Zocalo and so got to eat breakfast looking over it--I think that restaurant might be open to the public just for a drink too, need to look it up
@@ -73,7 +74,7 @@ In [[Mexico City]], the things we enjoyed the most were:
 | Eating Our Way Across Mexico | JustinRoG | backdrop | One-dollar burgers, a supermarket bakery and a pastry shop worth two visits. |
 | Happy City | Charles Montgomery | subject | Mayor Ebrard copies Paris Plages, Bogotá's Ciclovía and rapid buses, and plans 186 miles of road space for cyclists. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=19.4326&mlon=-99.1332#map=11/19.4326/-99.1332) · [Google Maps](https://www.google.com/maps/search/?api=1&query=19.4326,-99.1332)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=19.4326\&mlon=-99.1332#map=11/19.4326/-99.1332) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=19.4326,-99.1332)
 
 ## Sub-places
 
@@ -102,15 +103,17 @@ In [[Mexico City]], the things we enjoyed the most were:
 - [[Zócalo]]
 
 ## Retiring Abroad – Could We Do It? — JustinRoG (2015)
+
 Source: [Original](https://rootofgood.com/retiring-abroad-could-we-do-it/) · [Readwise highlight](https://read.readwise.io/read/01m5g8v1r05jcqtxzeejfe3fcr)
 
-> Our current rental apartment of about 700 square feet in Mexico City costs $135,000 USD, similar to our 1,800 square foot house in Raleigh.
+> Our current rental apartment of about 700 square feet in Mexico City costs \$135,000 USD, similar to our 1,800 square foot house in Raleigh.
 
 - **Role:** subject
 - **In the article:** Part way through a seven-week trip, the family is based in a rented apartment in Mexico City. The author uses it to compare housing, transport, services and weather with home in Raleigh, North Carolina, while asking whether they could retire abroad.
 - **Why it matters:** It is the base the whole argument is built on; the mild highland climate he praises applies to the city and its surroundings.
 
 ## Eating Our Way Across Mexico — JustinRoG (2015)
+
 Source: [Original](http://rootofgood.com/amazing-food-mexico/) · [Readwise highlight](https://read.readwise.io/read/01m5gap62afkah4271n7pqqcfs)
 
 > The one buck burgers (17 pesos) in Mexico City came stacked with a slice of American cheese, a huge chunk of queso Oaxaca, a slice of ham
@@ -120,6 +123,7 @@ Source: [Original](http://rootofgood.com/amazing-food-mexico/) · [Readwise high
 - **Why it matters:** One of three cities in a post about eating well cheaply; the city itself is backdrop.
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84c87rmxpye9yg0keen56ss)
 
 > Mexico City has caught the happiness bug, too.

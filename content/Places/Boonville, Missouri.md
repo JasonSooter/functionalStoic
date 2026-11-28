@@ -1,19 +1,19 @@
 ---
 publish: true
 title: Boonville, Missouri
-created: 2026-11-25T23:13:20.064Z
-modified: 2026-11-25T23:13:20.064Z
-published: 2026-11-25T23:13:20.064Z
+created: 2026-11-25T23:13:20.000Z
+modified: 2026-11-25T23:13:20.000Z
+published: 2026-11-25T23:13:20.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Missouri]]"
 ---
 

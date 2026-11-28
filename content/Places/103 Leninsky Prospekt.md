@@ -1,11 +1,16 @@
 ---
 publish: true
-title: 103 Leninsky Prospekt
-created: 2026-11-15
-modified: 2026-11-18T02:23:48.021Z
-published: 2026-11-18T02:23:48.021Z
 aliases:
   - Leninsky Prospekt 103
+title: 103 Leninsky Prospekt
+created: 2026-11-15
+modified: 2026-11-18T02:23:48.000Z
+published: 2026-11-18T02:23:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/103 Leninsky Prospekt.svg
 books:
   - The Spy and the Traitor
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 55.6655
   - 37.5144
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Moscow]]"
 image: Attachments/Places/103 Leninsky Prospekt.svg
 ---
@@ -30,13 +31,15 @@ image: Attachments/Places/103 Leninsky Prospekt.svg
 KGB officers' tower block on Leninsky Prospekt in south-west [[Moscow]]. In Ben Macintyre's _The Spy and the Traitor_ it is Oleg Gordievsky's flat, where he finds the first sign that the KGB suspects him.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Spy and the Traitor | Ben Macintyre | turning point | KGB technicians bug the flat in May 1985; Gordievsky comes home to a locked third bolt he never used and knows they have been in. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6655&mlon=37.5144#map=16/55.6655/37.5144) · [Google Maps](https://www.google.com/maps/search/?api=1&query=55.6655,37.5144)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.6655\&mlon=37.5144#map=16/55.6655/37.5144) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=55.6655,37.5144)
 
 ## The Spy and the Traitor — Ben Macintyre (2018)
+
 Source: [Original](https://openlibrary.org/works/OL19749410W) · [Readwise highlight](https://read.readwise.io/read/01m7p6z9b1n3fcb2pxd5yzyg74)
 
 > It took less than a minute to spring the locks on the front door of the flat on the eighth floor of 103 Leninsky Prospekt, a Moscow tower block occupied by KGB officers and their families.

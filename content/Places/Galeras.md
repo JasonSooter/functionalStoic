@@ -2,8 +2,13 @@
 publish: true
 title: Galeras
 created: 2026-11-21
-modified: 2026-11-22T14:18:02.669Z
-published: 2026-11-22T14:18:02.669Z
+modified: 2026-11-22T14:18:03.000Z
+published: 2026-11-22T14:18:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Galeras.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 1.2211
   - -77.3592
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Colombia]]"
 image: Attachments/Places/Galeras.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Galeras.svg
 Active volcano near Pasto in southern [[Colombia]]. In _A Short History of Nearly Everything_ it is where a party of volcanologists was caught by an eruption in 1993.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | turning point | Stanley Williams's party descends into the crater; an eruption kills six scientists and three tourists. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=1.2211&mlon=-77.3592#map=16/1.2211/-77.3592) · [Google Maps](https://www.google.com/maps/search/?api=1&query=1.2211,-77.3592)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=1.2211\&mlon=-77.3592#map=16/1.2211/-77.3592) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=1.2211,-77.3592)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

@@ -2,8 +2,13 @@
 publish: true
 title: Palm Springs
 created: 2016-10-30
-modified: 2026-11-27T11:16:06.668Z
-published: 2026-11-27T11:16:06.668Z
+modified: 2026-11-27T11:16:07.000Z
+published: 2026-11-27T11:16:07.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Palm Springs.svg
 aliases: []
 books:
   - My Right to Die
@@ -18,10 +23,6 @@ image: Attachments/Places/Palm Springs.svg
 location:
   - 33.8303
   - -116.5453
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[California]]"
 ---
 
@@ -30,18 +31,21 @@ within: "[[California]]"
 Desert resort city in California's Coachella Valley. In "My Right to Die" the family drives there to say goodbye to a dying father; in _The Boy Who Harnessed the Wind_ its wind farm is where William Kamkwamba's story comes full circle.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | My Right to Die | Kevin Drum | turning point | The family drives to Palm Springs on January 30 to say goodbye to Harry, the author's father-in-law |
 | The Boy Who Harnessed the Wind | William Kamkwamba and Bryan Mealer | turning point | The wind farm outside town: six thousand turbines, more power than all of Malawi, and the book's last scene. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.8303&mlon=-116.5453#map=11/33.8303/-116.5453) · [Google Maps](https://www.google.com/maps/search/?api=1&query=33.8303,-116.5453)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=33.8303\&mlon=-116.5453#map=11/33.8303/-116.5453) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=33.8303,-116.5453)
 
 ## Sub-places
+
 - [[Ace Hotel Palm Springs]]
 - [[Murray Canyon]]
 
 ## My Right to Die — Kevin Drum (2016)
+
 Source: [Original](https://medium.com/mother-jones/my-right-to-die-634643b0b104) · [Readwise highlight](https://read.readwise.io/read/01m5jy9cpy6zxrz07aws2krjya)
 
 > A friend persuaded him to call both of them, and on January 30 we all drove out to Palm Springs to say our last goodbyes.
@@ -51,6 +55,7 @@ Source: [Original](https://medium.com/mother-jones/my-right-to-die-634643b0b104)
 - **Why it matters:** It is the place of the personal story that frames the essay, and where the consequences of California's then-ban on assisted suicide play out.
 
 ## The Boy Who Harnessed the Wind — William Kamkwamba and Bryan Mealer (2009)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/314792/the-boy-who-harnessed-the-wind-by-william-kamkwamba-and-bryan-mealer/9780593866894) · [Readwise highlight](https://read.readwise.io/read/01m8ebdnm41xh5nt44zq8vkqnc)
 
 > Except I wasn’t in Malawi—I was in Palm Springs, California. And in that empty space between me and the hills, there suddenly appeared miles of windmills, more than six thousand of them, shooting from the earth like a giant forest of mechanical trees.

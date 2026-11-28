@@ -2,8 +2,13 @@
 publish: true
 title: Tower of London
 created: 2026-11-21
-modified: 2026-11-22T02:23:59.530Z
-published: 2026-11-22T02:23:59.530Z
+modified: 2026-11-22T02:24:00.000Z
+published: 2026-11-22T02:24:00.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Tower of London.svg
 aliases: []
 books:
   - A Short History of Nearly Everything
@@ -16,10 +21,6 @@ icon: book
 location:
   - 51.5081
   - -0.0761
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Tower of London.svg
 ---
@@ -29,11 +30,12 @@ image: Attachments/Places/Tower of London.svg
 Medieval fortress on the Thames in [[London]]. In _A Short History of Nearly Everything_ it is the starting point of Richard Norwood's two-year march to York to measure a degree of the Earth.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | A Short History of Nearly Everything | Bill Bryson | journey waypoint | Norwood sets his back against the Tower and chains his way 208 miles north to York to measure a degree of meridian. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5081&mlon=-0.0761#map=16/51.5081/-0.0761) · [Google Maps](https://www.google.com/maps/search/?api=1&query=51.5081,-0.0761)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.5081\&mlon=-0.0761#map=16/51.5081/-0.0761) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=51.5081,-0.0761)
 
 ## A Short History of Nearly Everything — Bill Bryson (2003)
 

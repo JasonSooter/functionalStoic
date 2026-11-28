@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Sanctuary of Artemis Orthia
-created: 2026-11-21
-modified: 2026-11-25T11:16:48.651Z
-published: 2026-11-25T11:16:48.651Z
 aliases:
   - Temple of Artemis Orthia
   - The Runway
+title: Sanctuary of Artemis Orthia
+created: 2026-11-21
+modified: 2026-11-25T11:16:49.000Z
+published: 2026-11-25T11:16:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sanctuary of Artemis Orthia.svg
 books:
   - Gates of Fire
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 37.083
   - 22.435
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Sparta]]"
 image: Attachments/Places/Sanctuary of Artemis Orthia.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Sanctuary of Artemis Orthia.svg
 Sanctuary of Artemis on the bank of the Eurotas at [[Sparta]], known for the ritual flogging of Spartan youths. In _Gates of Fire_ it is the site of the beating in which the boy Tripod dies.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Gates of Fire | Steven Pressfield | turning point | Flogging ritual in the Runway; Tripod refuses to let go of the bar and is beaten to death. |
 
 ## Gates of Fire — Steven Pressfield (1998)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/133742/gates-of-fire-by-steven-pressfield/) · [Readwise highlight](https://read.readwise.io/read/01m896hy99ycjm161a047aszw6)
 
 > The beatings take place alongside the Temple of Artemis Orthia in a narrow alley called the Runway. The site is beneath plane trees, a shaded and quite pleasant space in less grisly circumstances.

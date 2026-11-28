@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Château de Ferney
-created: 2026-11-03
-modified: 2026-11-27T17:21:53.591Z
-published: 2026-11-27T17:21:53.591Z
 aliases:
   - Château de Voltaire
   - Voltaire's château
   - Ferney
+title: Château de Ferney
+created: 2026-11-03
+modified: 2026-11-27T17:21:54.000Z
+published: 2026-11-27T17:21:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Château de Ferney.svg
 books:
   - "[[Great Short Books]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 46.2574
   - 6.1036
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[France]]"
 image: Attachments/Places/Château de Ferney.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Château de Ferney.svg
 Voltaire's château at Ferney (now Ferney-Voltaire), in [[France]] just outside Geneva, where he lived from 1758 until shortly before his death. _Great Short Books_ names it as the place where Voltaire wrote _Candide_.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Great Short Books]] | Kenneth C. Davis | subject | The château near Geneva Voltaire acquired in 1758, where Davis says he wrote Candide. |
 
 ## Great Short Books — Kenneth C. Davis (2022)
+
 Source: [[Great Short Books]] · [Readwise highlight](https://read.readwise.io/read/01m8f01rf2wmv1j7jzt5sbhefr)
 
 > In 1758, he acquired a château near Geneva, where he would spend the rest of his life and where he wrote Candide, published in early 1759.

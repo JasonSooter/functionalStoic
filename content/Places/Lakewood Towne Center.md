@@ -1,29 +1,29 @@
 ---
 publish: true
-title: Lakewood Towne Center
-created: 2026-11-15
-modified: 2026-11-23T14:27:48.230Z
-published: 2026-11-23T14:27:48.230Z
 aliases:
   - Belmar (Lakewood)
   - Villa Italia
+title: Lakewood Towne Center
+created: 2026-11-15
+modified: 2026-11-23T14:27:48.000Z
+published: 2026-11-23T14:27:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lakewood Towne Center.svg
 books:
   - Happy City
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 39.7084,-105.0782
-geo_note: OSM names the site Belmar; en Wikipedia (Lakewood, Colorado) says Belmar
-  replaced the Villa Italia Mall, the mall the book describes
+geo_note: OSM names the site Belmar; en Wikipedia (Lakewood, Colorado) says Belmar replaced the Villa Italia Mall, the mall the book describes
 geo_source: OSM way 51435348
 icon: book
 location:
   - 39.7084
   - -105.0782
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Denver]]"
 image: Attachments/Places/Lakewood Towne Center.svg
 ---
@@ -33,13 +33,15 @@ image: Attachments/Places/Lakewood Towne Center.svg
 Town centre built on the site of the Villa Italia mall in Lakewood, southwest of [[Denver]], Colorado, USA. In _Happy City_ it is Charles Montgomery's example of a dying mall repaired into a real downtown.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Happy City | Charles Montgomery | subject | A 104-acre mall superblock cut into 23 walkable blocks around a town green; more than 1,500 people now live there. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.7084&mlon=-105.0782#map=16/39.7084/-105.0782) · [Google Maps](https://www.google.com/maps/search/?api=1&query=39.7084,-105.0782)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=39.7084\&mlon=-105.0782#map=16/39.7084/-105.0782) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=39.7084,-105.0782)
 
 ## Happy City — Charles Montgomery (2013)
+
 Source: [Original](https://openlibrary.org/works/OL21093281W) · [Readwise highlight](https://read.readwise.io/read/01m84c8gqzcjntfb7qj4k5tkcp)
 
 > One of the most striking retrofits is growing on the former site of a vast mall surrounded by parking on 104 acres in Lakewood, southwest of Denver.
