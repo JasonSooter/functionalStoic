@@ -2,8 +2,8 @@
 publish: true
 title: Finland
 created: 2024-01-04T20:21:47.000Z
-modified: 2026-11-28T02:12:28.142Z
-published: 2026-11-28T02:12:28.142Z
+modified: 2026-11-28T17:12:15.622Z
+published: 2026-11-28T17:12:15.622Z
 aliases:
   - Helsinki, Finland
   - Helsinki
@@ -245,10 +245,11 @@ Source: [Original](https://www.weirdunsocializedhomeschoolers.com/how-to-homesch
 - **Why it matters:** The piece holds up the Finnish school system as a model: minimal testing, teachers who stay with students for years, school starting at 7, cozy classrooms where kids warm up in socks, 15-minute outdoor recesses between lessons and hours outside even in winter.
 
 ## Of Boys and Men — Richard V. Reeves (2022)
+
 Source: [Original](https://www.brookings.edu/books/of-boys-and-men/) · [Readwise highlight](https://read.readwise.io/read/01m8fys27qa58h1s6whv7gswj4)
 
 > The bottom line is that Finland’s internationally acclaimed educational performance is entirely explained by the stunning performance of Finnish girls. (In fact, American boys do just as well as Finnish boys do on the PISA reading test.)
 
 - **Role:** subject
-- **In the book:** Chapter 1 opens its K-12 evidence with Finland, the high performer that reformers "flock to". Reeves uses PISA reading results to show a large gender gap behind the headline: 20% of Finnish girls score at the top reading levels against 9% of boys, while 20% of boys score at the bottom against 7% of girls.
+- **In the book:** Chapter 1 opens its K-12 evidence with Finland, the high performer that reformers "flock to". Reeves uses PISA reading results to show a large gender gap behind the headline: 20% of Finnish girls score at the top reading levels against 9% of boys, while 20% of boys score at the bottom against 7% of girls. Finland returns in chapter 10's case for more male teachers: a 40% quota for men on primary-teacher training courses coincided with better results for both boys and girls, and when a 1987 sex-discrimination law ended it in 1989, the share of men entering primary teaching halved. Reeves sets this against Finland's 2005 rule requiring 40% women on state-owned company boards: "surely something is awry here."
 - **Why it matters:** Finland is his sharpest example of a gap seen across the OECD: even the model school system is failing its boys. Set anywhere less admired, the point that the problem isn't just weak schools would lose its force.
