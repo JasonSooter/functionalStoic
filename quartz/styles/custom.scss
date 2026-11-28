@@ -240,9 +240,15 @@ li.section-li > .section > ul.tags {
 // the italic caption written on the line directly beneath it. With no blank line
 // between them, Markdown puts both in one paragraph — `<p><img><em>caption</em></p>`
 // — so centering that paragraph centers the caption with it. Every other note
-// keeps the theme's left-aligned images.
-article.photo-led p:has(> img) {
+// keeps the theme's left-aligned images. obsidian-flavored-markdown 2.x wraps an
+// `![[embed]]` in `span.image-embed` (`<p><span><img></span><em>…`), so each rule
+// matches the image or its wrapper.
+article.photo-led p:has(> img, > .image-embed) {
   text-align: center;
+
+  .image-embed {
+    display: block;
+  }
 
   // Sized by height, not width: landscape photos fill the column, portrait ones
   // stop at 75% of the viewport instead of running a full screen tall. An
@@ -258,7 +264,7 @@ article.photo-led p:has(> img) {
   // base.scss lifts `p > img + em` by 1rem to tuck it under an image's bottom
   // margin, but the theme zeroes that margin, so the caption rode up over the
   // photo. Undo the lift and space it normally.
-  img + em {
+  :is(img, .image-embed) + em {
     transform: none;
   }
 

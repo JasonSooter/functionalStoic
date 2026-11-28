@@ -51,6 +51,37 @@ configuration:
         tertiary: "#8fbcbb"
         highlight: rgba(136, 192, 208, 0.15)
         textHighlight: "#ebcb8b55"
+  # Built-in link crawling (was the crawl-links plugin, order 60).
+  links:
+    markdownLinkResolution: shortest
+    # Marks links to pages that aren't published with a `broken` class;
+    # custom.scss shows them as plain text instead of 404ing links.
+    disableBrokenWikilinks: true
+  # Without these Quartz falls back to its default fonts (Schibsted Grotesk /
+  # Source Sans Pro) and overrides the theme typography above.
+  fonts:
+    header:
+      name: Space Grotesk
+      weights:
+        - 400
+        - 500
+        - 600
+        - 700
+    body:
+      name: Space Grotesk
+      weights:
+        - 400
+        - 500
+        - 600
+        - 700
+    code: IBM Plex Mono
+  # Was the remove-draft plugin, disabled: pages marked `draft` still publish.
+  drafts:
+    publish: true
+  contentIndex:
+    enableSiteMap: true
+    # /index.xml comes from ./plugins/notes-feed instead, without tag or place pages.
+    enableRSS: false
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
@@ -79,18 +110,16 @@ plugins:
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
+      # 2.x wraps each block in Obsidian's `div.el-*` for Obsidian themes; this site
+      # has none, so keep the plain markup custom.scss was written against.
+      blockWrappers: false
+      # 2.x's legacy preset turns every single newline into <br> (Obsidian's default).
+      # The site has always rendered a single newline as a space, as hard-wrapped posts expect.
+      strictLineBreaks: true
     order: 30
-  - source: github:quartz-community/crawl-links
-    enabled: true
-    options:
-      markdownLinkResolution: shortest
-      # Marks links to pages that aren't published with a `broken` class;
-      # custom.scss shows them as plain text instead of 404ing links.
-      disableBrokenWikilinks: true
-    order: 60
-  # Links emoji-leading tags (#📚/…, #🗓️/…) that remark-obsidian's tokenizer drops,
-  # and undoes crawl-links' truncation of tag text. Ordered above both: its markdown
-  # pass must follow obsidian-flavored-markdown (30) and its html pass crawl-links (60).
+  # Repairs tag links after the built-in link crawling (configuration.links, order 60):
+  # points date tags with two equal segments (🗓️/2023/11/11) back at their own tag
+  # page, and keeps tag links out of the graph's edges. Must run after order 60.
   - source: ./plugins/emoji-tags
     enabled: true
     order: 61
@@ -128,30 +157,10 @@ plugins:
   - source: github:quartz-community/roam
     enabled: false
     order: 92
-  # Without options this plugin falls back to Quartz's default fonts (Schibsted
-  # Grotesk / Source Sans Pro) and overrides the theme typography above.
-  - source: github:quartz-community/fonts
-    enabled: true
-    options:
-      header:
-        name: Space Grotesk
-        weights: [400, 500, 600, 700]
-      body:
-        name: Space Grotesk
-        weights: [400, 500, 600, 700]
-      code: IBM Plex Mono
-  - source: github:quartz-community/remove-draft
-    enabled: false
   - source: github:quartz-community/explicit-publish
     enabled: true
   - source: github:quartz-community/alias-redirects
     enabled: true
-  - source: github:quartz-community/content-index
-    enabled: true
-    options:
-      enableSiteMap: true
-      # /index.xml comes from ./plugins/notes-feed instead, without tag or place pages.
-      enableRSS: false
   - source: github:quartz-community/favicon
     enabled: true
   - source: github:JasonSooter/quartz-og-image
@@ -315,8 +324,6 @@ plugins:
         - aliases
       excludedProperties: []
       hidePropertiesView: true
-      delimiters: ---
-      language: yaml
     order: 5
     layout:
       position: beforeBody
