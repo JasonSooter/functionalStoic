@@ -2,8 +2,8 @@
 publish: true
 title: St. Louis
 created: 2026-10-20T13:52:39.000Z
-modified: 2026-11-26T02:12:30.527Z
-published: 2026-11-26T02:12:30.527Z
+modified: 2026-11-28T14:15:08.211Z
+published: 2026-11-28T14:15:08.211Z
 aliases:
   - Saint Louis
 books:
@@ -37,6 +37,7 @@ City on the Mississippi in eastern Missouri. In _Stoner_ it is the home of Edith
 ## Sub-places
 
 - [[Delmar Boulevard]]
+- [[Ferguson, Missouri]]
 - [[Forest Park (St Louis)]]
 - [[Left Bank Books]]
 - [[Pruitt-Igoe]]
