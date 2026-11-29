@@ -2,8 +2,8 @@
 publish: true
 title: Kreuzberg
 created: 2026-11-08
-modified: 2026-11-29T11:13:38.131Z
-published: 2026-11-29T11:13:38.131Z
+modified: 2026-11-29T17:13:32.371Z
+published: 2026-11-29T17:13:32.371Z
 aliases:
   - Oberbaum Bridge
 books:
@@ -35,6 +35,9 @@ District of [[Berlin]] that lay against the Wall in the West. David Byrne rememb
 |---|---|---|---|
 | Bicycle Diaries | David Byrne | backdrop | "The Lower East Side of West Berlin": a decadent bohemia in full view of the East. |
 | [[Achtung Baby]] | Sara Zaske | setting | Across the Oberbaum Bridge to a midwife's back-building office and a calm hospital on the Spree. |
+
+## Sub-places
+- [[Deutsches Technikmuseum]]
 
 ## Bicycle Diaries — David Byrne (2009)
 Source: [Original](https://openlibrary.org/works/OL14993423W) · [Readwise highlight](https://read.readwise.io/read/01m7641t4f2p9dhm8xazb4g4f5)

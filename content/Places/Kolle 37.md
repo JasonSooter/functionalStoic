@@ -2,8 +2,8 @@
 publish: true
 title: Kolle 37
 created: 2026-11-26
-modified: 2026-11-29T14:13:24.667Z
-published: 2026-11-29T14:13:24.667Z
+modified: 2026-11-29T17:13:25.687Z
+published: 2026-11-29T17:13:25.687Z
 aliases:
   - Abenteuerlicher Bauspielplatz Kolle 37
 books:
@@ -22,7 +22,7 @@ tags:
   - places
   - place/literary
   - source/ai/claude
-within: "[[Berlin]]"
+within: "[[Prenzlauer Berg]]"
 ---
 
 # Kolle 37

@@ -2,8 +2,8 @@
 publish: true
 title: Berlin
 created: 2016-06-27
-modified: 2026-11-29T14:14:04.677Z
-published: 2026-11-29T14:14:04.677Z
+modified: 2026-11-29T17:13:22.999Z
+published: 2026-11-29T17:13:22.999Z
 aliases: []
 books:
   - "[[Four Thousand Weeks]]"
@@ -59,7 +59,6 @@ Capital of Germany; see also the [[Germany]] travel note. Hub for literary place
 - [[Karl-Marx-Allee]]
 - [[Karlshorst]]
 - [[Kinderbauernhof Pinke-Panke]]
-- [[Kolle 37]]
 - [[Köpenick]]
 - [[Kreuzberg]]
 - [[Memorial to the Murdered Jews of Europe]]
@@ -67,6 +66,7 @@ Capital of Germany; see also the [[Germany]] travel note. Hub for literary place
 - [[Neue Wache]]
 - [[Olympiastadion (Berlin)]]
 - [[Potsdamer Platz]]
+- [[Prenzlauer Berg]]
 - [[Prussian National Monument for the Liberation Wars]]
 - [[Regattastrecke Berlin-Grünau]]
 - [[Reich Chancellery]]
