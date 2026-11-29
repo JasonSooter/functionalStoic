@@ -2,8 +2,8 @@
 publish: true
 title: Middlebury College
 created: 2016-07-28
-modified: 2026-11-28T20:14:00.432Z
-published: 2026-11-28T20:14:00.432Z
+modified: 2026-11-29T02:12:41.850Z
+published: 2026-11-29T02:12:41.850Z
 aliases:
   - Middlebury College
   - Middlebury Language Schools
@@ -39,7 +39,7 @@ Liberal arts college in Middlebury, Vermont, home of the Middlebury Language Sch
 |---|---|---|---|
 | [[The Soul of an Octopus]] | Sy Montgomery | backdrop | Vermont college lab where students ran mazes with unruly octopuses |
 | Schools Are Failing To Develop Students With Moral Identities | Paul Barnwell | setting | The author recalls a freshman seminar at Middlebury where reading Kozol and wrestling with personal responsibility and injustice shaped… |
-| [[Fluent Forever]] | Gabriel Wyner | turning point | The Language Schools' immersion pledges where Wyner became fluent in German, then French, and found his "don't translate" key |
+| [[Fluent Forever]] | Gabriel Wyner | turning point | The immersion pledges where Wyner became fluent in German and French, and his model no-English immersion program |
 
 📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.0089&mlon=-73.1772#map=10/44.0089/-73.1772) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.0089,-73.1772)
 
@@ -68,6 +68,6 @@ Source: [[Fluent Forever]] · [[Bookshelf/Highlights & Notes/Books/Fluent Foreve
 > I went back to Middlebury College in Vermont and took German again. This time I reached fluency.
 
 - **Role:** turning point
-- **In the book:** In June 2004 Wyner, then an engineer who sang, signed a seven-week German-only pledge at an immersion program for opera singers in Vermont without speaking a word of German; five weeks in he decided to become an opera singer. He came back to Middlebury, took German again and reached fluency. Later, after cramming French with picture flash cards, he arrived at Middlebury, held his first-ever French conversation at the entrance interview, was bumped into the advanced class and was fluent by August.
-- **Why it matters:** The book's origin story happens here: the Language Schools' all-target-language beginner classes taught him his second key, "don't translate", and the French summer proved his method. Elsewhere the method would lose its proving ground, not its argument.
-- **Read so far:** about 16% (still reading).
+- **In the book:** In June 2004 Wyner was an engineer who sang. Without a word of German, he signed a seven-week German-only pledge at an immersion program for opera singers in Vermont, and five weeks in he decided to become an opera singer. He came back to Middlebury, took German again and reached fluency. Later he crammed French with picture flash cards. He held his first-ever French conversation at the Middlebury entrance interview, was moved up to the advanced class and was fluent by August. Ch. 7 holds Middlebury up as his favourite kind of immersion program. Forty to two hundred people at a secluded campus sign a no-English contract and speak only the target language for seven to eight weeks. The resources list calls these "the most intensive immersive language courses". The epilogue adds that CIA recruiters turn up every time he attends.
+- **Why it matters:** The book's origin story happens here. The Language Schools' beginner classes, taught entirely in the target language, gave him his second key, "don't translate", and the French summer proved his method. Middlebury is also his model of what immersion should be. Set anywhere else, the method would lose its proving ground, though the argument would stand.
+- **Read so far:** about 65% (still reading).
