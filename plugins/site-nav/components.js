@@ -9,6 +9,9 @@ const defaultOptions = {
   title: "functionalStoic",
   links: {},
   googleAnalyticsId: "",
+  // When set, analytics only loads on this exact hostname, so local serves, Vercel
+  // previews and headless screenshot runs don't count as visitors.
+  googleAnalyticsHost: "",
 }
 
 /** True when `slug` is the link target or a page inside it (`blog` matches `blog/x`). */
@@ -136,8 +139,9 @@ const explorerScrollScript = `
 // gtag with page views sent per SPA navigation. Quartz fires "nav" on first load
 // and after every client-side navigation, so the automatic page view is disabled
 // to avoid counting the first page twice.
-const analyticsScript = (id) => `
+const analyticsScript = (id, host) => `
 ;(() => {
+  if (${JSON.stringify(host)} && window.location.hostname !== ${JSON.stringify(host)}) return
   const s = document.createElement("script")
   s.async = true
   s.src = "https://www.googletagmanager.com/gtag/js?id=${id}"
@@ -220,6 +224,6 @@ export const SiteNav = (userOpts) => {
   Component.afterDOMLoaded =
     navScript +
     explorerScrollScript +
-    (opts.googleAnalyticsId ? analyticsScript(opts.googleAnalyticsId) : "")
+    (opts.googleAnalyticsId ? analyticsScript(opts.googleAnalyticsId, opts.googleAnalyticsHost) : "")
   return Component
 }

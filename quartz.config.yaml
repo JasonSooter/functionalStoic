@@ -354,6 +354,7 @@ plugins:
     options:
       title: "𝑓(S) functionalStoic"
       googleAnalyticsId: G-X6H4S6KLTW
+      googleAnalyticsHost: www.jasonsooter.com
       links:
         Blog: /blog
         Notes: /notes
