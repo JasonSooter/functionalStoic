@@ -2,8 +2,8 @@
 publish: true
 title: Berlin
 created: 2016-06-27
-modified: 2026-11-29T11:13:47.596Z
-published: 2026-11-29T11:13:47.596Z
+modified: 2026-11-29T14:14:04.677Z
+published: 2026-11-29T14:14:04.677Z
 aliases: []
 books:
   - "[[Four Thousand Weeks]]"
@@ -50,6 +50,7 @@ Capital of Germany; see also the [[Germany]] travel note. Hub for literary place
 - [[Berlin Tegel Airport]]
 - [[Berolina (Berlin)]]
 - [[Brandenburg Gate]]
+- [[Bucher Forst]]
 - [[Checkpoint Charlie]]
 - [[Friedrichshain]]
 - [[Geyer-Werke]]
@@ -57,6 +58,8 @@ Capital of Germany; see also the [[Germany]] travel note. Hub for literary place
 - [[Hotel Adlon]]
 - [[Karl-Marx-Allee]]
 - [[Karlshorst]]
+- [[Kinderbauernhof Pinke-Panke]]
+- [[Kolle 37]]
 - [[Köpenick]]
 - [[Kreuzberg]]
 - [[Memorial to the Murdered Jews of Europe]]
