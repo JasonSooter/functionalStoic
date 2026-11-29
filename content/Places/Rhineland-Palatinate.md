@@ -2,8 +2,8 @@
 publish: true
 title: Rhineland-Palatinate
 created: 2026-10-20T04:23:43.000Z
-modified: 2026-11-29T17:13:24.619Z
-published: 2026-11-29T17:13:24.619Z
+modified: 2026-11-29T20:15:11.257Z
+published: 2026-11-29T20:15:11.257Z
 aliases:
   - Rheinland-Pfalz
 books: []
@@ -25,6 +25,8 @@ State in south-western Germany; see the Travel note [[Germany]]. Hub for literar
 
 - [[Bacharach]]
 - [[Kolmeshöhe Cemetery]]
+- [[Loreley]]
 - [[Ludwigshafen]]
 - [[Mainz]]
+- [[Mäuseturm]]
 - [[Reichsburg Cochem]]

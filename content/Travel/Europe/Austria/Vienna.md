@@ -2,8 +2,8 @@
 publish: true
 title: Vienna
 created: 2026-07-17T16:15:04.606Z
-modified: 2026-11-29T11:14:04.517Z
-published: 2026-11-29T11:14:04.517Z
+modified: 2026-11-29T20:15:15.881Z
+published: 2026-11-29T20:15:15.881Z
 aliases:
   - Wien
   - Ringstrasse
@@ -281,6 +281,10 @@ Eva Kail's first big project, and the prototype for the housing rules Vienna now
 | Chess Story | Stefan Zweig | backdrop | Dr. B.'s discreet fourth-floor law office for the monasteries and the imperial family, until the SS arrest him in March 1938. |
 
 📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=48.2083&mlon=16.3725#map=12/48.2083/16.3725) · [Google Maps](https://www.google.com/maps/search/?api=1&query=48.2083,16.3725)
+
+## Sub-places
+
+- [[Hotel Metropole (Vienna)]]
 
 ## Sub-places
 

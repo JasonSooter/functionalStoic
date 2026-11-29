@@ -2,18 +2,18 @@
 publish: true
 title: Virginia
 created: 2026-10-20T13:48:07.000Z
-modified: 2026-11-21T02:18:25.000Z
-published: 2026-11-21T02:18:25.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
+modified: 2026-11-29T20:15:09.609Z
+published: 2026-11-29T20:15:09.609Z
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 ---
 
 # Virginia
@@ -24,6 +24,7 @@ US state on the Atlantic coast, bordering Washington, D.C. Hub for literary plac
 
 - [[Blue Ridge Parkway]]
 - [[CIA headquarters (Langley)]]
+- [[City Point]]
 - [[Hylton Memorial Chapel]]
 - [[Manassas]]
 - [[Mount Vernon]]
