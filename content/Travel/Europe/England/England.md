@@ -2,8 +2,8 @@
 publish: true
 title: England
 created: 2026-09-23T04:55:24.000Z
-modified: 2026-11-30T20:16:59.103Z
-published: 2026-11-30T20:16:59.103Z
+modified: 2026-11-30T23:17:13.137Z
+published: 2026-11-30T23:17:13.137Z
 aliases: []
 books:
   - How the West (and the Rest) Got Rich
@@ -113,8 +113,10 @@ _Added 2026-09-26 by Claude (`source/ai/claude`), from a Readwise task (your not
 - [[Kingston upon Hull]]
 - [[Kingston upon Thames]]
 - [[Kirkdale Cave]]
+- [[Lake District]]
 - [[Leicester]]
 - [[Liverpool and Manchester Railway]]
+- [[Lowther Castle]]
 - [[Lyme Regis]]
 - [[Manchester]]
 - [[Molesey Lock]]

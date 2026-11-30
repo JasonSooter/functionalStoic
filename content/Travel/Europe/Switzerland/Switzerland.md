@@ -2,8 +2,8 @@
 publish: true
 title: Switzerland
 created: 2026-09-25T13:23:43.000Z
-modified: 2026-11-30T17:17:21.931Z
-published: 2026-11-30T17:17:21.931Z
+modified: 2026-11-30T23:17:16.117Z
+published: 2026-11-30T23:17:16.117Z
 books:
   - Living in Switzerland ruined me for America and its lousy work culture
 categories:
@@ -79,6 +79,7 @@ Source: [Readwise highlight](https://readwise.io/open/868537791) · [[Bookshelf/
 - [[Grimsel]]
 - [[Jungfraujoch railway station]]
 - [[Kleine Scheidegg]]
+- [[Lake Geneva]]
 - [[Lake Zurich]]
 - [[Lauterbrunnen]]
 - [[Leibstadt Nuclear Power Plant]]

@@ -2,8 +2,8 @@
 publish: true
 title: Grasmere
 created: 2026-06-14
-modified: 2026-11-30T20:19:39.025Z
-published: 2026-11-30T20:19:39.025Z
+modified: 2026-11-30T23:16:41.848Z
+published: 2026-11-30T23:16:41.848Z
 aliases:
   - Grasmere (Cumbria)
 books:
@@ -33,6 +33,9 @@ Lakeside village in the Lake District, Cumbria, in north-west [[England]]. In _W
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | journey waypoint | The cottage the Wordsworths walk toward over the Pennines in midwinter 1799, the walk Solnit puts at the start of walking as a cultural act. |
+
+## Sub-places
+- [[Dove Cottage]]
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8q1hat3gjnc4mm2b67tjx0e)

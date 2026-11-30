@@ -2,8 +2,8 @@
 publish: true
 title: California
 created: 2024-10-05T01:35:23.962Z
-modified: 2026-11-30T17:17:15.385Z
-published: 2026-11-30T17:17:15.385Z
+modified: 2026-11-30T23:17:35.713Z
+published: 2026-11-30T23:17:35.713Z
 aliases: []
 books: []
 categories:
@@ -122,6 +122,7 @@ With [[Kolt Kane|Kolt]], Kelly, & Ellie
 - [[Marin County]]
 - [[Menlo Park]]
 - [[Mokelumne River]]
+- [[Mount Whitney]]
 - [[Mountain House, California]]
 - [[Mountain View]]
 - [[N Street Cohousing]]
