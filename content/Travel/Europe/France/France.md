@@ -2,8 +2,8 @@
 publish: true
 title: France
 created: 2024-10-05T01:12:38.489Z
-modified: 2026-11-30T17:17:19.998Z
-published: 2026-11-30T17:17:19.998Z
+modified: 2026-11-30T20:17:08.619Z
+published: 2026-11-30T20:17:08.619Z
 aliases:
   - Paris, France
   - Paris
@@ -100,6 +100,7 @@ Upon return, we watched a PBS Nova video that launched about the [building of th
 - [[Grand Est]]
 - [[Hall of Mirrors]]
 - [[La Chaise-Dieu]]
+- [[Labyrinth of Versailles]]
 - [[Latche]]
 - [[Le Suquet (Laguiole)|Le Suquet]]
 - [[Lyon]]
