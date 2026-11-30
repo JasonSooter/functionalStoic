@@ -2,8 +2,8 @@
 publish: true
 title: Idaho
 created: 2026-10-20T04:35:36.000Z
-modified: 2026-11-30T02:13:21.268Z
-published: 2026-11-30T02:13:21.268Z
+modified: 2026-11-30T05:15:25.198Z
+published: 2026-11-30T05:15:25.198Z
 aliases: []
 books: []
 categories:
@@ -24,6 +24,7 @@ US state in the Mountain West. Hub for literary places in the state.
 
 - [[Boulder City (Idaho)]]
 - [[Burley, Idaho]]
+- [[Goose Creek School]]
 - [[Henrys Lake]]
 - [[Sandpoint]]
 - [[Stanley, Idaho]]
