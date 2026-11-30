@@ -2,8 +2,8 @@
 publish: true
 title: Vienna
 created: 2026-07-17T16:15:04.606Z
-modified: 2026-11-29T20:15:15.881Z
-published: 2026-11-29T20:15:15.881Z
+modified: 2026-11-30T11:11:13.725Z
+published: 2026-11-30T11:11:13.725Z
 aliases:
   - Wien
   - Ringstrasse
@@ -318,6 +318,7 @@ Source: [[Die Stadt Der Viertelstunde]] · [Original](https://www.bbsr.bund.de/B
 - **Why it matters:** With Paris and Utrecht it is one of the three example cities the report sets against the more hesitant German practice.
 
 ## Chess Story — Stefan Zweig (1942)
+
 Source: [Original](https://www.nyrb.com/products/chess-story) · [Readwise highlight](https://read.readwise.io/read/01m8kg3k9nh8k1z90fy6ghzrrg)
 
 > I was arrested by the SS on the very evening that Schuschnigg announced his abdication, one day before Hitler marched into Vienna.
@@ -325,4 +326,3 @@ Source: [Original](https://www.nyrb.com/products/chess-story) · [Readwise highl
 - **Role:** backdrop
 - **In the book:** On the liner to Buenos Aires, Dr. B. begins his story: his Vienna firm, with no sign on the door, managed estates for the monasteries and the imperial family's finances, and secret couriers left the family's mail "at our modest office on the fourth floor". A clerk turns out to be a Nazi informer; when Schuschnigg's farewell broadcast comes, Dr. B. burns the most dangerous papers, sends the rest to his uncle in a laundry basket, and is arrested that evening.
 - **Why it matters:** The Anschluss in Vienna is what turns a quiet lawyer into the prisoner whose chess mastery drives the novella; the office has no street or district in the text, so it sits on the city note. ⚠️
-- **Read so far:** about 51% (still reading).
