@@ -2,8 +2,8 @@
 publish: true
 title: Bavaria
 created: 2026-10-20T01:36:23.000Z
-modified: 2026-11-29T20:15:07.313Z
-published: 2026-11-29T20:15:07.313Z
+modified: 2026-12-01T08:14:07.090Z
+published: 2026-12-01T08:14:07.090Z
 aliases:
   - Bayern
 books: []
@@ -39,4 +39,5 @@ Germany's south-eastern state; see the Travel note [[Germany]]. Hub for literary
 - [[Schloss Stein]]
 - [[Solnhofen]]
 - [[Walhalla]]
+- [[Wunsiedel]]
 - [[Würzburg]]

@@ -2,8 +2,8 @@
 publish: true
 title: Berlin
 created: 2016-06-27
-modified: 2026-11-29T17:13:22.999Z
-published: 2026-11-29T17:13:22.999Z
+modified: 2026-12-01T08:14:01.250Z
+published: 2026-12-01T08:14:01.250Z
 aliases: []
 books:
   - "[[Four Thousand Weeks]]"
@@ -51,6 +51,7 @@ Capital of Germany; see also the [[Germany]] travel note. Hub for literary place
 - [[Berolina (Berlin)]]
 - [[Brandenburg Gate]]
 - [[Bucher Forst]]
+- [[Charlottenburg]]
 - [[Checkpoint Charlie]]
 - [[Friedrichshain]]
 - [[Geyer-Werke]]
