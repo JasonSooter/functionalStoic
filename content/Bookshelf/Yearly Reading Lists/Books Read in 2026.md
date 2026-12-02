@@ -2,8 +2,8 @@
 publish: true
 title: Books Read in 2026
 created: 2026-08-08T20:53:51.097Z
-modified: 2026-12-01T04:24:23.061Z
-published: 2026-12-01T04:24:23.061Z
+modified: 2026-12-02T04:22:14.876Z
+published: 2026-12-02T04:22:14.876Z
 date created: 2025-11-30T18:32:03+01:00
 date modified: 2026-11-11T21:48:25+01:00
 aliases:
@@ -23,12 +23,12 @@ Read 40 Books in 2026
 
 #🗓️/2026/11/30 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). One Superlist task per day in the _Books_ list, label `reading`.
 
-**Status (#🗓️/2026/12/01):** 29/40 · reading budget 10,932 words/day (~48 min) · ✅ on track vs the Nov 30 plan. Re-planned every morning from Reader actuals.
+**Status (#🗓️/2026/12/02):** 29/40 · reading budget 10,919 words/day (~47 min) · ✅ on track vs the Nov 30 plan (German Men a point ahead). Re-planned every morning from Reader actuals.
 
 **Rules:** finish before starting; when a new book is needed, take the shortest good one (the [[Great Short Books]] / [[Chess Story]] lane). Three tracks a day: ~35–60 min reading, ~30 min listening (walks, chores), ~13 min family read-aloud. Reading percentages are Reader progress; audio percentages are StoryGraph.
 
-**Reading track** (218,632 words left, spread evenly to Dec 20):
-1. German Men Sit Down to Pee — 44%, ~16k words left → done Dec 2
+**Reading track** (207,462 words left, spread evenly to Dec 20):
+1. German Men Sit Down to Pee — 82%, ~5k words left → done Dec 2
 2. [[Nathaniel's Nutmeg]] — 70%, ~34k words left → done Dec 5
 3. [[The Pleasures of Reading in an Age of Distraction]] — 34%, ~42k words left → done Dec 9
 4. Non-Things — Byung-Chul Han, 0%, ~29k words → done Dec 12 (see [[Byung-Chul Han]])
@@ -38,10 +38,10 @@ Read 40 Books in 2026
 8. Outside Lies Magic — 0%, ~38k words, paused since 2023, walking/noticing cluster → done Dec 20
 
 **Listening track:**
-1. Fluent Forever — 72% (on schedule), ~27 min/day → done Dec 5. (The Reader ebook is for reference only.)
+1. Fluent Forever — 77% (on schedule), ~27 min/day → done Dec 5. (The Reader ebook is for reference only.)
 2. Evil Under the Sun — started Oct 16 → ~30 min/day from Dec 6 → done Dec 20. Daily targets assume a start from 0%, so treat them as minimums
 
-**Family read-aloud:** [[My Family and Other Animals]] — 67% → ~1.5%/night → done Dec 22 = **#40**
+**Family read-aloud:** [[My Family and Other Animals]] — 69% → ~1.5%/night (~12 min) → done Dec 22 = **#40**
 
 Dec 23 is not needed yet (catch-up only), Dec 24–26 off, and Dec 27–31 stay buffer. Stretch goal #41 is another audiobook already in progress: How They Get You (Kohler) or In Patagonia (Chatwin).
 
@@ -52,25 +52,25 @@ Dec 23 is not needed yet (catch-up only), Dec 24–26 off, and Dec 27–31 stay 
 | Day | Target (end-of-day %) | Count | Superlist |
 |---|---|---|---|
 | Mon Nov 30 | German Men 26→**43%** (actual 44%); 🎧 Fluent Forever 66→**69%**; My Family (read-aloud) 66→**67%** (actual 67%) | 29 | [task](https://app.superlist.com/tasks/ea96e0bf-145a-4e03-b3f9-2d98e91b4e4c) |
-| Tue Dec 1 | German Men 44→**81%**; 🎧 Fluent Forever 72→**77%**; My Family (read-aloud) 67→**69%** | 29 | [task](https://app.superlist.com/tasks/8d2c9bc9-1e13-489e-b528-5beece83b5aa) |
-| Wed Dec 2 | German Men 81→**100%** ✅; [[Nathaniel's Nutmeg]] 70→**75%**; 🎧 Fluent Forever 77→**83%**; My Family (read-aloud) 69→**70%** | 30 | [task](https://app.superlist.com/tasks/4fdac3d5-3a3c-4d39-99fe-708f3e20adbb) |
-| Thu Dec 3 | [[Nathaniel's Nutmeg]] 75→**85%**; 🎧 Fluent Forever 83→**89%**; My Family (read-aloud) 70→**72%** | 30 | [task](https://app.superlist.com/tasks/e47fded8-3155-4949-8947-b2d7ffa9caf0) |
-| Fri Dec 4 | [[Nathaniel's Nutmeg]] 85→**94%**; 🎧 Fluent Forever 89→**94%**; My Family (read-aloud) 72→**73%** | 30 | [task](https://app.superlist.com/tasks/1748d632-2608-4a7d-9bdc-d95e3c2b1b1f) |
-| Sat Dec 5 | [[Nathaniel's Nutmeg]] 94→**100%** ✅; [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 34→**40%**; 🎧 Fluent Forever 94→**100%** ✅; My Family (read-aloud) 73→**75%** | 32 | [task](https://app.superlist.com/tasks/e9aac852-3572-4f26-9b24-7281085b19c0) |
-| Sun Dec 6 | [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 40→**57%**; 🎧 Evil Under the Sun →**7%**; My Family (read-aloud) 75→**76%** | 32 | [task](https://app.superlist.com/tasks/09c24e6e-ae1b-44f9-b2d9-10e67021a920) |
-| Mon Dec 7 | [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 57→**75%**; 🎧 Evil Under the Sun →**13%**; My Family (read-aloud) 76→**78%** | 32 | [task](https://app.superlist.com/tasks/b21dae8f-aa13-44fa-bfb0-91967fb62c69) |
+| Tue Dec 1 | German Men 44→**81%** (actual 82%); 🎧 Fluent Forever 72→**77%**; My Family (read-aloud) 67→**69%** (actual 69%) | 29 | [task](https://app.superlist.com/tasks/8d2c9bc9-1e13-489e-b528-5beece83b5aa) |
+| Wed Dec 2 | German Men 82→**100%** ✅; [[Nathaniel's Nutmeg]] 70→**75%**; 🎧 Fluent Forever 77→**83%**; My Family (read-aloud) 69→**71%** | 30 | [task](https://app.superlist.com/tasks/4fdac3d5-3a3c-4d39-99fe-708f3e20adbb) |
+| Thu Dec 3 | [[Nathaniel's Nutmeg]] 75→**85%**; 🎧 Fluent Forever 83→**89%**; My Family (read-aloud) 71→**72%** | 30 | [task](https://app.superlist.com/tasks/e47fded8-3155-4949-8947-b2d7ffa9caf0) |
+| Fri Dec 4 | [[Nathaniel's Nutmeg]] 85→**94%**; 🎧 Fluent Forever 89→**94%**; My Family (read-aloud) 72→**74%** | 30 | [task](https://app.superlist.com/tasks/1748d632-2608-4a7d-9bdc-d95e3c2b1b1f) |
+| Sat Dec 5 | [[Nathaniel's Nutmeg]] 94→**100%** ✅; [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 34→**40%**; 🎧 Fluent Forever 94→**100%** ✅; My Family (read-aloud) 74→**75%** | 32 | [task](https://app.superlist.com/tasks/e9aac852-3572-4f26-9b24-7281085b19c0) |
+| Sun Dec 6 | [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 40→**58%**; 🎧 Evil Under the Sun →**7%**; My Family (read-aloud) 75→**76%** | 32 | [task](https://app.superlist.com/tasks/09c24e6e-ae1b-44f9-b2d9-10e67021a920) |
+| Mon Dec 7 | [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 58→**75%**; 🎧 Evil Under the Sun →**13%**; My Family (read-aloud) 76→**78%** | 32 | [task](https://app.superlist.com/tasks/b21dae8f-aa13-44fa-bfb0-91967fb62c69) |
 | Tue Dec 8 | [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 75→**92%**; 🎧 Evil Under the Sun →**20%**; My Family (read-aloud) 78→**79%** | 32 | [task](https://app.superlist.com/tasks/00cb0e43-4918-4c13-bc6b-44f5ca8c0e69) |
 | Wed Dec 9 | [[The Pleasures of Reading in an Age of Distraction\|Pleasures of Reading]] 92→**100%** ✅; Non-Things 0→**20%**; 🎧 Evil Under the Sun →**27%**; My Family (read-aloud) 79→**81%** | 33 | [task](https://app.superlist.com/tasks/0756238a-c7e8-4187-87c3-5ac604c07e8d) |
 | Thu Dec 10 | Non-Things 20→**58%**; 🎧 Evil Under the Sun →**33%**; My Family (read-aloud) 81→**82%** | 33 | [task](https://app.superlist.com/tasks/0ca971ac-6e7f-48be-9c3e-461bf269916e) |
 | Fri Dec 11 | Non-Things 58→**96%**; 🎧 Evil Under the Sun →**40%**; My Family (read-aloud) 82→**84%** | 33 | [task](https://app.superlist.com/tasks/a944fda2-e3a5-4004-8fe7-b7da0769ab2a) |
 | Sat Dec 12 | Non-Things 96→**100%** ✅; How to Be German 0→**45%**; 🎧 Evil Under the Sun →**47%**; My Family (read-aloud) 84→**85%** | 34 | [task](https://app.superlist.com/tasks/d4d6ae84-6462-41a5-879a-f6429bb220a0) |
-| Sun Dec 13 | How to Be German 45→**95%**; 🎧 Evil Under the Sun →**53%**; My Family (read-aloud) 85→**87%** | 34 | [task](https://app.superlist.com/tasks/19ab279a-be2b-4649-818e-bcd91e10612a) |
-| Mon Dec 14 | How to Be German 95→**100%** ✅; Hour of the Star 0→**50%**; 🎧 Evil Under the Sun →**60%**; My Family (read-aloud) 87→**88%** | 35 | [task](https://app.superlist.com/tasks/1e698163-a3a9-4b08-83d2-8af6678fabc6) |
+| Sun Dec 13 | How to Be German 45→**96%**; 🎧 Evil Under the Sun →**53%**; My Family (read-aloud) 85→**87%** | 34 | [task](https://app.superlist.com/tasks/19ab279a-be2b-4649-818e-bcd91e10612a) |
+| Mon Dec 14 | How to Be German 96→**100%** ✅; Hour of the Star 0→**50%**; 🎧 Evil Under the Sun →**60%**; My Family (read-aloud) 87→**88%** | 35 | [task](https://app.superlist.com/tasks/1e698163-a3a9-4b08-83d2-8af6678fabc6) |
 | Tue Dec 15 | Hour of the Star 50→**100%** ✅; Elements of Style 0→**5%**; 🎧 Evil Under the Sun →**67%**; My Family (read-aloud) 88→**90%** | 36 | [task](https://app.superlist.com/tasks/346b6760-5564-4e4b-9c9e-9fab90c330d5) |
-| Wed Dec 16 | Elements of Style 5→**67%**; 🎧 Evil Under the Sun →**73%**; My Family (read-aloud) 90→**91%** | 36 | [task](https://app.superlist.com/tasks/81ed843d-a80f-42cc-9e39-bed2370e67ea) |
-| Thu Dec 17 | Elements of Style 67→**100%** ✅; Outside Lies Magic 0→**14%**; 🎧 Evil Under the Sun →**80%**; My Family (read-aloud) 91→**93%** | 37 | [task](https://app.superlist.com/tasks/499ce148-fbfb-420b-83db-d474930f2381) |
-| Fri Dec 18 | Outside Lies Magic 14→**42%**; 🎧 Evil Under the Sun →**87%**; My Family (read-aloud) 93→**94%** | 37 | [task](https://app.superlist.com/tasks/6b9fe443-41f3-4472-9231-def89c8aa0d9) |
-| Sat Dec 19 | Outside Lies Magic 42→**71%**; 🎧 Evil Under the Sun →**93%**; My Family (read-aloud) 94→**96%** | 37 | [task](https://app.superlist.com/tasks/d9c87bef-7fbd-4536-a229-e4e4bddff903) |
+| Wed Dec 16 | Elements of Style 5→**68%**; 🎧 Evil Under the Sun →**73%**; My Family (read-aloud) 90→**91%** | 36 | [task](https://app.superlist.com/tasks/81ed843d-a80f-42cc-9e39-bed2370e67ea) |
+| Thu Dec 17 | Elements of Style 68→**100%** ✅; Outside Lies Magic 0→**14%**; 🎧 Evil Under the Sun →**80%**; My Family (read-aloud) 91→**93%** | 37 | [task](https://app.superlist.com/tasks/499ce148-fbfb-420b-83db-d474930f2381) |
+| Fri Dec 18 | Outside Lies Magic 14→**43%**; 🎧 Evil Under the Sun →**87%**; My Family (read-aloud) 93→**94%** | 37 | [task](https://app.superlist.com/tasks/6b9fe443-41f3-4472-9231-def89c8aa0d9) |
+| Sat Dec 19 | Outside Lies Magic 43→**71%**; 🎧 Evil Under the Sun →**93%**; My Family (read-aloud) 94→**96%** | 37 | [task](https://app.superlist.com/tasks/d9c87bef-7fbd-4536-a229-e4e4bddff903) |
 | Sun Dec 20 | Outside Lies Magic 71→**100%** ✅; 🎧 Evil Under the Sun →**100%** ✅; My Family (read-aloud) 96→**97%** | 39 | [task](https://app.superlist.com/tasks/2c156508-a6d0-425c-9cb5-6d29ecac5476) |
 | Mon Dec 21 | My Family (read-aloud) 97→**99%** | 39 | [task](https://app.superlist.com/tasks/933a34d6-a9e5-49b4-86e2-47579cb9141a) |
 | Tue Dec 22 | My Family (read-aloud) 99→**100%** ✅ | 40 | [task](https://app.superlist.com/tasks/edf86792-e837-488e-9dee-8deed44ac2ce) |
@@ -87,6 +87,7 @@ Dec 23 is not needed yet (catch-up only), Dec 24–26 off, and Dec 27–31 stay 
 #### Progress log
 
 - #🗓️/2026/12/01 29/40 · German Men 44% · Nutmeg 70% · Pleasures 34% · My Family 67% · on track · first daily re-plan: reading now spread evenly (~48 min/day), so books end mid-day; German Men finishes Dec 2 (not Dec 1), Pleasures Dec 9, Non-Things Dec 12, Hour of the Star needed by Dec 14
+- #🗓️/2026/12/02 29/40 · German Men 82% · Nutmeg 70% · Pleasures 34% · My Family 69% · on track · Dec 1 hit (German Men 82% vs 81%); budget eases to ~47 min/day; finish dates unchanged, only ±1% rounding shifts in daily targets
 
 ## Resources
 
@@ -142,7 +143,7 @@ Dec 23 is not needed yet (catch-up only), Dec 24–26 off, and Dec 27–31 stay 
 
 ### Sprint queue (December)
 
-Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/01).
+Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/02).
 
 1. Non-Things: Upheaval in the Lifeworld by Byung-Chul Han #📚/status/to-read #media-type/ebook #priority/1 — Dec 9–12
 	- ~29k words. See [[Byung-Chul Han]]

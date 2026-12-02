@@ -2,8 +2,8 @@
 publish: true
 title: Mustafa's Gemüse Kebap
 created: 2026-12-01
-modified: 2026-12-01T08:16:03.390Z
-published: 2026-12-01T08:16:03.390Z
+modified: 2026-12-02T08:16:22.050Z
+published: 2026-12-02T08:16:22.050Z
 aliases:
   - Mustafa's Gemüse Kebab
   - Mehringdamm
@@ -37,6 +37,7 @@ Döner stall on Mehringdamm in Berlin-[[Kreuzberg]], known for its roasted-veget
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | backdrop | Berlin's best-known vegetable döner, worth queuing up to an hour for. |
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)
+
 Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] · [Original](https://www.goodreads.com/book/show/30556935) · [Readwise highlight](https://read.readwise.io/read/01m8ram22gz3mr9b8vh1g254ww)
 
 > Mustafa’s Gemüse Kebab on the capital’s Mehringdamm is one of the most popular places to try this, but be prepared to queue for up to an hour.
@@ -44,4 +45,3 @@ Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] ·
 - **Role:** backdrop
 - **In the book:** "Eat Döner kebabs (even sober)" credits Berlin as the döner's home, where Kadir Nurman set up a stall in the 1970s, and tours a few kebab spots, among them a Kreuzberg shop the authors say John F. Kennedy visited. It ends with the Döner Gemüse Kebab, topped with roasted vegetables, and Mustafa's on Mehringdamm as the place to try it.
 - **Why it matters:** A minor, guidebook-style mention, but it is the one specific, still-famous stall the section points readers to, anchoring the döner as Berlin street food.
-- **Read so far:** about 82% (still reading).

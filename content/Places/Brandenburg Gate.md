@@ -2,8 +2,8 @@
 publish: true
 title: Brandenburg Gate
 created: 2025-03-24
-modified: 2026-11-30T23:16:35.132Z
-published: 2026-11-30T23:16:35.132Z
+modified: 2026-12-02T08:16:17.934Z
+published: 2026-12-02T08:16:17.934Z
 aliases: []
 books:
   - "[[Uncommon Type]]"
@@ -70,6 +70,7 @@ Source: [Original](https://blog.vag-freiburg.de/so-verschlug-es-unsere-fahrer-un
 - **Why it matters:** The Gate is the article's signature image: a Freiburg city bus passing through Berlin's landmark is what made the trip unforgettable for the drivers.
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)
+
 Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] · [Original](https://www.goodreads.com/book/show/30556935) · [Readwise highlight](https://read.readwise.io/read/01m8qbnk5kegbkdkqt370h8t9a)
 
 > on New Year’s Eve 1989, David Hasselhoff took to the stage at Berlin’s iconic Brandenburg Gate and performed the song, “I’ve Been Looking for Freedom”. This particular New Year’s Eve was a big event in Germany as the Berlin Wall had come down just over a month before.
@@ -77,4 +78,3 @@ Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] ·
 - **Role:** setting
 - **In the book:** In "Don't Mention David Hasselhoff", the authors explain the myth that Germans love Hasselhoff: on New Year's Eve 1989, weeks after the Wall fell, he sang "I've Been Looking for Freedom" at the Gate to an elated crowd. A video clip of the night reached SNL's Weekend Update, and from there the joke that Germans adore him, and that his song ended the Cold War, spread abroad.
 - **Why it matters:** The Gate is only the stage for one anecdote, but it ties the joke to the reunification moment; set anywhere else, the story would lose its "freedom" punchline.
-- **Read so far:** about 43% (still reading).

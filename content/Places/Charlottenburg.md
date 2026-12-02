@@ -2,8 +2,8 @@
 publish: true
 title: Charlottenburg
 created: 2026-12-01
-modified: 2026-12-01T08:16:03.366Z
-published: 2026-12-01T08:16:03.366Z
+modified: 2026-12-02T08:16:01.925Z
+published: 2026-12-02T08:16:01.925Z
 aliases: []
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
@@ -34,6 +34,7 @@ Locality in western [[Berlin]]. In _German Men Sit Down to Pee_ it is where Hert
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | setting | Herta Heuwer's 1949 snack stand, where Currywurst fed the workers rebuilding the ruined city. |
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)
+
 Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] · [Original](https://www.goodreads.com/book/show/30556935) · [Readwise highlight](https://read.readwise.io/read/01m8ram0garv6ee0av011c8ayy)
 
 > Heuwer started selling the sausages from a small snack stand in the Charlottenburg district, and they quickly became a huge hit with the construction workers who were rebuilding the ruined city.
@@ -41,4 +42,3 @@ Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] ·
 - **Role:** setting
 - **In the book:** In "Know your sausages", the authors tell the Currywurst origin story: in 1949 Herta Heuwer borrowed ketchup and curry powder from British soldiers, mixed them, and sold the result from a Charlottenburg stand that at its peak sold around ten thousand portions a week. They add that East Berliners take it without skin and West Berliners with, and that Berlin eats tens of millions a year.
 - **Why it matters:** The stand ties Berlin's signature snack to the postwar rebuilding; the dish's working-class, make-do origin depends on this time and place.
-- **Read so far:** about 82% (still reading).

@@ -2,8 +2,8 @@
 publish: true
 title: Wunsiedel
 created: 2026-12-01
-modified: 2026-12-01T08:16:03.298Z
-published: 2026-12-01T08:16:03.298Z
+modified: 2026-12-02T08:16:06.277Z
+published: 2026-12-02T08:16:06.277Z
 aliases: []
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
@@ -34,6 +34,7 @@ Small town in Upper Franconia, [[Bavaria]], once the burial place of Rudolf Heß
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | subject | A Neo-Nazi pilgrimage town turns the 2014 march into an involuntary charity walk for EXIT Deutschland. |
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)
+
 Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] · [Original](https://www.goodreads.com/book/show/30556935) · [Readwise highlight](https://read.readwise.io/read/01m8rakscc5ssy9gvc60kv2n0m)
 
 > Neo-Nazis feel about Wunsiedel the way Catholics feel about Lourdes and Muslims feel about Mecca, and in an attempt to prevent Wunsiedel from becoming any more of a far right travel destination, the Center for Democratic Culture came up with a cunning plan.
@@ -41,4 +42,3 @@ Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] ·
 - **Role:** subject
 - **In the book:** In "Harbour conflicted feelings of national pride", the authors tell how Neo-Nazis announced their annual 2014 march through Wunsiedel, Rudolf Heß's final resting place. The Center for Democratic Culture and sponsors pledged €10 to EXIT Deutschland for every metre the marchers walked, with pink banners cheering them on. Earlier, in 2011, when the 20-year lease on Heß's grave was up, the town and family had him dug up and buried at sea, yet the marchers kept coming.
 - **Why it matters:** Wunsiedel is the book's concrete case of Germany's uneasy relationship with its past and of the inventive, slightly bureaucratic ways towns push back against the far right; without a real town the episode would lose its point.
-- **Read so far:** about 82% (still reading).

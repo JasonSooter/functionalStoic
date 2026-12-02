@@ -2,8 +2,8 @@
 publish: true
 title: Mallorca
 created: 2026-10-20T01:30:03.000Z
-modified: 2026-12-01T08:16:03.410Z
-published: 2026-12-01T08:16:03.410Z
+modified: 2026-12-02T08:15:58.313Z
+published: 2026-12-02T08:15:58.313Z
 aliases:
   - Majorca
   - Malle
@@ -38,6 +38,7 @@ Largest of the Balearic Islands, Spain (see the Travel note [[Spain]]). In _Germ
 - [[Puig de Randa]]
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)
+
 Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] · [Original](https://www.goodreads.com/book/show/30556935) · [Readwise highlight](https://read.readwise.io/read/01m8rakv3ja3rkzzshpfpmr0rg)
 
 > Mallorca (often referred to as Malle in Germany) is so popular with the Germans that it's often referred to as the 17th federal state of Germany.
@@ -45,4 +46,3 @@ Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] ·
 - **Role:** subject
 - **In the book:** "Go to Malle every summer" explains why millions of Germans go to Mallorca each year: free beaches, palm trees and sun, but also an island that stays "fairly German", with German-speaking hotel staff, German music, German food, brown bread and beer in a Stein. It is a place for partying, eating, sunbathing and napping, with its own song, "Malle ist nur einmal im Jahr".
 - **Why it matters:** Malle is the book's picture of how Germans holiday: abroad, but on familiar terms; any other sun destination would lack the "17th state" joke that carries the section.
-- **Read so far:** about 82% (still reading).
