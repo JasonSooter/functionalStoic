@@ -10,10 +10,12 @@
 // and JetBrains Mono at the two weights the SVGs use, plus DejaVu Sans as the
 // fallback for other scripts (see fonts/README.md).
 //
-// A PNG already at that path (committed, or from the vault) is left alone.
-// Renders are cached in node_modules/.cache/place-previews by a hash of the
-// SVG and everything else that changes the output, so after the first build
-// only new or changed heroes are rendered.
+// A PNG already at that path that this script didn't write (committed, or
+// from the vault) is left alone; one it wrote is re-rendered when its SVG
+// changes. Renders are cached in node_modules/.cache/place-previews by a hash
+// of the SVG, the fonts and the renderer, so after the first build only new or
+// changed heroes are rendered. More than MAX_FAILURES failed renders fail the
+// build; fewer only warn.
 //
 // Usage: node scripts/render-place-previews.mjs <content dir>
 
@@ -31,6 +33,8 @@ const IMAGE_KEYS = ["image", "cover", "banner", "socialImage"]
 // Renders per worker before it exits (see the memory note in main()).
 const BATCH_SIZE = 100
 const MAX_WORKERS = 4
+// More failed renders than this fails the build (see the end of main()).
+const MAX_FAILURES = 10
 const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const FONT_DIR = path.join(SITE, "fonts")
 const CACHE_DIR = path.join(SITE, "node_modules", ".cache", "place-previews")
@@ -169,21 +173,36 @@ async function main(contentDir) {
     fs.readFileSync(path.join(SITE, "node_modules", "@resvg", "resvg-js", "package.json"), "utf8"),
   ).version
   const fonts = fontFiles()
-  const salt = [
-    RENDER_VERSION,
-    resvgVersion,
-    WIDTH,
-    ...fonts.map((font) => `${path.basename(font)}:${fs.statSync(font).size}`),
-  ].join("|")
+  const salt = createHash("sha256").update(`${RENDER_VERSION}|${resvgVersion}|${WIDTH}`)
+  for (const font of fonts) salt.update(path.basename(font)).update(fs.readFileSync(font))
+  const saltDigest = salt.digest("hex")
   fs.mkdirSync(CACHE_DIR, { recursive: true })
+
+  // PNGs this script wrote, by absolute path: { key, sha } of the render. A PNG
+  // beside a hero is left alone when it isn't one of ours (committed, or from
+  // the vault), and re-rendered when it is ours but its SVG has changed.
+  const manifestPath = path.join(CACHE_DIR, "written.json")
+  const readJson = (file) => {
+    try {
+      return JSON.parse(fs.readFileSync(file, "utf8"))
+    } catch {
+      return {}
+    }
+  }
+  const manifest = readJson(manifestPath)
+  const sha = (file) => createHash("sha256").update(fs.readFileSync(file)).digest("hex")
 
   const plan = pageSvgs(contentDir).map((svgRel) => {
     const svgPath = path.join(contentDir, svgRel)
     const pngPath = svgPath.replace(/\.svg$/i, ".png")
-    const key = createHash("sha256").update(salt).update(fs.readFileSync(svgPath)).digest("hex")
-    return { svgRel, svgPath, pngPath, cachePath: path.join(CACHE_DIR, `${key}.png`) }
+    const key = createHash("sha256").update(saltDigest).update(fs.readFileSync(svgPath)).digest("hex")
+    return { svgRel, svgPath, pngPath, key, cachePath: path.join(CACHE_DIR, `${key}.png`) }
   })
-  const wanted = plan.filter(({ pngPath }) => !fs.existsSync(pngPath))
+  const wanted = plan.filter(({ pngPath, key }) => {
+    if (!fs.existsSync(pngPath)) return true
+    const ours = manifest[pngPath]
+    return Boolean(ours && ours.key !== key && ours.sha === sha(pngPath))
+  })
   const misses = wanted.filter(({ cachePath }) => !fs.existsSync(cachePath))
 
   const failed = new Map()
@@ -210,11 +229,16 @@ async function main(contentDir) {
   }
   await Promise.all(Array.from({ length: lanes }, lane))
 
-  const written = wanted.filter(({ svgPath, cachePath }) => {
+  const written = wanted.filter(({ svgPath, pngPath, cachePath, key }) => {
     if (failed.has(svgPath)) return false
-    fs.copyFileSync(cachePath, svgPath.replace(/\.svg$/i, ".png"))
+    fs.copyFileSync(cachePath, pngPath)
+    manifest[pngPath] = { key, sha: sha(pngPath) }
     return true
   })
+  for (const pngPath of Object.keys(manifest)) {
+    if (!fs.existsSync(pngPath)) delete manifest[pngPath]
+  }
+  fs.writeFileSync(manifestPath, JSON.stringify(manifest))
 
   // Drop cache entries no current hero uses, so the cache tracks the site.
   const live = new Set(plan.map(({ cachePath }) => path.basename(cachePath)))
@@ -229,6 +253,13 @@ async function main(contentDir) {
   )
   for (const [svgPath, reason] of failed) {
     console.warn(`render-place-previews: failed ${path.relative(contentDir, svgPath)}: ${reason}`)
+  }
+  // A few failures leave those pages with the SVG as og:image (the page itself
+  // is fine) rather than block every publish on one bad hero. Many failures
+  // mean the renderer itself is broken (fonts, resvg), so stop the build.
+  if (failed.size > MAX_FAILURES) {
+    console.error(`render-place-previews: ${failed.size} renders failed (more than ${MAX_FAILURES}); stopping the build`)
+    process.exitCode = 1
   }
 }
 
