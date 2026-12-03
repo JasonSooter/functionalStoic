@@ -2,8 +2,8 @@
 publish: true
 title: Corfu
 created: 2026-10-07
-modified: 2026-11-30T20:16:30.252Z
-published: 2026-11-30T20:16:30.252Z
+modified: 2026-12-03T23:12:16.433Z
+published: 2026-12-03T23:12:16.433Z
 aliases:
   - Kerkyra
   - Corfu island
@@ -38,6 +38,7 @@ Greek island in the Ionian Sea, off the coast of Albania. It is the setting of G
 
 ## Sub-places
 
+- [[Chessboard Fields]]
 - [[Corfu Town]]
 - [[Daffodil-Yellow Villa]]
 - [[Lake Antiniotissa]]
