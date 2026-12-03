@@ -53,7 +53,9 @@ else
   rm -f .quartz/plugins/.lockhash
 fi
 
-npx quartz build --config "$SITE/quartz.config.yaml" -d "$SITE/content" -o "$SITE/public"
+# Extra arguments go to `quartz build`, e.g. `npm run build -- --serve` to
+# preview locally; the engine then stays in .quartz-engine/ after you stop it.
+npx quartz build --config "$SITE/quartz.config.yaml" -d "$SITE/content" -o "$SITE/public" "$@"
 cd "$SITE"
 
 # Fail rather than deploy a site without its favicon and social images: Quartz

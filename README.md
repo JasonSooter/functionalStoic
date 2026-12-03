@@ -22,10 +22,11 @@ npm run install-quartz   # clone Quartz at .quartz-version into .quartz-engine/ 
 npm run build            # copy overrides in, install plugins, build to public/
 ```
 
-To serve while editing, after the two commands above:
+To serve while editing, pass Quartz's flags through the build script (a plain `npm run build` parks the engine in `node_modules/.cache/quartz-engine/` for Vercel's cache; `npm run install-quartz` moves it back):
 
 ```shell
-cd .quartz-engine && npx quartz build --serve --config ../quartz.config.yaml -d ../content
+npm run install-quartz
+npm run build -- --serve
 ```
 
 ## Upgrading Quartz
@@ -37,6 +38,7 @@ Merge Renovate's `.quartz-version` PR after checking its Vercel preview. Read [Q
 Run the plugin commands from the engine with `--config`, so the lockfile beside the config is the one updated:
 
 ```shell
+npm run install-quartz   # puts the engine back in .quartz-engine/ if a build parked it
 cd .quartz-engine
 npx quartz plugin install --config ../quartz.config.yaml --latest   # update the pins in ../quartz.lock.json
 ```
