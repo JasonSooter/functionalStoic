@@ -12,3 +12,6 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Quartz engine, fetched at the version in .quartz-version (scripts/vercel-install.sh)
+.quartz-engine/

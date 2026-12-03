@@ -1,17 +1,44 @@
-# Quartz v5
+# functionalStoic
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+The content and configuration of [jasonsooter.com](https://www.jasonsooter.com), built with [Quartz](https://quartz.jzhao.xyz). This repository holds only the site; the Quartz engine is fetched at build time at the release pinned in `.quartz-version` (Quartz's `--config` mode, the same way the [Quartz GitHub Action](https://quartz.jzhao.xyz/github-action) builds sites).
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+| Path | What it is |
+| --- | --- |
+| `content/` | The published notes and attachments |
+| `quartz.config.yaml` | Site configuration |
+| `quartz.lock.json` | Plugin pins (read from beside the config) |
+| `plugins/` | Local plugins, referenced as `./plugins/<name>` |
+| `quartz/static/`, `quartz/styles/custom.scss` | Overrides copied over Quartz's own files before each build |
+| `bibliography.bib` | Bibliography for the citations plugin |
+| `.quartz-version` | The Quartz release to build with; Renovate opens a PR for each new release |
+| `scripts/vercel-install.sh`, `scripts/vercel-build.sh` | Fetch the engine, apply the overrides, build to `public/` |
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Build locally
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+Needs Node 24.
 
-## Sponsors
+```shell
+npm run install-quartz   # clone Quartz at .quartz-version into .quartz-engine/ and npm ci it
+npm run build            # copy overrides in, install plugins, build to public/
+```
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+To serve while editing, pass Quartz's flags through the build script (a plain `npm run build` parks the engine in `node_modules/.cache/quartz-engine/` for Vercel's cache; `npm run install-quartz` moves it back):
+
+```shell
+npm run install-quartz
+npm run build -- --serve
+```
+
+## Upgrading Quartz
+
+Merge Renovate's `.quartz-version` PR after checking its Vercel preview. Read [Quartz's upgrade notes](https://quartz.jzhao.xyz/getting-started/upgrading) for minor versions.
+
+## Updating plugins
+
+Run the plugin commands from the engine with `--config`, so the lockfile beside the config is the one updated:
+
+```shell
+npm run install-quartz   # puts the engine back in .quartz-engine/ if a build parked it
+cd .quartz-engine
+npx quartz plugin install --config ../quartz.config.yaml --latest   # update the pins in ../quartz.lock.json
+```

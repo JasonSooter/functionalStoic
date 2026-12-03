@@ -1,5 +1,36 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Renovate is off for this fork. Dependency versions arrive with the monthly upstream sync (.github/workflows/sync-upstream.yml), as decided in #37; Dependabot alerts still flag vulnerabilities. Kept as a file, not deleted, so Renovate doesn't open an onboarding PR.",
-  "enabled": false
+  "description": "Only the Quartz engine pin in .quartz-version is managed here: each new jackyzha0/quartz release opens a PR that bumps it, with a Vercel preview to check. Plugin pins live in quartz.lock.json and are updated with `npx quartz plugin install --config ../quartz.config.yaml --latest` (see README.md).",
+  "extends": [
+    "config:recommended",
+    ":semanticCommits"
+  ],
+  "enabledManagers": [
+    "custom.regex"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Quartz engine release",
+      "managerFilePatterns": [
+        "/^\\.quartz-version$/"
+      ],
+      "matchStrings": [
+        "^(?<currentValue>v\\d+\\.\\d+\\.\\d+)\\s*$"
+      ],
+      "depNameTemplate": "jackyzha0/quartz",
+      "datasourceTemplate": "github-tags"
+    }
+  ],
+  "packageRules": [
+    {
+      "matchDepNames": [
+        "jackyzha0/quartz"
+      ],
+      "semanticCommitType": "chore",
+      "semanticCommitScope": "quartz",
+      "commitMessageTopic": "Quartz engine",
+      "automerge": false
+    }
+  ]
 }
