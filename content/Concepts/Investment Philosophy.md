@@ -1,27 +1,28 @@
 ---
 publish: true
-aliases: Investment Philosphy
 title: Investment Philosophy
 created: 2026-11-12T16:12:43.000Z
-modified: 2026-11-13T15:28:14.000Z
-published: 2026-11-13T15:28:14.000Z
+modified: 2026-12-03T18:18:16.978Z
+published: 2026-12-03T18:18:16.978Z
+aliases: Investment Philosphy
+date created: 2026-11-12T17:12:43+01:00
+date modified: 2026-12-03T19:20:00+01:00
 tags:
   - source/ai/claude
   - finance
   - investing
-date created: 2026-11-12T17:12:43+01:00
-date modified: 2026-11-13T07:34:09+01:00
 ---
 
 # Investment Philosophy
 
 > [!summary] The short version
-> Stay globally diversified and boring, but stop letting market-cap weighting pile ever more of the portfolio into the most expensive market on earth. **VT remains the core.** Around it, the portfolio now tilts **away from US stocks and toward cheap international value**, phased in gradually so that being early (again) is survivable.
+> Stay globally diversified and boring, but stop letting market-cap weighting pile ever more of the portfolio into the most expensive market on earth. **VT remains the core.** Around it, the portfolio now tilts **away from US stocks and toward cheap international value**, phased in gradually so that being early (again) is survivable. **One mix, in every account.**
 
 ## Changelog
 
+- **2026-12-03: one mix in every account.** The taxable account now targets the same 50 VT / 35 VXUS / 7.5 VDV / 7.5 AVDV as the 401k, funded by stock sale proceeds and the existing VT stake. The long-term goal is the same allocation across all investments, accepting two extra funds on the tax returns as the price of one consistent portfolio.
 - **2026-11-12: international/value tilt.** Prompted by [[#The Grantham thesis|Jeremy Grantham's "Don't own US stocks"]] (Diary of a CEO, June 2026) and GMO's 7-year forecasts. The 401k moves from 100% VT to 50 VT / 35 VXUS / 7.5 VDV / 7.5 AVDV in three steps; taxable new money goes to VXUS. Step 1 was executed on Nov. 12.
-  - Dropped the earlier plan of an 80/20 VT/VBR (US small-cap value) split in the taxable account; VBR was never bought. GMO's forecasts favor _international_ value over US value, and the value tilt now lives in the 401k, where it costs nothing in tax.
+	- Dropped the earlier plan of an 80/20 VT/VBR (US small-cap value) split in the taxable account; VBR was never bought. GMO's forecasts favor _international_ value over US value, and the value tilt now lives in the 401k, where it costs nothing in tax.
 - **2026-02: VTSAX → VT.** Migrated from the total US market to the total world market. I think this was the post that originally prompted it: [JL goes international and to ETFs, oh my!](https://jlcollinsnh.com/2026/02/08/jl-goes-international-and-to-etfs-oh-my/)
 
 ## Core Position
@@ -29,17 +30,15 @@ date modified: 2026-11-13T07:34:09+01:00
 ```mermaid
 flowchart TD
     A[Global equities<br/>100% stocks, no bonds] --> B[Cash buffer<br/>replaces bonds' role]
-    A --> C[Taxable account]
-    A --> D[401k<br/>Traditional + Roth]
-    C --> C1[VT: existing stake, held]
-    C --> C2[New contributions → VXUS]
-    D --> D1[50% VT · global core]
-    D --> D2[35% VXUS · ex-US broad]
-    D --> D3[7.5% VDV · ex-US value]
-    D --> D4[7.5% AVDV · ex-US small-cap value]
+    A --> M[One target mix<br/>in every account]
+    M --> D1[50% VT · global core]
+    M --> D2[35% VXUS · ex-US broad]
+    M --> D3[7.5% VDV · ex-US value]
+    M --> D4[7.5% AVDV · ex-US small-cap value]
+    M --> ACC[401k Traditional · 401k Roth · Taxable]
 ```
 
-### 401k (Traditional and Roth, Same Mix in Each)
+### Target Mix (Every Account)
 
 | Fund | What it is | Target | Expense ratio |
 |---|---|---|---|
@@ -50,20 +49,24 @@ flowchart TD
 
 ```mermaid
 pie showData
-    title 401k target allocation (%)
+    title Target allocation, every account (%)
     "VT" : 50
     "VXUS" : 35
     "VDV" : 7.5
     "AVDV" : 7.5
 ```
 
-**Why put the tilt in the 401k:** trades inside it are tax-free in the US and, under the US–Germany treaty, German tax is deferred until withdrawal. That makes it the cheapest place to rebalance. Each account (Traditional and Roth) holds the same mix and is rebalanced on its own.
+**Why the same mix everywhere:** one portfolio to reason about, one set of targets, one rebalance checklist. Each account (401k Traditional, 401k Roth, taxable) holds the same mix and is rebalanced on its own. The result is about 31% US across everything.
+
+### 401k (Traditional and Roth)
+
+Trades inside it are tax-free in the US and, under the US–Germany treaty, German tax is deferred until withdrawal. That makes it the cheapest place to rebalance, so this is where any larger corrections happen.
 
 ### Taxable Account
 
-- **VT:** existing stake, held. Selling would trigger German capital-gains tax (Abgeltungsteuer), so I don't.
-- **New contributions → VXUS** (from Nov 2026). This shifts the mix without selling anything.
-- **Two funds, deliberately.** Every extra ETF here is another line on two tax returns, so the value tilt stays in the 401k instead.
+- **Same mix as the 401k** (from Dec 2026). Funded with stock sale proceeds plus the existing VT stake. Bought at a US broker and transferred in, since EU retail rules restrict buying US-domiciled ETFs directly.
+- **Rebalance with new money, not sales.** Selling here triggers German capital-gains tax (Abgeltungsteuer), so drift gets corrected by directing contributions to whatever is underweight. Only sell if a fund is far outside its band.
+- **The cost I'm accepting:** four funds instead of two means two more lines on both the US and German tax returns. One consistent portfolio is worth it.
 
 ## The Funds and Their Roles
 
@@ -93,7 +96,7 @@ flowchart TD
 | Launched | June 2008 |
 | US share | ~60% (approx.) |
 | Top holdings | NVIDIA, Apple, Microsoft (~4% each) |
-| Where I hold it | 50% of the 401k; existing taxable stake (held, not added to) |
+| Where I hold it | 50% of every account |
 
 ```mermaid
 xychart-beta
@@ -121,7 +124,7 @@ xychart-beta
 | Launched | January 2011 |
 | Valuation | P/E 16.1x, P/B 2.2x (Sep 2026) |
 | Top holdings | TSMC 3.9%, Samsung 1.6%, ASML 1.3%, SK Hynix 1.1% |
-| Where I hold it | 35% of the 401k; all new taxable contributions |
+| Where I hold it | 35% of every account |
 
 ```mermaid
 xychart-beta
@@ -139,20 +142,20 @@ xychart-beta
 
 ### VDV: the "cheap" half, large and mid caps
 
-**Vanguard Developed Markets ex-US Value Index ETF** launched in April 2026. It tracks the S\&P Developed Ex-U.S. LargeMidCap Value Index: the value-classified large and mid caps of developed countries outside the US, including Canada, Japan, Europe, Australia and Korea. It's dominated by banks, energy, materials and old-economy giants. Think Samsung, Nestlé, Shell, BHP and HSBC rather than chipmakers and software.
+**Vanguard Developed Markets ex-US Value Index ETF** launched in April 2026. It tracks the S&P Developed Ex-U.S. LargeMidCap Value Index: the value-classified large and mid caps of developed countries outside the US, including Canada, Japan, Europe, Australia and Korea. It's dominated by banks, energy, materials and old-economy giants. Think Samsung, Nestlé, Shell, BHP and HSBC rather than chipmakers and software.
 
 **Resources:** [Vanguard fund page](https://investor.vanguard.com/etf/profile/VDV) · [Fact sheet (PDF)](https://fund-docs.vanguard.com/FV070.pdf)
 
 | Key facts | |
 |---|---|
-| Index | S\&P Developed Ex-U.S. LargeMidCap Value |
+| Index | S&P Developed Ex-U.S. LargeMidCap Value |
 | Expense ratio | 0.08% (cheapest in its category) |
 | Holdings | ~790 stocks |
 | Launched | April 2026 |
 | Valuation | P/E 16.7x, P/B 1.8x (Jun 2026) |
 | Top holdings | Samsung 3.2%, Nestlé 2.0%, Shell 1.7%, BHP 1.6%, HSBC 1.5% |
-| Fund size | ~\$30M; very small and thinly traded |
-| Where I hold it | 7.5% of the 401k |
+| Fund size | ~$30M; very small and thinly traded |
+| Where I hold it | 7.5% of every account |
 
 ```mermaid
 xychart-beta
@@ -167,7 +170,7 @@ _VDV is too new to have a track record. The bars show the iShares MSCI EAFE Valu
 
 - **Role:** brings the _value_ part of Grantham's thesis at near-index cost. In GMO's forecasts, broad international is roughly flat after inflation; the expected return is in the cheap part.
 - **Why not something else:** EFV and similar funds cost more, and VDV keeps the core in one fund family.
-- **Watch:** it's tiny (about \$30M) and thinly traded, so always use limit orders. If it fails to attract assets, Vanguard could close it. Small new funds sometimes get shut down, and a closure would force a sale. That costs nothing in tax inside the 401k, but it's a nuisance.
+- **Watch:** it's tiny (about $30M) and thinly traded, so always use limit orders. If it fails to attract assets, Vanguard could close it. Small new funds sometimes get shut down, and a closure would force a sale. That costs nothing in tax inside the 401k, but in the taxable account it would be a taxable sale.
 - **Reconsider if:** the value discount closes, the fund stays tiny or tracks its index poorly, or a merger or closure is announced.
 
 ### AVDV: the deepest value, small caps
@@ -182,9 +185,9 @@ _VDV is too new to have a track record. The bars show the iShares MSCI EAFE Valu
 | Expense ratio | 0.36% (the most expensive here) |
 | Holdings | ~1,400 stocks, none above ~1% |
 | Launched | September 2019 |
-| Fund size | ~\$14.7B |
+| Fund size | ~$14.7B |
 | Screens | Small cap + low valuation + high profitability |
-| Where I hold it | 7.5% of the 401k |
+| Where I hold it | 7.5% of every account |
 
 ```mermaid
 xychart-beta
@@ -197,21 +200,21 @@ xychart-beta
 
 - **Role:** the most concentrated form of the thesis. Small, cheap and profitable is where the historical size-and-value premium has sat, and it's closest to GMO's "deep value" (the cheapest 20% of the market). 14.1% a year over the last 5 years, against VT's 9.9%.
 - **Why I kept it over cheaper options (Nov 2026):**
-  - _VSS_ (Vanguard ex-US small cap, 0.06%) drops the value and profitability screens and mostly duplicates what VXUS already holds. It returned about 30% in 2025 against AVDV's 50%.
-  - _Putting the full 15% in VDV_ would keep a value tilt but lose the small-cap part.
-  - The fee gap on this slice is roughly $100 a year per $35k invested. One good year for value, or one bad year in which it holds up better than VT, covers that.
+	- _VSS_ (Vanguard ex-US small cap, 0.06%) drops the value and profitability screens and mostly duplicates what VXUS already holds. It returned about 30% in 2025 against AVDV's 50%.
+	- _Putting the full 15% in VDV_ would keep a value tilt but lose the small-cap part.
+	- The fee gap on this slice is roughly $100 a year per $35k invested. One good year for value, or one bad year in which it holds up better than VT, covers that.
 - **Reconsider if:** the value premium disappears for an extended period, it drifts away from its own rules, or a cheaper fund with the same value-and-profitability screen appears.
 
 ### How they fit together
 
-| Fund | Job | 401k weight | Fee | Thesis exposure |
+| Fund | Job | Target weight | Fee | Thesis exposure |
 |---|---|---|---|---|
 | VT | Core and hedge against being wrong | 50% | ~0.06% | Neutral |
 | VXUS | Lower the US share cheaply | 35% | 0.05% | "Not US" |
 | VDV | Value at index cost | 7.5% | 0.08% | "Cheap" (large/mid) |
 | AVDV | Deep value, small caps | 7.5% | 0.36% | "Cheap" (deepest) |
 
-**Weighted 401k fee:** about 0.08% a year, roughly what VT alone costs. The tilt adds almost nothing in fees.
+**Weighted fee:** about 0.08% a year, roughly what VT alone costs. The tilt adds almost nothing in fees.
 
 ## How Exposure Shifts
 
@@ -258,7 +261,7 @@ _I matched the labels to the chart's order myself, so treat this as my reading, 
 
 ## Looking Back: the Last 5 Years
 
-\$100 invested Nov 2021, dividends reinvested, rebalanced each January (weekly price data; EFV stands in for VDV, which only launched in 2026):
+$100 invested Nov 2021, dividends reinvested, rebalanced each January (weekly price data; EFV stands in for VDV, which only launched in 2026):
 
 ```mermaid
 xychart-beta
@@ -276,7 +279,7 @@ xychart-beta
 | 1 · 100% VT | $159.9 | 9.9% | 15.6% | −25.7% |
 | 2 · 100% VXUS | $149.5 | 8.4% | 15.8% | −27.7% |
 | 3 · 50/50 VT/VXUS | $155.1 | 9.2% | 15.4% | −26.7% |
-| 4 · **New 401k mix** (50/35/7.5/7.5) | **$161.6\*\* | **10.1%** | **15.3%** | −25.9% |
+| 4 · **Target mix** (50/35/7.5/7.5) | **$161.6** | **10.1%** | **15.3%** | −25.9% |
 
 **Each fund on its own** (5-year return per year): VDV stand-in 14.3% · AVDV 14.1% · VT 9.9% · VXUS 8.4%.
 
@@ -296,7 +299,7 @@ xychart-beta
 
 ## Looking Forward: the Next 5 Years
 
-Per \$100 today, three scenarios. GMO's after-inflation forecasts are converted to dollar returns with an assumed 2.5% inflation; "last 5 years repeat" replays each fund's own history.
+Per $100 today, three scenarios. GMO's after-inflation forecasts are converted to dollar returns with an assumed 2.5% inflation; "last 5 years repeat" replays each fund's own history.
 
 ```mermaid
 xychart-beta
@@ -312,7 +315,7 @@ xychart-beta
 |---|---|---|---|
 | 100% VT | $90 | $104 | $160 |
 | 50/50 VT/VXUS | $101 | $114 | $155 |
-| **New 401k mix** | **$104** | **$116** | **\$162** |
+| **Target mix** | **$104** | **$116** | **$162** |
 
 **Why this allocation and not something bolder:** it's the only option that **doesn't lose in any scenario**. If GMO is right, it beats 100% VT by about 15%. If the last 5 years repeat, it matches VT. A 50/50 VT/VXUS split does better than VT only if GMO is right. Going to zero US would gain more if GMO is right and lose more if not.
 
@@ -330,14 +333,13 @@ Grantham is one voice. Before committing, I checked the tilt against the two inv
 | **Valuation** | Cheapness, deep value | Price matters; never overpay | Quality first: "a wonderful company at a fair price" |
 | **Macro and timing** | Calls bubbles and reallocates | Won't predict; cash builds up when nothing is cheap | Dismissed macro forecasting entirely |
 | **The US** | "Don't own US stocks" | "Never bet against America" | Went abroad when it was cheaper (China) |
-| **Diversification** | Broad, by asset class | Concentrated for himself; S\&P 500 index fund for everyone else | Extreme concentration |
+| **Diversification** | Broad, by asset class | Concentrated for himself; S&P 500 index fund for everyone else | Extreme concentration |
 | **Crypto** | "Unnecessary nonsense" | Dismissive | "Rat poison" |
 
 **Where they agreed historically.** Both Grantham and Buffett called the late-1990s tech bubble and looked wrong for about two years before 2000 proved them right. Both turned buyers near the 2008–09 bottom: Buffett with "Buy American. I Am." (October 2008) and Grantham with "Reinvesting When Terrified" (March 2009). Munger said the 2021 market was crazier than the dot-com era, the same call as Grantham's superbubble warnings. _(From memory, not freshly sourced.)_
 
 **Where things stand in 2026:**
-
-- **Buffett is just as worried about valuations.** He's chairman now; Greg Abel became CEO in January 2026. Buffett has said investors have never been in a more "gambling mood". Berkshire sold more stock than it bought for 14 straight quarters and held a record ~\$397B in cash in Q1 2026 ([WebProNews](https://www.webpronews.com/berkshires-400-billion-cash-fortress-signals-buffetts-enduring-market-skepticism)).
+- **Buffett is just as worried about valuations.** He's chairman now; Greg Abel became CEO in January 2026. Buffett has said investors have never been in a more "gambling mood". Berkshire sold more stock than it bought for 14 straight quarters and held a record ~$397B in cash in Q1 2026 ([WebProNews](https://www.webpronews.com/berkshires-400-billion-cash-fortress-signals-buffetts-enduring-market-skepticism)).
 - **Berkshire's biggest new conviction is international value, which is Grantham's playbook.** It owns over 10% of each of Japan's five big trading houses, and Abel called them comparable in importance to Berkshire's major US holdings ([Jiji/Adnkronos](https://english.adnkronos.com/2026/03/01/berkshire-stakes-in-3-japanese-trading-houses-exceed-10-pct/)).
 - **But Berkshire is buying again, including AI.** Under Abel it became a net buyer in Q2 2026 ([Motley Fool](https://www.webull.com/news/15430522333668352)), including large Alphabet purchases ([Motley Fool](https://www.fool.com/investing/2026/06/08/warren-buffett-2026-pullback-wasnt-big-berkshire/)). That's the opposite of Grantham's "sell US tech".
 - **Munger died in November 2023**, so there's no 2026 view. His late bets, BYD and Alibaba, were the same instinct as Grantham's: own the cheap market, not the familiar one.
@@ -364,11 +366,11 @@ _My speculation about how each would react to this portfolio:_ Buffett would cal
 ## Principles
 
 1. **Don't panic sell.** Cash reserves exist to weather storms. Equities don't get touched during drawdowns.
-2. **Minimize holdings count where it costs something.** Every ETF in the _taxable_ account is another line on the US and German tax returns. Inside the 401k, holdings are free of that cost, which is why the multi-fund tilt lives there.
+2. **One mix, everywhere.** Every account holds the same four funds at the same targets. That costs two extra lines on the US and German tax returns for the taxable account; one consistent portfolio is worth it.
 3. **Shift with new money, not sales, in taxable accounts.** Changing the mix by directing contributions avoids realizing gains (and the German tax that comes with them).
 4. **Factor tilts over stock picking.** Value and small-cap value are evidence-based bets on compensated risk, not speculation on companies.
 5. **Phase in significant changes.** Three steps over two months, not one day. It limits regret if the timing is wrong.
-6. **Rebalance once a year, with bands.** Every January, skip any fund within ±2 points of target.
+6. **Rebalance once a year, with bands.** Every January, skip any fund within ±2 points of target. In the 401k, trade back to target; in the taxable account, use new money first.
 7. **Simplicity is a feature.** Complexity is the enemy of follow-through. Every fund has to earn its place.
 
 ## Tax Considerations (US Expat in Germany)
@@ -377,7 +379,7 @@ The dual-tax situation creates a fundamental tension:
 
 | | US Tax | German Tax |
 |---|---|---|
-| **US-domiciled ETFs (VT, VXUS)** | Clean | Punitive (opaque fund treatment under InvStG 2018) |
+| **US-domiciled ETFs (VT, VXUS, VDV, AVDV)** | Clean | Punitive (opaque fund treatment under InvStG 2018) |
 | **UCITS ETFs (e.g., VWCE)** | Punitive (PFIC reporting) | Favorable (30% Teilfreistellung on equity ETFs) |
 
 Current approach: hold US-domiciled ETFs in the taxable account, using MiFID II professional client status to access them from the EU. Accept the German opaque-fund treatment as the lesser evil compared to PFIC reporting on the US side.
