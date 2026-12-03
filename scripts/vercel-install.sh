@@ -21,12 +21,21 @@ if [ ! -d "$ENGINE" ] && [ -d "$CACHE" ]; then
   mv "$CACHE" "$ENGINE"
 fi
 
-if [ -d "$ENGINE" ] && [ "$(cat "$ENGINE/.quartz-version" 2>/dev/null)" = "$VERSION" ]; then
+if [ -d "$ENGINE" ] && [ "$(cat "$ENGINE/.quartz-version" 2>/dev/null)" = "$VERSION" ] \
+  && [ -d "$ENGINE/.pristine/static" ] && [ -d "$ENGINE/.pristine/styles" ]; then
   echo "vercel-install: reusing cached Quartz $VERSION"
   # Drop overrides copied in by the last build (vercel-build.sh copies them
   # again), so a file removed from this repo doesn't linger in the engine.
-  git -C "$ENGINE" checkout -q -- quartz/static quartz/styles
-  git -C "$ENGINE" clean -fdq -- quartz/static plugins bibliography.bib
+  # Restored from .pristine/ rather than with git: Vercel's build cache does
+  # not keep the engine's .git, and git would then act on this repository.
+  rm -rf "$ENGINE/quartz/static" "$ENGINE/quartz/styles" "$ENGINE/plugins" "$ENGINE/bibliography.bib"
+  cp -R "$ENGINE/.pristine/static" "$ENGINE/quartz/static"
+  cp -R "$ENGINE/.pristine/styles" "$ENGINE/quartz/styles"
+  # Quartz globs with gitignore: true, which reads .gitignore files up to the
+  # nearest git root. Without its own .git that root is this repository,
+  # whose .gitignore lists .quartz-engine/, so Quartz would skip every file
+  # in its own quartz/static. An empty repository restores the boundary.
+  [ -d "$ENGINE/.git" ] || git init -q "$ENGINE"
 else
   echo "vercel-install: fetching Quartz $VERSION"
   HOLD=$(mktemp -d)
@@ -49,5 +58,10 @@ else
     fi
   done
   rm -rf "$HOLD"
+  # Untouched copies of the folders vercel-build.sh overwrites, for the reset
+  # above on the next build.
+  mkdir -p "$ENGINE/.pristine"
+  cp -R "$ENGINE/quartz/static" "$ENGINE/.pristine/static"
+  cp -R "$ENGINE/quartz/styles" "$ENGINE/.pristine/styles"
   printf %s "$VERSION" > "$ENGINE/.quartz-version"
 fi

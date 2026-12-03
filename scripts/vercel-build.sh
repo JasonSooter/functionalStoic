@@ -56,6 +56,16 @@ fi
 npx quartz build --config "$SITE/quartz.config.yaml" -d "$SITE/content" -o "$SITE/public"
 cd "$SITE"
 
+# Fail rather than deploy a site without its favicon and social images: Quartz
+# silently skips quartz/static when the engine sits under an ignored path
+# without its own git root (see vercel-install.sh).
+for override in quartz/static/*; do
+  if [ ! -e "public/static/${override#quartz/static/}" ]; then
+    echo "vercel-build: public/static is missing ${override#quartz/static/}" >&2
+    exit 1
+  fi
+done
+
 # Park the engine (with its plugins and OG caches) where Vercel's build cache
 # keeps it for the next build.
 rm -rf "$CACHE"
