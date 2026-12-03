@@ -2,8 +2,8 @@
 publish: true
 title: Investment Philosophy
 created: 2026-11-12T16:12:43.000Z
-modified: 2026-12-03T18:18:16.978Z
-published: 2026-12-03T18:18:16.978Z
+modified: 2026-12-03T18:33:01.009Z
+published: 2026-12-03T18:33:01.009Z
 aliases: Investment Philosphy
 date created: 2026-11-12T17:12:43+01:00
 date modified: 2026-12-03T19:20:00+01:00
@@ -19,6 +19,8 @@ tags:
 > Stay globally diversified and boring, but stop letting market-cap weighting pile ever more of the portfolio into the most expensive market on earth. **VT remains the core.** Around it, the portfolio now tilts **away from US stocks and toward cheap international value**, phased in gradually so that being early (again) is survivable. **One mix, in every account.**
 
 ## Changelog
+
+- **2026-12-03: no selling in taxable, ever.** The taxable account is rebalanced only by buying with new money (stock sales, income); it never sells to rebalance. The 401k still sells and buys back to target each January.
 
 - **2026-12-03: one mix in every account.** The taxable account now targets the same 50 VT / 35 VXUS / 7.5 VDV / 7.5 AVDV as the 401k, funded by stock sale proceeds and the existing VT stake. The long-term goal is the same allocation across all investments, accepting two extra funds on the tax returns as the price of one consistent portfolio.
 - **2026-11-12: international/value tilt.** Prompted by [[#The Grantham thesis|Jeremy Grantham's "Don't own US stocks"]] (Diary of a CEO, June 2026) and GMO's 7-year forecasts. The 401k moves from 100% VT to 50 VT / 35 VXUS / 7.5 VDV / 7.5 AVDV in three steps; taxable new money goes to VXUS. Step 1 was executed on Nov. 12.
@@ -65,7 +67,7 @@ Trades inside it are tax-free in the US and, under the US–Germany treaty, Germ
 ### Taxable Account
 
 - **Same mix as the 401k** (from Dec 2026). Funded with stock sale proceeds plus the existing VT stake. Bought at a US broker and transferred in, since EU retail rules restrict buying US-domiciled ETFs directly.
-- **Rebalance with new money, not sales.** Selling here triggers German capital-gains tax (Abgeltungsteuer), so drift gets corrected by directing contributions to whatever is underweight. Only sell if a fund is far outside its band.
+- **Never sell to rebalance; only buy.** Selling here triggers German capital-gains tax (Abgeltungsteuer), so drift is corrected entirely by directing new money (ongoing stock sales and income) to whatever is underweight. With regular deposits, a year's drift in a 7.5% slice is usually smaller than one deposit.
 - **The cost I'm accepting:** four funds instead of two means two more lines on both the US and German tax returns. One consistent portfolio is worth it.
 
 ## The Funds and Their Roles
@@ -367,10 +369,10 @@ _My speculation about how each would react to this portfolio:_ Buffett would cal
 
 1. **Don't panic sell.** Cash reserves exist to weather storms. Equities don't get touched during drawdowns.
 2. **One mix, everywhere.** Every account holds the same four funds at the same targets. That costs two extra lines on the US and German tax returns for the taxable account; one consistent portfolio is worth it.
-3. **Shift with new money, not sales, in taxable accounts.** Changing the mix by directing contributions avoids realizing gains (and the German tax that comes with them).
+3. **Never sell in taxable accounts to change or rebalance the mix.** Only buy, directing new money to whatever is underweight. No realized gains, no German tax.
 4. **Factor tilts over stock picking.** Value and small-cap value are evidence-based bets on compensated risk, not speculation on companies.
 5. **Phase in significant changes.** Three steps over two months, not one day. It limits regret if the timing is wrong.
-6. **Rebalance once a year, with bands.** Every January, skip any fund within ±2 points of target. In the 401k, trade back to target; in the taxable account, use new money first.
+6. **Rebalance once a year, with bands.** Every January, skip any fund within ±2 points of target. In the 401k, sell and buy back to target (tax-free); in the taxable account, never sell, buy only.
 7. **Simplicity is a feature.** Complexity is the enemy of follow-through. Every fund has to earn its place.
 
 ## Tax Considerations (US Expat in Germany)
