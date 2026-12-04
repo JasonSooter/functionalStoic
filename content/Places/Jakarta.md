@@ -2,8 +2,8 @@
 publish: true
 title: Jakarta
 created: 2024-10-04
-modified: 2026-12-03T11:14:51.560Z
-published: 2026-12-03T11:14:51.560Z
+modified: 2026-12-04T08:14:24.432Z
+published: 2026-12-04T08:14:24.432Z
 aliases:
   - Batavia
   - DKI Jakarta
@@ -31,7 +31,7 @@ within: "[[Indonesia]]"
 
 # Jakarta
 
-Capital city of [[Indonesia]], on the north coast of Java, once the Dutch Batavia. It appears in Jason's reading as a sinking megacity, a bureaucratic hurdle for Attenborough, and the Dutch fort the English nearly take in _Nathaniel's Nutmeg_.
+Capital city of [[Indonesia]], on the north coast of Java, once the Dutch Batavia. It appears in Jason's reading as a sinking megacity, a bureaucratic hurdle for Attenborough, and in _Nathaniel's Nutmeg_ the town Coen burns and rebuilds as Batavia.
 
 ## At a glance
 
@@ -39,7 +39,7 @@ Capital city of [[Indonesia]], on the north coast of Java, once the Dutch Batavi
 |---|---|---|---|
 | [[The $40BN Plan to Save the World’s Fastest Sinking City\|The $40BN Plan to Save The World’s Fastest Sinking City]] | The B1M | subject | Why Jakarta, home to over 11M people, is sinking up to 15 cm a year, mainly from groundwater extraction. |
 | Life on Air | David Attenborough | turning point | Officials impound the Zoo Quest gear and forbid the trip to Aru. |
-| [[Nathaniel's Nutmeg — Reader's Companion\|Nathaniel's Nutmeg]] | Giles Milton | turning point | Coen's new Dutch fort, besieged by Dale's English fleet in 1618–19; Dale's hesitation lets the Dutch escape. |
+| [[Nathaniel's Nutmeg — Reader's Companion\|Nathaniel's Nutmeg]] | Giles Milton | turning point | Coen's fort survives Dale's 1618–19 siege; Coen then burns Jakarta and rebuilds it as Batavia, his capital. |
 
 📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-6.1754&mlon=106.8272#map=11/-6.1754/106.8272) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-6.1754,106.8272)
 
@@ -71,5 +71,6 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 
 - **Role:** turning point
 - **In the book:** Jakarta is "a small port that lay fifty miles to the east of Bantam" when Coen, finding life in [[Bantam]] intolerable, asks its king for leave to build a fort there as the future centre of Dutch activities. The English put up a fortified factory, which the Dutch burn in revenge for Dale's capture of the Black Lion; Sir Thomas Dale then makes a pact with the native ruler to wipe the Dutch out, and Coen writes that he is sitting "in a cage". On 30 December 1618 the English fleet gathers in sight of Jakarta, and the fleets fight "a cruel bloody fight" with "3,000 great shot". Coen sails east for Banda, but Dale stays, bungles the storming of the Dutch fort and sails for India. A caption notes that Coen built his new capital at Batavia "(now Jacarta)".
-- **Why it matters:** Milton argues that had Dale pressed the attack here he could have seized the Dutch headquarters and then relieved Courthope on [[Run (island)|Run]]; his hesitation lets the Dutch fleet escape intact, "snatching defeat from the jaws of victory".
-- **Read so far:** about 80% (still reading).
+- **Batavia:** Coen returns from [[Ambon]] with about a thousand men; though the townspeople outnumber the Dutch more than three to one, their defences crumble, the town is burned, and "By the end of the day Jakarta had ceased to exist." It is rebuilt to Coen's specifications as the "capital" of the Dutch East Indies and renamed Batavia; within a week of his arrival in Java, Coen "had reversed the balance of power". After the conquest of the [[Banda Islands]], whole Bandanese communities are shipped to Batavia to be sold as slaves.
+- **Why it matters:** Milton argues that had Dale pressed the attack here he could have seized the Dutch headquarters and then relieved Courthope on [[Run (island)|Run]]; his hesitation lets the Dutch fleet escape intact, "snatching defeat from the jaws of victory", and Batavia becomes the base from which Coen crushes the English in the Spice Islands.
+- **Read so far:** about 86% (still reading).
