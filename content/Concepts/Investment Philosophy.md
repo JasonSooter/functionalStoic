@@ -2,8 +2,8 @@
 publish: true
 title: Investment Philosophy
 created: 2026-11-12T16:12:43.000Z
-modified: 2026-12-03T18:33:01.009Z
-published: 2026-12-03T18:33:01.009Z
+modified: 2026-12-04T13:39:55.402Z
+published: 2026-12-04T13:39:55.402Z
 aliases: Investment Philosphy
 date created: 2026-11-12T17:12:43+01:00
 date modified: 2026-12-03T19:20:00+01:00
@@ -19,6 +19,8 @@ tags:
 > Stay globally diversified and boring, but stop letting market-cap weighting pile ever more of the portfolio into the most expensive market on earth. **VT remains the core.** Around it, the portfolio now tilts **away from US stocks and toward cheap international value**, phased in gradually so that being early (again) is survivable. **One mix, in every account.**
 
 ## Changelog
+
+- **2026-12-04: taxable drifts to target slowly.** Counting the long-held VT position, the taxable account is about 77% VT. Rather than sell VT (taxed) or over-tilt the 401k to compensate, all new taxable money goes to VXUS, VDV and AVDV in proportion to their gaps, and the account reaches 50/35/7.5/7.5 over years.
 
 - **2026-12-03: no selling in taxable, ever.** The taxable account is rebalanced only by buying with new money (stock sales, income); it never sells to rebalance. The 401k still sells and buys back to target each January.
 
@@ -66,9 +68,10 @@ Trades inside it are tax-free in the US and, under the US–Germany treaty, Germ
 
 ### Taxable Account
 
-- **Same mix as the 401k** (from Dec 2026). Funded with stock sale proceeds plus the existing VT stake. Bought at a US broker and transferred in, since EU retail rules restrict buying US-domiciled ETFs directly.
-- **Never sell to rebalance; only buy.** Selling here triggers German capital-gains tax (Abgeltungsteuer), so drift is corrected entirely by directing new money (ongoing stock sales and income) to whatever is underweight. With regular deposits, a year's drift in a 7.5% slice is usually smaller than one deposit.
-- **The cost I'm accepting:** four funds instead of two means two more lines on both the US and German tax returns. One consistent portfolio is worth it.
+- **Same target mix as the 401k** (from Dec 2026), funded with stock sale proceeds. Bought at a US broker and transferred in, since EU retail rules restrict buying US-domiciled ETFs directly.
+- **Never sell to rebalance; only buy.** Selling here triggers German capital-gains tax (Abgeltungsteuer), so drift is corrected entirely by directing new money (ongoing stock sales and income) to whatever is underweight. Each deposit is split across the underweight funds in proportion to how far each is below target.
+- **It starts far from target, and that's accepted.** The taxable money is mostly a long-held VT position, so in Dec 2026 it sits at roughly 77% VT. Reaching 50% by buying alone needs a few hundred thousand dollars of new money, which means years, not months. I chose that over selling VT and paying the tax, or over-tilting the 401k to compensate. VT is the core, not a mistake, so being overweight in it is the cheapest kind of drift to live with.
+- **The cost I'm accepting:** four funds instead of one means three more lines on both the US and German tax returns. One consistent portfolio is worth it.
 
 ## The Funds and Their Roles
 
