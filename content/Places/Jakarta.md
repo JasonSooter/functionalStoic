@@ -2,8 +2,8 @@
 publish: true
 title: Jakarta
 created: 2024-10-04
-modified: 2026-12-04T08:14:24.432Z
-published: 2026-12-04T08:14:24.432Z
+modified: 2026-12-04T20:13:43.183Z
+published: 2026-12-04T20:13:43.183Z
 aliases:
   - Batavia
   - DKI Jakarta
@@ -65,12 +65,14 @@ Source: [Original](https://openlibrary.org/books/OL24547776M/Life_on_air) · [Re
 - **Why it matters:** The bureaucratic obstacle course here forces the change of plan; the city itself is only sketched.
 
 ## Nathaniel's Nutmeg — Giles Milton (1999)
-Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] · [Original](https://openlibrary.org/works/OL1970050W) · [Readwise highlight](https://read.readwise.io/read/01m8xsqwsm9vdrjfztbtv4gh6c)
+
+Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] · [Original](https://openlibrary.org/works/OL1970050W) · [Readwise highlight](https://read.readwise.io/read/01m8xsqwsm9vdrjfztbtv4gh6c) · [Readwise highlight (after Amboyna)](https://read.readwise.io/read/01m91b03q1r7fwvmp3bkqgca02)
 
 > Coen panicked: ‘I am sitting here in a cage,’ he wrote, ‘surrounded by various bulwarks and batteries, the river closed with piles, and a very strong battery at the place of the English.’
 
 - **Role:** turning point
 - **In the book:** Jakarta is "a small port that lay fifty miles to the east of Bantam" when Coen, finding life in [[Bantam]] intolerable, asks its king for leave to build a fort there as the future centre of Dutch activities. The English put up a fortified factory, which the Dutch burn in revenge for Dale's capture of the Black Lion; Sir Thomas Dale then makes a pact with the native ruler to wipe the Dutch out, and Coen writes that he is sitting "in a cage". On 30 December 1618 the English fleet gathers in sight of Jakarta, and the fleets fight "a cruel bloody fight" with "3,000 great shot". Coen sails east for Banda, but Dale stays, bungles the storming of the Dutch fort and sails for India. A caption notes that Coen built his new capital at Batavia "(now Jacarta)".
 - **Batavia:** Coen returns from [[Ambon]] with about a thousand men; though the townspeople outnumber the Dutch more than three to one, their defences crumble, the town is burned, and "By the end of the day Jakarta had ceased to exist." It is rebuilt to Coen's specifications as the "capital" of the Dutch East Indies and renamed Batavia; within a week of his arrival in Java, Coen "had reversed the balance of power". After the conquest of the [[Banda Islands]], whole Bandanese communities are shipped to Batavia to be sold as slaves.
+- **After Amboyna, 1623–1625:** The small English community in Batavia learns of the massacre at [[Fort Victoria (Ambon)|Amboyna]] from two survivors landing in the harbour and protests to the new governor-general, Pieter de Carpentier, who dismisses it coolly while privately faulting the fiscal's methods. Living there on his sufferance, the English send scouts for a new base and in October 1624 flee to [[Lagundi]]; when fever drives them back months later, they are welcomed with "rude cheers and ‘a merciless whipping in the public market place’".
 - **Why it matters:** Milton argues that had Dale pressed the attack here he could have seized the Dutch headquarters and then relieved Courthope on [[Run (island)|Run]]; his hesitation lets the Dutch fleet escape intact, "snatching defeat from the jaws of victory", and Batavia becomes the base from which Coen crushes the English in the Spice Islands.
-- **Read so far:** about 86% (still reading).
+- **Read so far:** about 90% (still reading).
