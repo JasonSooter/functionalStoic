@@ -13,6 +13,11 @@
 # whether the plugins are still valid.
 set -e
 
+# The site's own dependencies (@resvg/resvg-js for render-place-previews.mjs).
+# `npm install`, not `npm ci`: ci deletes node_modules/, and with it the
+# engine and preview caches parked in node_modules/.cache.
+npm install --no-audit --no-fund
+
 VERSION=$(tr -d '[:space:]' < .quartz-version)
 ENGINE=.quartz-engine
 CACHE=node_modules/.cache/quartz-engine

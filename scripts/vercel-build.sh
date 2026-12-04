@@ -28,6 +28,11 @@ rm -rf "$ENGINE/plugins"
 cp -R plugins "$ENGINE/plugins"
 cp bibliography.bib "$ENGINE/bibliography.bib"
 
+# Link-preview PNGs for SVG page images (the place heroes) that content/ has
+# no PNG for, so plugins/social-image can give crawlers a PNG og:image.
+# Cached by SVG hash in node_modules/.cache/place-previews.
+node scripts/render-place-previews.mjs content
+
 HASH=$( (sha1sum quartz.lock.json 2>/dev/null || shasum quartz.lock.json 2>/dev/null) | cut -c1-12 )
 MARKER="$ENGINE/.quartz/plugins/.lockhash"
 

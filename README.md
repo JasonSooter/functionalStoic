@@ -12,14 +12,15 @@ The content and configuration of [jasonsooter.com](https://www.jasonsooter.com),
 | `bibliography.bib` | Bibliography for the citations plugin |
 | `.quartz-version` | The Quartz release to build with; Renovate opens a PR for each new release |
 | `scripts/vercel-install.sh`, `scripts/vercel-build.sh` | Fetch the engine, apply the overrides, build to `public/` |
+| `scripts/render-place-previews.mjs`, `fonts/` | Render the link-preview PNG for each SVG page image (the place heroes) that has none, cached by SVG hash; see `fonts/README.md` |
 
 ## Build locally
 
 Needs Node 24.
 
 ```shell
-npm run install-quartz   # clone Quartz at .quartz-version into .quartz-engine/ and npm ci it
-npm run build            # copy overrides in, install plugins, build to public/
+npm run install-quartz   # npm install, then clone Quartz at .quartz-version into .quartz-engine/ and npm ci it
+npm run build            # copy overrides in, render missing preview PNGs, install plugins, build to public/
 ```
 
 To serve while editing, pass Quartz's flags through the build script (a plain `npm run build` parks the engine in `node_modules/.cache/quartz-engine/` for Vercel's cache; `npm run install-quartz` moves it back):
