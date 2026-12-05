@@ -2,8 +2,8 @@
 publish: true
 title: Corfu
 created: 2026-10-07
-modified: 2026-12-03T23:12:16.433Z
-published: 2026-12-03T23:12:16.433Z
+modified: 2026-12-05T20:11:45.899Z
+published: 2026-12-05T20:11:45.899Z
 aliases:
   - Kerkyra
   - Corfu island
@@ -44,6 +44,7 @@ Greek island in the Ionian Sea, off the coast of Albania. It is the setting of G
 - [[Lake Antiniotissa]]
 - [[Snow-White Villa]]
 - [[Strawberry-Pink Villa]]
+- [[Vido]]
 
 ## My Family and Other Animals — Gerald Durrell (1956)
 Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomhouse.com/books/289004/my-family-and-other-animals-by-gerald-durrell/) · [Readwise highlight](https://read.readwise.io/read/01m8fa988xq53j0ky1a1tpetvn)
