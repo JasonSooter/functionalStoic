@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - Dartmouth, Devon
 title: Dartmouth
 created: 2026-11-26
-modified: 2026-11-27T12:31:14.000Z
-published: 2026-11-27T12:31:14.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Dartmouth.svg
+modified: 2026-12-07T02:14:01.538Z
+published: 2026-12-07T02:14:01.538Z
+aliases:
+  - Dartmouth, Devon
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,11 +14,15 @@ color: purple
 coordinates: 50.351,-3.579
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Dartmouth.svg
 location:
   - 50.351
   - -3.579
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Devon]]"
-image: Attachments/Places/Dartmouth.svg
 ---
 
 # Dartmouth
@@ -45,4 +44,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** Back from the Hudson River in late 1609, Hudson ignores his Dutch contract and asks for fifteen hundred florins to be sent to Dartmouth for a new voyage. The Dutch directors are "incensed", but the English government issues an Order in Council accusing him of a voyage "to the detriment of his own country" and forbidding him from leaving England. The Dutch consul Emanuel van Meteren fumes that the English are "inconstant, rash, vainglorious".
 - **Why it matters:** Hudson's return to England means his next, fatal voyage is sailed for England, and the Anglo-Dutch rivalry over his discoveries begins here.
-- **Read so far:** about 70% (still reading).

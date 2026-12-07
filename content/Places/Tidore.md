@@ -2,13 +2,8 @@
 publish: true
 title: Tidore
 created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Tidore.svg
+modified: 2026-12-07T02:16:07.520Z
+published: 2026-12-07T02:16:07.520Z
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -18,11 +13,15 @@ color: purple
 coordinates: 0.6833,127.4
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Tidore.svg
 location:
   - 0.6833
   - 127.4
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Indonesia]]"
-image: Attachments/Places/Tidore.svg
 ---
 
 # Tidore
@@ -44,4 +43,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** journey waypoint
 - **In the book:** After Magellan's death, his surviving ships sight Tidore's clove-covered volcano in November 1521; Pigafetta records the island's weights and measures, and the Victoria leaves laden with cloves, nutmeg, cinnamon and mace while the leaking Trinidad stays behind. Drake intends to anchor there but is drawn to Ternate instead, and later Henry Middleton watches the Dutch storm Tidore's Portuguese fort.
 - **Why it matters:** It is the first Spanish landfall in the spiceries, sparking the Spanish–Portuguese dispute over the islands, and later a marker of the Dutch takeover.
-- **Read so far:** about 28% (still reading).

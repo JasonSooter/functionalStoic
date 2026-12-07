@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - Warmoestraat
 title: Warmoesstraat
 created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Warmoesstraat.svg
+modified: 2026-12-07T02:16:03.103Z
+published: 2026-12-07T02:16:03.103Z
+aliases:
+  - Warmoestraat
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,11 +14,15 @@ color: purple
 coordinates: 52.3755,4.8981
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Warmoesstraat.svg
 location:
   - 52.3755
   - 4.8981
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Amsterdam]]"
-image: Attachments/Places/Warmoesstraat.svg
 ---
 
 # Warmoesstraat
@@ -45,4 +44,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** setting
 - **In the book:** For more than three years the neighbours watch comings and goings at Reynier Pauw's house; there the merchants study Petrus Plancius's maps, hear Linschoten's account of the Indies after his return in 1592, and resolve to send the first Dutch expedition east.
 - **Why it matters:** It is where the meticulously planned Dutch venture, which the book contrasts with English improvisation, begins.
-- **Read so far:** about 28% (still reading).

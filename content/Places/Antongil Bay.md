@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - Atongill
 title: Antongil Bay
 created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Antongil Bay.svg
+modified: 2026-12-07T02:14:31.368Z
+published: 2026-12-07T02:14:31.368Z
+aliases:
+  - Atongill
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,11 +15,15 @@ coordinates: -15.75,49.8403
 geo_note: approximate (bay representative point)
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Antongil Bay.svg
 location:
   - -15.75
   - 49.8403
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Madagascar]]"
-image: Attachments/Places/Antongil Bay.svg
 ---
 
 # Antongil Bay
@@ -46,4 +45,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** journey waypoint
 - **In the book:** Blown to Madagascar instead of their planned stop, Lancaster's men land on Christmas Day and find carvings on a rock showing that five Dutch ships had called two months earlier and lost more than two hundred men to dysentery. The English then suffer the same: officers and crew die, and a captain is killed by musket fire during a funeral.
 - **Why it matters:** It shows the human cost of the voyage and that the Dutch are already ahead in the race.
-- **Read so far:** about 28% (still reading).

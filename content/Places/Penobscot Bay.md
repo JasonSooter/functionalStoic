@@ -2,13 +2,8 @@
 publish: true
 title: Penobscot Bay
 created: 2026-11-26
-modified: 2026-11-27T12:31:13.000Z
-published: 2026-11-27T12:31:13.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Penobscot Bay.svg
+modified: 2026-12-07T02:14:52.566Z
+published: 2026-12-07T02:14:52.566Z
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -18,11 +13,15 @@ color: purple
 coordinates: 44.1872,-68.9211
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Penobscot Bay.svg
 location:
   - 44.1872
   - -68.9211
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Maine]]"
-image: Attachments/Places/Penobscot Bay.svg
 ---
 
 # Penobscot Bay
@@ -44,4 +43,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** journey waypoint
 - **In the book:** Sailing for the Dutch East India Company, Hudson turns the Half Moon west across the Atlantic after the ice blocks him in the north, and makes landfall here in July 1609. The first boats of local people come out "seeming glad of our coming", but the crew then row ashore with "two stone pieces or murderers", drive the "savages" from their houses and "took the spoil of them". Milton uses Robert Juet's journal to contrast Hudson's own restraint with his crew's distrust and violence.
 - **Why it matters:** It is the first American stop on the voyage that leads to the Hudson River and [[Manhattan]], and it sets the pattern of violence that recurs upriver.
-- **Read so far:** about 70% (still reading).

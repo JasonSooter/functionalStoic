@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - Goa
 title: Old Goa
 created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Old Goa.svg
+modified: 2026-12-07T02:15:40.269Z
+published: 2026-12-07T02:15:40.269Z
+aliases:
+  - Goa
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,11 +14,15 @@ color: purple
 coordinates: 15.503,73.912
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Old Goa.svg
 location:
   - 15.503
   - 73.912
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[India]]"
-image: Attachments/Places/Old Goa.svg
 ---
 
 # Old Goa
@@ -45,4 +44,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** Arrested at Hormuz, Fitch's party is shipped to Goa to face the Portuguese viceroy; the English Jesuit Thomas Steven stands surety for them, and the party breaks up while Fitch slips away in disguise to continue his journey east. Jan Huyghen van Linschoten's years in Goa provide the stories and trade knowledge he later publishes.
 - **Why it matters:** By jailing Fitch here the Portuguese unwittingly launch the research journey that marks England's entry into the spice race.
-- **Read so far:** about 28% (still reading).

@@ -2,8 +2,8 @@
 publish: true
 title: Netherlands
 created: 2026-09-26T05:01:00.000Z
-modified: 2026-11-29T20:15:14.569Z
-published: 2026-11-29T20:15:14.569Z
+modified: 2026-12-07T02:17:44.775Z
+published: 2026-12-07T02:17:44.775Z
 aliases:
   - Utrecht, Netherlands
   - Utrecht
@@ -116,6 +116,7 @@ _Added 2026-09-25 (#source/ai/claude)._
 - [[Afsluitdijk]]
 - [[Apeldoorn]]
 - [[Bladel]]
+- [[Breda]]
 - [[Brunssummerheide]]
 - [[Delft]]
 - [[Driebergen-Zeist railway station]]

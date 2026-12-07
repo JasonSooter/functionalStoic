@@ -1,17 +1,12 @@
 ---
 publish: true
+title: Founders' Hall
+created: 2026-11-22
+modified: 2026-12-07T02:14:44.585Z
+published: 2026-12-07T02:14:44.585Z
 aliases:
   - Founders Hall
   - Founders' Hall
-title: Founders' Hall
-created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Founders' Hall (Lothbury).svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -21,11 +16,15 @@ coordinates: 51.5147,-0.0894
 geo_note: approximate (Lothbury street; the hall's exact site not pinned)
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Founders' Hall (Lothbury).svg
 location:
   - 51.5147
   - -0.0894
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[City of London]]"
-image: Attachments/Places/Founders' Hall (Lothbury).svg
 ---
 
 # Founders' Hall
@@ -47,4 +46,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** On 24 September 1599 about eighty merchants and sea captains meet in the half-timbered hall, vote unanimously to ask Queen Elizabeth I to approve a voyage to the East Indies and appoint directors; the Privy Council then holds them up, but they press on.
 - **Why it matters:** It is the founding moment of the East India Company in Milton's account.
-- **Read so far:** about 28% (still reading).

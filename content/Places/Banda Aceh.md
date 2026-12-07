@@ -1,17 +1,12 @@
 ---
 publish: true
+title: Banda Aceh
+created: 2026-11-22
+modified: 2026-12-07T02:14:35.476Z
+published: 2026-12-07T02:14:35.476Z
 aliases:
   - Achin
   - Aceh
-title: Banda Aceh
-created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Banda Aceh.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,11 +15,15 @@ color: purple
 coordinates: 5.55,95.3175
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Banda Aceh.svg
 location:
   - 5.55
   - 95.3175
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Indonesia]]"
-image: Attachments/Places/Banda Aceh.svg
 ---
 
 # Banda Aceh
@@ -46,4 +45,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** setting
 - **In the book:** Lancaster reaches the rich, cosmopolitan port in June 1602 and is carried to court on elephants with Queen Elizabeth's letter; the Sultan agrees to the Queen's requests and feasts him, but pepper costs far more than expected, and the fleet leaves in November without full holds.
 - **Why it matters:** It is the new Company's first diplomatic and trading test, and its high prices push Lancaster on to Bantam.
-- **Read so far:** about 28% (still reading).

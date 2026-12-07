@@ -2,8 +2,8 @@
 publish: true
 title: Lagundi
 created: 2026-12-04
-modified: 2026-12-04T20:14:13.184Z
-published: 2026-12-04T20:14:13.184Z
+modified: 2026-12-07T02:15:54.887Z
+published: 2026-12-07T02:15:54.887Z
 aliases:
   - Legundi
   - Pulau Legundi
@@ -17,6 +17,7 @@ color: purple
 coordinates: -5.8269,105.2728
 geo_source: Wikipedia (en) Legundi Island
 icon: book
+image: Attachments/Places/Lagundi.svg
 location:
   - -5.8269
   - 105.2728
@@ -25,7 +26,6 @@ tags:
   - place/literary
   - source/ai/claude
 within: "[[Sunda Strait]]"
-image: Attachments/Places/Lagundi.svg
 ---
 
 # Lagundi
@@ -48,4 +48,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **In the book:** After the Amboyna massacre the English in Batavia live on the Dutch governor-general's sufferance and send scouts to find an island for a new headquarters. Sailing around the southern coastline of Sumatra, they come upon "the low-lying island of Lagundi", which they declare perfectly suited to their needs, though Milton notes it had "an extremely unhealthy climate and no source of fresh water". In October 1624 the English move there, raise the flag and rename it Prince Charles Island; many die of tropical fevers and dysentery, and the survivors "spent as much time digging graves as they did on constructing their warehouse". After a few months they vote to go back, too few to man a ship, and must beg a Dutch captain to carry them to Batavia.
 - **Why it matters:** The failed colony marks how far English fortunes in the East have fallen after Amboyna: with the Spice Islands lost, the best refuge they can find is a waterless island that kills them, and they end up back under Dutch rule.
 - **Real vs. fictional:** Milton gives only the name and "the southern coastline of Sumatra"; the pin is Pulau Legundi (also spelled Lagoendi) in the Sunda Strait at the mouth of Lampung Bay, matched by name.
-- **Read so far:** about 90% (still reading).

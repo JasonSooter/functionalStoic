@@ -2,8 +2,8 @@
 publish: true
 title: Jakarta
 created: 2024-10-04
-modified: 2026-12-04T20:13:43.183Z
-published: 2026-12-04T20:13:43.183Z
+modified: 2026-12-07T02:17:20.373Z
+published: 2026-12-07T02:17:20.373Z
 aliases:
   - Batavia
   - DKI Jakarta
@@ -74,5 +74,5 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **In the book:** Jakarta is "a small port that lay fifty miles to the east of Bantam" when Coen, finding life in [[Bantam]] intolerable, asks its king for leave to build a fort there as the future centre of Dutch activities. The English put up a fortified factory, which the Dutch burn in revenge for Dale's capture of the Black Lion; Sir Thomas Dale then makes a pact with the native ruler to wipe the Dutch out, and Coen writes that he is sitting "in a cage". On 30 December 1618 the English fleet gathers in sight of Jakarta, and the fleets fight "a cruel bloody fight" with "3,000 great shot". Coen sails east for Banda, but Dale stays, bungles the storming of the Dutch fort and sails for India. A caption notes that Coen built his new capital at Batavia "(now Jacarta)".
 - **Batavia:** Coen returns from [[Ambon]] with about a thousand men; though the townspeople outnumber the Dutch more than three to one, their defences crumble, the town is burned, and "By the end of the day Jakarta had ceased to exist." It is rebuilt to Coen's specifications as the "capital" of the Dutch East Indies and renamed Batavia; within a week of his arrival in Java, Coen "had reversed the balance of power". After the conquest of the [[Banda Islands]], whole Bandanese communities are shipped to Batavia to be sold as slaves.
 - **After Amboyna, 1623–1625:** The small English community in Batavia learns of the massacre at [[Fort Victoria (Ambon)|Amboyna]] from two survivors landing in the harbour and protests to the new governor-general, Pieter de Carpentier, who dismisses it coolly while privately faulting the fiscal's methods. Living there on his sufferance, the English send scouts for a new base and in October 1624 flee to [[Lagundi]]; when fever drives them back months later, they are welcomed with "rude cheers and ‘a merciless whipping in the public market place’".
+- **Dutton's audience, c. 1660:** Captain Dutton, sent to take back [[Run (island)|Run]] under the Treaty of Westminster, asks the governor-general in Batavia for leave to sail on. He is welcomed at first, then told he needs a letter in the King's own hand proving he works for the Company, and the governor-general complains that the King "doth renew and ripp open severall ould sores".
 - **Why it matters:** Milton argues that had Dale pressed the attack here he could have seized the Dutch headquarters and then relieved Courthope on [[Run (island)|Run]]; his hesitation lets the Dutch fleet escape intact, "snatching defeat from the jaws of victory", and Batavia becomes the base from which Coen crushes the English in the Spice Islands.
-- **Read so far:** about 90% (still reading).

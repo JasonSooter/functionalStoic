@@ -1,17 +1,12 @@
 ---
 publish: true
+title: Mocha
+created: 2026-11-26
+modified: 2026-12-07T02:16:12.324Z
+published: 2026-12-07T02:16:12.324Z
 aliases:
   - Mokha
   - Al-Makha
-title: Mocha
-created: 2026-11-26
-modified: 2026-11-27T12:31:14.000Z
-published: 2026-11-27T12:31:14.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Mocha.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,11 +15,15 @@ color: purple
 coordinates: 13.3179,43.2501
 geo_source: OSM node 296878736
 icon: book
+image: Attachments/Places/Mocha.svg
 location:
   - 13.3179
   - 43.2501
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Yemen]]"
-image: Attachments/Places/Mocha.svg
 ---
 
 # Mocha
@@ -46,4 +45,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** In 1610 the giant Trades Increase sticks fast on a sandbank off the town, and the governor, the renegade Greek Rejib Aga, at first could not be more welcoming. Then the Turks turn on the English, killing men and chaining the rest; Middleton spends a day in "a dirty dogges kennell under a paire of stairs", his "pillow a stone", before the prisoners are marched inland to [[Sana'a]]. Back in Mocha he gets his guards drunk on smuggled aqua vitae, hides in an empty barrel and is rolled down to the beach and a waiting boat, then blockades the port until the remaining prisoners are freed. Nathaniel Courthope sails with this fleet.
 - **Why it matters:** It is the disaster that wrecks Middleton's great 1610 voyage, the expedition Courthope is one of the few to survive.
-- **Read so far:** about 70% (still reading).

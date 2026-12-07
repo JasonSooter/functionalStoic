@@ -1,17 +1,12 @@
 ---
 publish: true
+title: Mona Island
+created: 2026-11-22
+modified: 2026-12-07T02:14:17.951Z
+published: 2026-12-07T02:14:17.951Z
 aliases:
   - Isla de Mona
   - Mona
-title: Mona Island
-created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Mona Island.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,10 +15,14 @@ color: purple
 coordinates: 18.0867,-67.8894
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Mona Island.svg
 location:
   - 18.0867
   - -67.8894
-image: Attachments/Places/Mona Island.svg
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 ---
 
 # Mona Island
@@ -45,4 +44,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** At the end of Lancaster's first voyage the leaking Edward Bonaventure limps to Mona and most of the crew row ashore; at midnight the ship's carpenter cuts the moorings and sails away. Almost a month later a French ship sees their bonfire and takes them home.
 - **Why it matters:** It is the last disaster of the 1591 voyage, whose losses made London's merchants hesitate before trying again.
-- **Read so far:** about 28% (still reading).

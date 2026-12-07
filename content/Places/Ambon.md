@@ -2,8 +2,8 @@
 publish: true
 title: Ambon
 created: 2026-11-22
-modified: 2026-12-04T08:13:51.821Z
-published: 2026-12-04T08:13:51.821Z
+modified: 2026-12-07T02:13:27.283Z
+published: 2026-12-07T02:13:27.283Z
 aliases:
   - Amboyna
   - Ambon Island
@@ -15,6 +15,7 @@ color: purple
 coordinates: -3.6381,128.1172
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Ambon.svg
 location:
   - -3.6381
   - 128.1172
@@ -23,7 +24,6 @@ tags:
   - place/literary
   - source/ai/claude
 within: "[[Indonesia]]"
-image: Attachments/Places/Ambon.svg
 ---
 
 # Ambon
@@ -50,4 +50,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **In the book:** Middleton is told trade needs the Portuguese garrison's permission and wins it with a letter about peace between England and Spain; before the deal is done, nine Dutch ships arrive, demand the castle and take it after a short bombardment, and Middleton leaves empty-handed.
 - **Amboyna, 1620–1623:** Coen regroups at Amboyna before retaking Jakarta, then chooses the town as his principal headquarters in the Spice Islands and builds a "very stronge castle" there ([[Fort Victoria (Ambon)|Fort Victoria]]). The small English factory is in the town, with other factors at the villages of Hitu and Larica, eighteen men in all under Gabriel Towerson. In February 1623 they are arrested and tortured in the castle on charges of plotting to seize it.
 - **Why it matters:** It shows the Dutch displacing the Portuguese and shutting the English out of the clove trade, which drives them towards the Bandas; two decades later the island is where the English presence in the Spice Islands is crushed.
-- **Read so far:** about 86% (still reading).

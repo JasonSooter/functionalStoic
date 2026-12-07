@@ -1,17 +1,12 @@
 ---
 publish: true
+title: James Bay
+created: 2026-11-26
+modified: 2026-12-07T02:13:22.179Z
+published: 2026-12-07T02:13:22.179Z
 aliases:
   - Hudson Bay
   - Hudson Strait
-title: James Bay
-created: 2026-11-26
-modified: 2026-11-27T12:31:14.000Z
-published: 2026-11-27T12:31:14.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/James Bay.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -21,11 +16,15 @@ coordinates: 53.5,-80.5
 geo_note: approximate (the bay's representative point)
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/James Bay.svg
 location:
   - 53.5
   - -80.5
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Canada]]"
-image: Attachments/Places/James Bay.svg
 ---
 
 # James Bay
@@ -47,4 +46,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** On his last voyage Hudson passes through John Davis's "furious overfall", later Hudson Strait, into the great bay and believes he has "won the passage" to the Spice Islands. Forced to winter in James Bay, the crew turns: Hudson is "seized by two men, pinioned with a rope, and cast into the ship’s shallop" with seven supporters, "without food, drink, fire, clothing or other necessaries". With him dies the hope of a North-West Passage to the spices.
 - **Why it matters:** It ends Hudson's story and the dream of a northern short-cut, leaving the spice race to be fought in the East.
-- **Read so far:** about 70% (still reading).

@@ -2,8 +2,8 @@
 publish: true
 title: Lonthor
 created: 2026-12-04
-modified: 2026-12-04T08:15:34.515Z
-published: 2026-12-04T08:15:34.515Z
+modified: 2026-12-07T02:14:57.374Z
+published: 2026-12-07T02:14:57.374Z
 aliases:
   - Lonthoir
   - Lontor
@@ -15,6 +15,7 @@ color: purple
 coordinates: -4.5488,129.8799
 geo_source: OSM node 1308650790 (Nominatim)
 icon: book
+image: Attachments/Places/Lonthor.svg
 location:
   - -4.5488
   - 129.8799
@@ -23,7 +24,6 @@ tags:
   - place/literary
   - source/ai/claude
 within: "[[Banda Islands]]"
-image: Attachments/Places/Lonthor.svg
 ---
 
 # Lonthor
@@ -45,4 +45,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** In spring 1621 Coen's invasion force turns on Great Banda, "the greatest and richest iland of all the iles of Banda", where Lonthor's three lines of fortification are lined with cannon and muskets. Coen lands his men at several points; they scale the sea cliffs and by the end of the first day hold most of the lowlands, helped by Bandanese who are bribed to betray positions such as Lakoy and Orantatta. Lonthor falls "after a tough struggle on the evening of the second day", for six Dutch dead and twenty-seven wounded.
 - **Why it matters:** The fall of Lonthor breaks the last organised resistance in the Bandas and opens the way to the surrender, executions and deportations that give the Dutch the nutmeg islands outright.
-- **Read so far:** about 86% (still reading).

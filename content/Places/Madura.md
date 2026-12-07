@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - Madura Island
 title: Madura
 created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Madura.svg
+modified: 2026-12-07T02:15:58.895Z
+published: 2026-12-07T02:15:58.895Z
+aliases:
+  - Madura Island
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,11 +15,15 @@ coordinates: -7.06,113.4
 geo_note: approximate (island representative point)
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Madura.svg
 location:
   - -7.06
   - 113.4
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Indonesia]]"
-image: Attachments/Places/Madura.svg
 ---
 
 # Madura
@@ -46,4 +45,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** setting
 - **In the book:** As Houtman's ships pass Madura, the local prince comes out with a flotilla of boats to show friendship; the suspicious Dutch open fire, setting off a general massacre in which the prince and all but twenty of his men are killed.
 - **Why it matters:** It is the starkest example of the brutality and paranoia of the first Dutch voyage.
-- **Read so far:** about 28% (still reading).

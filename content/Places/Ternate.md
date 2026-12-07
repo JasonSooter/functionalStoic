@@ -2,13 +2,8 @@
 publish: true
 title: Ternate
 created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Ternate.svg
+modified: 2026-12-07T02:15:35.793Z
+published: 2026-12-07T02:15:35.793Z
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -18,11 +13,15 @@ color: purple
 coordinates: 0.78,127.3819
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Ternate.svg
 location:
   - 0.78
   - 127.3819
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Indonesia]]"
-image: Attachments/Places/Ternate.svg
 ---
 
 # Ternate
@@ -44,4 +43,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** A viceroy from Ternate persuades Drake away from Portuguese-leaning Tidore; the King of Ternate comes out to Drake's ship with ceremony and cannon fire and lets the English buy whatever spices they need, and Drake's overloaded ship has to jettison cannon and three tons of cloves to get off a shoal. Years later Henry Middleton rescues the king's boat from pursuing pirates and gets him to sign a treaty with King James, though the king has a secret agreement with the Dutch.
 - **Why it matters:** It is England's first real contact with a spice-producing ruler, and the later scene shows how far the Dutch already dominate the Moluccas.
-- **Read so far:** about 28% (still reading).

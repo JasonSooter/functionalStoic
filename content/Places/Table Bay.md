@@ -2,13 +2,8 @@
 publish: true
 title: Table Bay
 created: 2026-11-22
-modified: 2026-11-22T20:27:26.000Z
-published: 2026-11-22T20:27:26.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Table Bay.svg
+modified: 2026-12-07T02:15:49.054Z
+published: 2026-12-07T02:15:49.054Z
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -19,11 +14,15 @@ coordinates: -33.85,18.45
 geo_note: approximate (bay representative point)
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Table Bay.svg
 location:
   - -33.85
   - 18.45
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Cape Town]]"
-image: Attachments/Places/Table Bay.svg
 ---
 
 # Table Bay
@@ -45,4 +44,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** journey waypoint
 - **In the book:** On Lancaster's first voyage the scurvy-ridden ships put in at Table Bay, the usual port of call for ships rounding the Cape; the crew barter knives for cattle and sheep, hunt seals and penguins, and find fewer than two hundred men still sound, so the Merchant Royal is sent home. On the Company's first voyage in 1601 Lancaster returns there for seven weeks to barter for fresh meat, the crew again viewing the local people with contempt.
 - **Why it matters:** It shows the resupply stop the long voyages depended on, and the toll the outward passage took.
-- **Read so far:** about 28% (still reading).

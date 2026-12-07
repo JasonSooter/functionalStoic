@@ -2,13 +2,8 @@
 publish: true
 title: Moscow
 created: 2015-11-28
-modified: 2026-11-28T08:13:18.000Z
-published: 2026-11-28T08:13:18.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Moscow.svg
+modified: 2026-12-07T02:15:24.176Z
+published: 2026-12-07T02:15:24.176Z
 aliases: []
 books:
   - Successful People Start Before They Feel Ready
@@ -24,6 +19,10 @@ image: Attachments/Places/Moscow.svg
 location:
   - 55.7558
   - 37.6178
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Russia]]"
 ---
 
@@ -39,7 +38,7 @@ Capital of Russia. It appears in Giles Milton's _Nathaniel's Nutmeg_, where Rich
 | [[Nathaniel's Nutmeg — Reader's Companion\|Nathaniel's Nutmeg]] | Giles Milton | journey waypoint | Chancellor reaches Ivan the Terrible's court overland from the White Sea and wins trading privileges for London. |
 | [[How to Know a Person]] | David Brooks | setting | With tanks in the streets in 1991, Brooks keeps asking a 94-year-old woman "And then what happened?" |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.7558\&mlon=37.6178#map=16/55.7558/37.6178) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=55.7558,37.6178)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=55.7558&mlon=37.6178#map=16/55.7558/37.6178) · [Google Maps](https://www.google.com/maps/search/?api=1&query=55.7558,37.6178)
 
 ## Sub-places
 
@@ -54,7 +53,6 @@ Capital of Russia. It appears in Giles Milton's _Nathaniel's Nutmeg_, where Rich
 - [[Saint Basil's Cathedral]]
 
 ## Successful People Start Before They Feel Ready — James Clear (2012)
-
 Source: [Original](http://jamesclear.com/successful-people-start-before-they-feel-ready?__s=opxsejwkn4yzqzgashdp) · [Readwise highlight](https://read.readwise.io/read/01m5fye4hqj0gg9etas71svd3j)
 
 > Two weeks ago, I walked into a conference room in Moscow, Russia and sat down ten feet from Branson.
@@ -72,10 +70,8 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** journey waypoint
 - **In the book:** Richard Chancellor, who fares better than the frozen Willoughby, anchors in the White Sea near present-day Archangel and travels overland to Moscow. He finds the city "very rude", its houses of timber, but is won over by the splendour of Ivan the Terrible's court and banquet, and Ivan sends him home with a letter granting trading privileges to London's merchants.
 - **Why it matters:** Chancellor's visit gives rise to the Muscovy Company, which the book presents as a forerunner of the East India Company; his survival is the counterpoint to Willoughby's fate.
-- **Read so far:** about 28% (still reading).
 
 ## How to Know a Person — David Brooks (2023)
-
 Source: [[How to Know a Person]] · [Original](https://www.penguinrandomhouse.com/books/652822/how-to-know-a-person-by-david-brooks/) · [Readwise highlight](https://read.readwise.io/read/01m8gkd58jd68x5rb2bfbn1tem)
 
 > One of the greatest interviews of my life happened in Moscow. It was 1991. Tanks were in the streets. The whole city was in turmoil, and the Democratic Reform Movement was vying with the Soviet old guard.

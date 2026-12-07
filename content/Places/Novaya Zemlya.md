@@ -2,13 +2,8 @@
 publish: true
 title: Novaya Zemlya
 created: 2026-11-26
-modified: 2026-11-27T12:31:14.000Z
-published: 2026-11-27T12:31:14.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Novaya Zemlya.svg
+modified: 2026-12-07T02:14:06.026Z
+published: 2026-12-07T02:14:06.026Z
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -16,14 +11,19 @@ categories:
   - "[[Places]]"
 color: purple
 coordinates: 74.75,57.95
-geo_note: approximate (the archipelago's representative point; Barents's wintering site was on the north-east coast)
+geo_note: approximate (the archipelago's representative point; Barents's wintering
+  site was on the north-east coast)
 geo_source: Wikipedia (en)
 icon: book
+image: Attachments/Places/Novaya Zemlya.svg
 location:
   - 74.75
   - 57.95
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Russia]]"
-image: Attachments/Places/Novaya Zemlya.svg
 ---
 
 # Novaya Zemlya
@@ -45,4 +45,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** setting
 - **In the book:** The third Dutch attempt on the North-East Passage sails in 1596. Trapped in the ice, the crew builds a shelter of logs and driftwood, "so well constructed that it was still standing three centuries later", and hibernates for eight months. In January they crown the ship's constable "King of Novaya Zemlya"; in February they shoot a polar bear. When the ice thaws in June the ship is crushed, and the survivors build two small craft to escape.
 - **Why it matters:** It shows how far the Dutch and English would go to reach the spices by a northern route, and it introduces Heemskerck, who later sails to the Banda Islands.
-- **Read so far:** about 70% (still reading).

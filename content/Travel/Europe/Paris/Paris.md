@@ -2,8 +2,8 @@
 publish: true
 title: Paris
 created: 2026-07-17T14:36:02.899Z
-modified: 2026-11-30T17:17:17.594Z
-published: 2026-11-30T17:17:17.594Z
+modified: 2026-12-07T02:17:41.703Z
+published: 2026-12-07T02:17:41.703Z
 books:
   - Neither Here Nor There
   - "[[How '15-Minute Cities' Will Change the Way We Socialise]]"
@@ -76,6 +76,7 @@ Capital of [[France]]. Each `geo:` link below is a separate map marker in Map Vi
 - [[Louvre]]
 - [[Luxembourg Gardens]]
 - [[Palais-Royal]]
+- [[Paris Gare de Lyon]]
 - [[Place de la Bastille]]
 - [[Place de la Concorde]]
 - [[Rives de Seine]]

@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - Manna-hata
 title: Manhattan
 created: 2016-07-30
-modified: 2026-11-28T05:15:28.000Z
-published: 2026-11-28T05:15:28.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Manhattan.svg
+modified: 2026-12-07T02:15:10.735Z
+published: 2026-12-07T02:15:10.735Z
+aliases:
+  - Manna-hata
 books:
   - The iPhone Thought Experiment
   - "How To Be A Time Lord: Time Management Techniques To Try"
@@ -26,6 +21,10 @@ image: Attachments/Places/Manhattan.svg
 location:
   - 40.7127
   - -74.0059
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[New York City]]"
 ---
 
@@ -42,7 +41,7 @@ Island borough at the heart of New York City. Henry Hudson lands here in 1609 in
 | Abundance | Ezra Klein & Derek Thompson | subject | Once where Horace Greeley made his fortune, now a 'luxury product' that young families can't afford. |
 | [[Nathaniel's Nutmeg — Reader's Companion\|Nathaniel's Nutmeg]] | Giles Milton | turning point | Hudson goes ashore at "Manna-hata" in 1609; the Dutch shacks on its tip become New Netherland, tied to the Banda Islands. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7127\&mlon=-74.0059#map=11/40.7127/-74.0059) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=40.7127,-74.0059)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=40.7127&mlon=-74.0059#map=11/40.7127/-74.0059) · [Google Maps](https://www.google.com/maps/search/?api=1&query=40.7127,-74.0059)
 
 ## Sub-places
 
@@ -96,7 +95,6 @@ Island borough at the heart of New York City. Henry Hudson lands here in 1609 in
 - [[Whitney Museum]]
 
 ## The iPhone Thought Experiment — Wait But Why (2024)
-
 Source: [Original](https://waitbutwhy.com/table/iphone-thought-experiment) · [Readwise highlight](https://read.readwise.io/read/01m5jvp2213y057gxr0zvxckge)
 
 > I, for one, would be standing naked on a foresty and very crowded Manhattan island:
@@ -106,7 +104,6 @@ Source: [Original](https://waitbutwhy.com/table/iphone-thought-experiment) · [R
 - **Why it matters:** Main concrete setting of the thought experiment; its character (crowded, salty river, no farming) drives the argument.
 
 ## How To Be A Time Lord: Time Management Techniques To Try — Dennis R. Mortensen (2017)
-
 Source: [Original](https://blog.trello.com/time-management-techniques) · [Readwise highlight](https://read.readwise.io/read/01m5k5qa8atj2mr0efanr6w2tg)
 
 > I walk the full length of Manhattan, which takes me short of three hours.
@@ -116,17 +113,15 @@ Source: [Original](https://blog.trello.com/time-management-techniques) · [Readw
 - **Why it matters:** The walk through the city is the piece's main concrete technique and the setting where the author's thinking time happens.
 
 ## Abundance — Ezra Klein & Derek Thompson (2025)
-
 Source: [Original](https://openlibrary.org/works/OL44034521W) · [Readwise highlight](https://read.readwise.io/read/01m5m77mx8egq3hf3wvhctkq49)
 
-> What they typically cannot do is follow Horace Greeley’s example and build a life in Manhattan, where the median home now sells for \$1.1 million.
+> What they typically cannot do is follow Horace Greeley’s example and build a life in Manhattan, where the median home now sells for $1.1 million.
 
 - **Role:** subject
-- **In the book:** Chapter 1 opens with Horace Greeley, who urged others west but built his own life in New York. The authors say a young family today can't follow his example in Manhattan, where the median home sells for \$1.1 million. They cite research showing New York once paid high wages even after living costs, and Michael Bloomberg calling the city "a luxury product".
+- **In the book:** Chapter 1 opens with Horace Greeley, who urged others west but built his own life in New York. The authors say a young family today can't follow his example in Manhattan, where the median home sells for $1.1 million. They cite research showing New York once paid high wages even after living costs, and Michael Bloomberg calling the city "a luxury product".
 - **Why it matters:** It is the book's lead example of a superstar city that has turned from a ladder of opportunity into a place you go to spend a fortune rather than make one.
 
 ## Nathaniel's Nutmeg — Giles Milton (1999)
-
 Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] · [Original](https://openlibrary.org/works/OL1970050W) · [Readwise highlight](https://read.readwise.io/read/01m8efcjadshqqatxqerfn3fcy)
 
 > Some six months after leaving Holland, and more than four thousand miles from where he was supposed to be, Hudson had arrived at the island of Manhattan.
@@ -134,4 +129,3 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 - **Role:** turning point
 - **In the book:** In September 1609 the Half Moon reaches "that side of the river that is called Manna-hata". In a fragment of his journal Hudson describes being paddled ashore by an elderly man to a house holding stores of corn and beans, and writes: "The land is the finest for cultivation that I ever in my life set foot upon." Milton retells the missionary Heckewelder's story that the name comes from a drinking bout on board, _manahactanienk_, "the island of general intoxication". Within a few years the Dutch "had built a couple of shacks on the island’s southern tip", which become New Netherland; later Peter Minuit buys the island and [[Fort Amsterdam]] is built.
 - **Why it matters:** Milton's point is that the island's "future would be inextricably entwined with the nutmeg-producing Banda Islands", the twist the book is building to.
-- **Read so far:** about 70% (still reading).
