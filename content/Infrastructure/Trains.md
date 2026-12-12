@@ -1,18 +1,16 @@
 ---
 publish: true
-permalink: Urban-Planning/Trains
 title: Trains
 created: 2026-09-26T05:11:47.000Z
-modified: 2026-11-08T11:23:37.021Z
-published: 2026-11-08T11:23:37.021Z
-tags:
-  - infrastructure
-  - infrastructure/trains
-socialImage: Attachments/Trains Hero.jpg
+modified: 2026-12-12T20:43:04.000Z
+published: 2026-12-12T20:43:04.000Z
 date created: 2025-02-23T20:36:45-07:00
 date modified: 2026-10-18T17:02:53+02:00
 linter-yaml-title-alias: Trains
-image: Attachments/Trains Hero.jpg
+tags:
+  - infrastructure
+  - infrastructure/trains
+image: Attachments/Site Headers/Trains Hero.jpg
 ---
 
 # Trains
@@ -28,6 +26,7 @@ A big part of why we moved to Germany: a country where the train is a real alter
 ## Changelog
 
 - 2026-09-26: Moved from Urban Planning to Infrastructure and made a branch hub. Scope: long-distance and freight; city transit split out to [[Public Transit]]. Added `permalink: Urban-Planning/Trains` so the old public Quartz URL keeps working.
+- 2026-12-12: Removed the permalink so the page sits under Infrastructure in the sidebar; the old `/urban-planning/trains` URL still redirects here (site `vercel.json`).
 
 ## Resources
 
@@ -37,6 +36,7 @@ A big part of why we moved to Germany: a country where the train is a real alter
 
 > [!question] Title
 > Contents
+> 
 
 ## Content
 
