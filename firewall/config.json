@@ -37,6 +37,30 @@
           "action": "deny"
         }
       }
+    },
+    {
+      "name": "Let feed readers fetch the RSS feeds",
+      "description": "Skip Bot Protection on /feed.xml and /index.xml; runs after the crawler deny rule.",
+      "active": true,
+      "conditionGroup": [
+        {
+          "conditions": [
+            {
+              "type": "path",
+              "op": "inc",
+              "value": [
+                "/feed.xml",
+                "/index.xml"
+              ]
+            }
+          ]
+        }
+      ],
+      "action": {
+        "mitigate": {
+          "action": "bypass"
+        }
+      }
     }
   ]
 }
