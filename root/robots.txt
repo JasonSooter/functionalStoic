@@ -1,0 +1,23 @@
+# This site is not open to crawlers: search engines, AI crawlers and scrapers
+# are all asked to stay out (and are blocked by the Vercel Firewall; see
+# firewall/config.json in the site's repository).
+#
+# Link-preview fetchers may read pages, so a shared link still shows its
+# title, description and image.
+
+User-agent: facebookexternalhit
+User-agent: Twitterbot
+User-agent: Slackbot
+User-agent: Slackbot-LinkExpanding
+User-agent: LinkedInBot
+User-agent: Discordbot
+User-agent: TelegramBot
+User-agent: WhatsApp
+User-agent: SkypeUriPreview
+User-agent: redditbot
+User-agent: Mastodon
+User-agent: Bluesky
+Allow: /
+
+User-agent: *
+Disallow: /

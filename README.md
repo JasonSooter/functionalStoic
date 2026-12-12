@@ -13,6 +13,8 @@ The content and configuration of [jasonsooter.com](https://www.jasonsooter.com),
 | `.quartz-version` | The Quartz release to build with; Renovate opens a PR for each new release |
 | `scripts/vercel-install.sh`, `scripts/vercel-build.sh` | Fetch the engine, apply the overrides, build to `public/` |
 | `scripts/render-place-previews.mjs`, `fonts/` | Render the link-preview PNG for each SVG page image (the place heroes) that has none, cached by SVG hash; see `fonts/README.md` |
+| `root/` | Files served from the site root that Quartz doesn't generate (`robots.txt`), copied into `public/` after the build |
+| `firewall/config.json`, `scripts/apply-firewall.sh` | The Vercel Firewall configuration (crawler blocking); see below |
 
 ## Build locally
 
@@ -29,6 +31,14 @@ To serve while editing, pass Quartz's flags through the build script (a plain `n
 npm run install-quartz
 npm run build -- --serve
 ```
+
+## Crawlers
+
+The site is closed to crawlers: search engines, AI crawlers, SEO tools and scraping libraries. Link-preview fetchers (Facebook/iMessage, X, Slack, LinkedIn, Discord, Telegram, WhatsApp…) are still let in, so a shared link keeps its preview. Three layers:
+
+- `root/robots.txt` disallows everything except the link-preview agents, and every response carries `X-Robots-Tag: noindex, …` (`vercel.json`).
+- The Vercel Firewall enforces it: the managed AI Bots ruleset denies AI crawlers, Bot Protection challenges non-browser traffic (verified link-preview bots pass), and a custom rule denies the user agents listed in `firewall/config.json`.
+- The firewall isn't part of the deployment. Change it by editing `firewall/config.json` and running `sh scripts/apply-firewall.sh`, which replaces the project's whole firewall configuration.
 
 ## Upgrading Quartz
 

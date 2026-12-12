@@ -1,0 +1,42 @@
+{
+  "firewallEnabled": true,
+  "managedRules": {
+    "ai_bots": {
+      "active": true,
+      "action": "deny"
+    },
+    "bot_protection": {
+      "active": true,
+      "action": "challenge"
+    }
+  },
+  "rules": [
+    {
+      "name": "Deny search, SEO and AI crawlers",
+      "description": "Block crawlers by user agent; link-preview fetchers stay allowed.",
+      "active": true,
+      "conditionGroup": [
+        {
+          "conditions": [
+            {
+              "type": "user_agent",
+              "op": "re",
+              "value": "(googlebot|google-inspectiontool|googleother|google-extended|storebot-google|adsbot-google|mediapartners-google|apis-google|feedfetcher-google|bingbot|bingpreview|msnbot|adidxbot|yandex|baiduspider|duckduckbot|duckassistbot|applebot|slurp|sogou|exabot|seznambot|qwantify|qwantbot|petalbot|naverbot|yeti/|mojeek|coccocbot|ahrefs|semrush|mj12bot|dotbot|rogerbot|blexbot|dataforseo|serpstat|barkrowler|megaindex|seekport|ccbot|gptbot|chatgpt-user|oai-searchbot|claudebot|claude-user|claude-searchbot|anthropic-ai|perplexity|bytespider|amazonbot|meta-externalagent|meta-externalfetcher|facebookbot|diffbot|cohere-ai|youbot|imagesiftbot|omgili|timpibot|ai2bot|webzio|scrapy|python-requests|python-urllib|aiohttp|go-http-client|okhttp|axios/|node-fetch|httpx|headlesschrome|phantomjs|selenium|puppeteer|playwright)"
+            },
+            {
+              "type": "user_agent",
+              "op": "re",
+              "neg": true,
+              "value": "(facebookexternalhit|twitterbot|slackbot|linkedinbot|discordbot|telegrambot|whatsapp|skypeuripreview|redditbot|mastodon|bluesky)"
+            }
+          ]
+        }
+      ],
+      "action": {
+        "mitigate": {
+          "action": "deny"
+        }
+      }
+    }
+  ]
+}

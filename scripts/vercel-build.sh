@@ -63,6 +63,9 @@ fi
 npx quartz build --config "$SITE/quartz.config.yaml" -d "$SITE/content" -o "$SITE/public" "$@"
 cd "$SITE"
 
+# Files served from the site root that Quartz doesn't generate (robots.txt).
+cp -R root/. public/
+
 # Fail rather than deploy a site without its favicon and social images: Quartz
 # silently skips quartz/static when the engine sits under an ignored path
 # without its own git root (see vercel-install.sh).
