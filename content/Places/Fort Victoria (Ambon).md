@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Fort Victoria
-created: 2026-12-04
-modified: 2026-12-07T02:13:57.253Z
-published: 2026-12-07T02:13:57.253Z
 aliases:
   - Amboyna Castle
   - Fort Nieuw Victoria
   - Benteng Victoria
+title: Fort Victoria
+created: 2026-12-04
+modified: 2026-12-07T02:13:57.000Z
+published: 2026-12-07T02:13:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Fort Victoria (Ambon).svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -16,15 +21,11 @@ color: purple
 coordinates: -3.6926,128.1823
 geo_source: Wikidata Q2488326
 icon: book
-image: Attachments/Places/Fort Victoria (Ambon).svg
 location:
   - -3.6926
   - 128.1823
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Ambon]]"
+image: Attachments/Places/Fort Victoria (Ambon).svg
 ---
 
 # Fort Victoria

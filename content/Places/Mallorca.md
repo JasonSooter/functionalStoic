@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mallorca
-created: 2026-10-20T01:30:03.000Z
-modified: 2026-12-02T08:15:58.313Z
-published: 2026-12-02T08:15:58.313Z
 aliases:
   - Majorca
   - Malle
+title: Mallorca
+created: 2026-12-01
+modified: 2026-12-02T08:15:58.000Z
+published: 2026-12-02T08:15:58.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mallorca.svg
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 39.6167
   - 2.9758
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Mallorca.svg
 ---
 
@@ -30,11 +31,13 @@ image: Attachments/Places/Mallorca.svg
 Largest of the Balearic Islands, Spain (see the Travel note [[Spain]]). In _German Men Sit Down to Pee_ it is "Malle", the German holiday island jokingly called Germany's 17th federal state.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | subject | "Malle", the sunny but still fairly German island millions of Germans holiday on every summer. |
 
 ## Sub-places
+
 - [[Puig de Randa]]
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)

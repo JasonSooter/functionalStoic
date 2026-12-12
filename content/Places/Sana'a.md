@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Sana'a
-created: 2026-11-26
-modified: 2026-12-07T02:14:39.989Z
-published: 2026-12-07T02:14:39.989Z
 aliases:
   - Sanaa
   - Taiz
+title: Sana'a
+created: 2026-11-26
+modified: 2026-12-07T02:14:40.000Z
+published: 2026-12-07T02:14:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sana'a.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -15,15 +20,11 @@ color: purple
 coordinates: 15.3539,44.2059
 geo_source: OSM node 258013552
 icon: book
-image: Attachments/Places/Sana'a.svg
 location:
   - 15.3539
   - 44.2059
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Yemen]]"
+image: Attachments/Places/Sana'a.svg
 ---
 
 # Sana'a

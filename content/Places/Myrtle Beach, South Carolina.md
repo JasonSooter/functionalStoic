@@ -1,20 +1,20 @@
 ---
 publish: true
-title: Myrtle Beach, South Carolina
-created: 2026-11-30T08:14:42.897Z
-modified: 2026-11-30T08:14:42.897Z
-published: 2026-11-30T08:14:42.897Z
 aliases:
   - Myrtle Beach
+title: Myrtle Beach, South Carolina
+created: 2026-11-30T08:14:43.000Z
+modified: 2026-11-30T08:14:43.000Z
+published: 2026-11-30T08:14:43.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[South Carolina]]"
 ---
 

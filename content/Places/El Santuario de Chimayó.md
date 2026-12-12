@@ -1,13 +1,18 @@
 ---
 publish: true
-title: El Santuario de Chimayó
-created: 2026-06-14
-modified: 2026-11-30T20:19:38.921Z
-published: 2026-11-30T20:19:38.921Z
 aliases:
   - Santuario de Chimayó
   - Chimayó
   - Santo Niño Chapel
+title: El Santuario de Chimayó
+created: 2026-06-14
+modified: 2026-11-30T20:19:39.000Z
+published: 2026-11-30T20:19:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/El Santuario de Chimayó.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 35.9897
   - -105.9272
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[New Mexico]]"
 image: Attachments/Places/El Santuario de Chimayó.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/El Santuario de Chimayó.svg
 Small adobe pilgrimage church in Chimayó, in the hills north of Santa Fe, [[New Mexico]]. In _Wanderlust_ it is the goal of the Good Friday pilgrimage Rebecca Solnit walks, and her chapter on pilgrimage is built around it.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | subject | Solnit walks cross-country from north of Santa Fe to the Santuario on Good Friday, joining thousands of pilgrims to its holy dirt. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8q1h0x9jrhd8x5tvvyf6apj)
 
 > The Santuario is in the southern end of Chimayó, on its own little unpaved plaza past a street of crumbling adobe houses and shops with hand-lettered signs and chile _ristras._

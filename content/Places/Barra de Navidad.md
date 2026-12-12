@@ -2,8 +2,13 @@
 publish: true
 title: Barra de Navidad
 created: 2026-11-28
-modified: 2026-11-30T05:16:28.844Z
-published: 2026-11-30T05:16:28.844Z
+modified: 2026-11-30T05:16:29.000Z
+published: 2026-11-30T05:16:29.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Barra de Navidad.svg
 aliases: []
 books:
   - Kerplunk!
@@ -16,10 +21,6 @@ icon: book
 location:
   - 19.203
   - -104.683
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Jalisco]]"
 image: Attachments/Places/Barra de Navidad.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Barra de Navidad.svg
 Small fishing town on the Pacific coast of [[Jalisco]], Mexico. In Patrick McManus's _Kerplunk!_ it is where an aged guide's motor dies a few feet from the rocks.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Kerplunk! | Patrick F. McManus | setting | A guided fishing trip from the town nearly ends on the rocks; the catch is traded for garlic-shrimp dinners. |
 
 ## Kerplunk! — Patrick F. McManus (2007)
+
 Source: [Original](https://www.simonandschuster.com/books/Kerplunk!/Patrick-F-McManus/9780743280501) · [Readwise highlight](https://read.readwise.io/read/01m8ne0sr1sm82h034wf4221sy)
 
 > One time I took two of my daughters, aged twelve and sixteen at the time, on a guided fishing trip out from the little town of Barra de Navidad.

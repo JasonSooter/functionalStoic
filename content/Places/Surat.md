@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Surat
-created: 2026-11-26
-modified: 2026-12-07T02:16:02.847Z
-published: 2026-12-07T02:16:02.847Z
 aliases:
   - River Tapti
+title: Surat
+created: 2026-11-26
+modified: 2026-12-07T02:16:03.000Z
+published: 2026-12-07T02:16:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Surat.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Surat.svg
 location:
   - 21.2095
   - 72.8317
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[India]]"
 ---
 

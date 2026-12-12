@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Santa Fe Plaza
-created: 2026-06-14
-modified: 2026-11-30T20:19:38.941Z
-published: 2026-11-30T20:19:38.941Z
 aliases:
   - the Plaza (Santa Fe)
+title: Santa Fe Plaza
+created: 2026-06-14
+modified: 2026-11-30T20:19:39.000Z
+published: 2026-11-30T20:19:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Santa Fe Plaza.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 35.6874
   - -105.9385
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Santa Fe, New Mexico]]"
 image: Attachments/Places/Santa Fe Plaza.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Santa Fe Plaza.svg
 The old central plaza of [[Santa Fe, New Mexico|Santa Fe]]. In _Wanderlust_ it is where low riders once cruised in a car-borne version of the Hispanic paseo.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | backdrop | Low riders cruised the plaza until the city made it a one-way roundabout; Meridel's 1980 photo show brought them back. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8q1h2hx6j42bgz6vvnzc888)
 
 > At that time the subculture was booming, and the cars would slowly cruise the old plaza at the center of Santa Fe.

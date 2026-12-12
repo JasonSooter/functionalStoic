@@ -1,29 +1,28 @@
 ---
 publish: true
-title: Goose Creek School
-created: 2026-11-28
-modified: 2026-11-30T05:16:37.468Z
-published: 2026-11-30T05:16:37.468Z
 aliases:
   - Goose Creek
+title: Goose Creek School
+created: 2026-11-28
+modified: 2026-11-30T05:16:37.000Z
+published: 2026-11-30T05:16:37.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Goose Creek School.svg
 books:
   - Kerplunk!
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 48.4547,-116.968
-geo_note: approximate (east end of Goose Creek, taken as its confluence with the West
-  Branch of Priest River, where patrickfmcmanus.com places the school; the building
-  is gone)
+geo_note: approximate (east end of Goose Creek, taken as its confluence with the West Branch of Priest River, where patrickfmcmanus.com places the school; the building is gone)
 geo_source: OSM relation 19128132
 icon: book
 location:
   - 48.4547
   - -116.968
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Idaho]]"
 image: Attachments/Places/Goose Creek School.svg
 ---
@@ -33,11 +32,13 @@ image: Attachments/Places/Goose Creek School.svg
 Former one-room log school where Goose Creek meets the West Branch of Priest River in north Idaho. In _Kerplunk!_ it is where McManus's mother taught and the family sat out a winter that felt like eighteen months.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Kerplunk! | Patrick F. McManus | setting | The family lives at the remote log school his mother teaches; creek water by bucket, a sled hill, a long winter. |
 
 ## Kerplunk! — Patrick F. McManus (2007)
+
 Source: [Original](https://www.simonandschuster.com/books/Kerplunk!/Patrick-F-McManus/9780743280501) · [Readwise highlight](https://read.readwise.io/read/01m8ne0ws34pvcn7t89cww70v2)
 
 > It was then that my mother decided we could risk a drive into the roaring metropolis of Priest River, located about five hundred miles from the Goose Creek School.

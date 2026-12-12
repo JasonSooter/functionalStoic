@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Vido
-created: 2026-12-05
-modified: 2026-12-05T20:12:16.008Z
-published: 2026-12-05T20:12:16.008Z
 aliases:
   - Vido Island
   - Ptychia
+title: Vido
+created: 2026-12-05
+modified: 2026-12-05T20:12:16.000Z
+published: 2026-12-05T20:12:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Vido.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 39.6417
   - 19.925
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Vido.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Vido.svg
 Small island off Corfu Town, used as the local prison island in the 1930s. In _My Family and Other Animals_ it is where the friendly weekend convict who gives Gerry his gull is serving his sentence.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[My Family and Other Animals]] | Gerald Durrell | backstory | A trusted convict from Vido, home for the weekend by boat, gives Gerry a tame black-backed gull |
 
 ## My Family and Other Animals — Gerald Durrell (1956)
+
 Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomhouse.com/books/289004/my-family-and-other-animals-by-gerald-durrell/) · [Readwise highlight](https://read.readwise.io/read/01m93xanq5vtq9zmqy8z7z83fj)
 
 > The reply puzzled me, for Vido was a tiny islet lying off the town of Corfu, and as far as I knew it had no one on it at all except convicts and warders, for it was the local prison island.

@@ -2,8 +2,13 @@
 publish: true
 title: Sylt
 created: 2026-12-01
-modified: 2026-12-02T08:16:10.245Z
-published: 2026-12-02T08:16:10.245Z
+modified: 2026-12-02T08:16:10.000Z
+published: 2026-12-02T08:16:10.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sylt.svg
 aliases: []
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 54.9
   - 8.3333
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Schleswig-Holstein]]"
 image: Attachments/Places/Sylt.svg
 ---
@@ -29,6 +30,7 @@ image: Attachments/Places/Sylt.svg
 Germany's northernmost island, in the North Sea off [[Schleswig-Holstein]]. In _German Men Sit Down to Pee_ it heads the list of North Sea beaches where even sandcastles come with rules.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | backdrop | On Sylt sandcastles are banned outright: the North Sea coast's beach bureaucracy at its most extreme. |

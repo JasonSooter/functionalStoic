@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Warmoesstraat
-created: 2026-11-22
-modified: 2026-12-07T02:16:03.103Z
-published: 2026-12-07T02:16:03.103Z
 aliases:
   - Warmoestraat
+title: Warmoesstraat
+created: 2026-11-22
+modified: 2026-12-07T02:16:03.000Z
+published: 2026-12-07T02:16:03.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Warmoesstraat.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Warmoesstraat.svg
 location:
   - 52.3755
   - 4.8981
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Amsterdam]]"
 ---
 

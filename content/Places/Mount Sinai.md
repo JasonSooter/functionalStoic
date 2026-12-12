@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mount Sinai
-created: 2026-06-14
-modified: 2026-11-30T23:21:34.668Z
-published: 2026-11-30T23:21:34.668Z
 aliases:
   - Mountain of God
   - Jebel Musa
+title: Mount Sinai
+created: 2026-06-14
+modified: 2026-11-30T23:21:35.000Z
+published: 2026-11-30T23:21:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Sinai.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 28.5394
   - 33.9754
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Egypt]]"
 image: Attachments/Places/Mount Sinai.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Mount Sinai.svg
 Mountain in the Sinai Peninsula, [[Egypt]], revered as the mountain where Moses received the Law. In _Wanderlust_ it is the peak the fourth-century pilgrim Egeria climbs on foot as a profession of faith.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | journey waypoint | The pilgrim Egeria climbs the "Mountain of God" straight up, an early example of walking up a mountain as an act of faith. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8qbrf932ed09gf0yk37ct0r)
 
 > She and her unnamed companions scaled the nearly 9,000-foot peak of Mount Sinai on foot—“straight up, as if scaling a wall.”

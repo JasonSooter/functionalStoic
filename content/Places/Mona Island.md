@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mona Island
-created: 2026-11-22
-modified: 2026-12-07T02:14:17.951Z
-published: 2026-12-07T02:14:17.951Z
 aliases:
   - Isla de Mona
   - Mona
+title: Mona Island
+created: 2026-11-22
+modified: 2026-12-07T02:14:18.000Z
+published: 2026-12-07T02:14:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mona Island.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -15,14 +20,10 @@ color: purple
 coordinates: 18.0867,-67.8894
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Mona Island.svg
 location:
   - 18.0867
   - -67.8894
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
+image: Attachments/Places/Mona Island.svg
 ---
 
 # Mona Island

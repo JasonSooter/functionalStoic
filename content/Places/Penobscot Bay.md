@@ -2,8 +2,13 @@
 publish: true
 title: Penobscot Bay
 created: 2026-11-26
-modified: 2026-12-07T02:14:52.566Z
-published: 2026-12-07T02:14:52.566Z
+modified: 2026-12-07T02:14:53.000Z
+published: 2026-12-07T02:14:53.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Penobscot Bay.svg
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -13,15 +18,11 @@ color: purple
 coordinates: 44.1872,-68.9211
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Penobscot Bay.svg
 location:
   - 44.1872
   - -68.9211
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Maine]]"
+image: Attachments/Places/Penobscot Bay.svg
 ---
 
 # Penobscot Bay

@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Ai
-created: 2026-11-26
-modified: 2026-12-07T02:16:30.417Z
-published: 2026-12-07T02:16:30.417Z
 aliases:
   - Pulau Ai
   - Ai Island
   - Fort Revenge
+title: Ai
+created: 2026-11-26
+modified: 2026-12-07T02:16:30.000Z
+published: 2026-12-07T02:16:30.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ai (Banda Islands).svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,10 +25,6 @@ image: Attachments/Places/Ai (Banda Islands).svg
 location:
   - -4.5272
   - 129.7751
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Banda Islands]]"
 ---
 

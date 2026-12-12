@@ -2,8 +2,13 @@
 publish: true
 title: Novaya Zemlya
 created: 2026-11-26
-modified: 2026-12-07T02:14:06.026Z
-published: 2026-12-07T02:14:06.026Z
+modified: 2026-12-07T02:14:06.000Z
+published: 2026-12-07T02:14:06.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Novaya Zemlya.svg
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -11,19 +16,14 @@ categories:
   - "[[Places]]"
 color: purple
 coordinates: 74.75,57.95
-geo_note: approximate (the archipelago's representative point; Barents's wintering
-  site was on the north-east coast)
+geo_note: approximate (the archipelago's representative point; Barents's wintering site was on the north-east coast)
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Novaya Zemlya.svg
 location:
   - 74.75
   - 57.95
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Russia]]"
+image: Attachments/Places/Novaya Zemlya.svg
 ---
 
 # Novaya Zemlya

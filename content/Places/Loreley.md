@@ -1,15 +1,19 @@
 ---
 publish: true
-title: Loreley
-created: 2026-11-29
-modified: 2026-11-29T20:18:18.081Z
-published: 2026-11-29T20:18:18.081Z
 aliases:
   - Lorelei
   - Loreley rock
+title: Loreley
+created: 2026-11-29
+modified: 2026-11-29T20:18:18.000Z
+published: 2026-11-29T20:18:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Loreley.svg
 books:
-  - "The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along\
-    \ the Rhine"
+  - "The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along the Rhine"
 categories:
   - "[[Places]]"
 color: purple
@@ -19,10 +23,6 @@ icon: video
 location:
   - 50.1394
   - 7.7289
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rhineland-Palatinate]]"
 image: Attachments/Places/Loreley.svg
 ---
@@ -32,11 +32,13 @@ image: Attachments/Places/Loreley.svg
 Slate rock rising above the narrowest bend of the Rhine Gorge near St. Goar, [[Rhineland-Palatinate]]. In DW Travel's Middle Rhine train video it is the first stop, with the legend Heine made famous.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along the Rhine | DW Travel | journey waypoint | First stop from Cologne: lunch facing the rock, the maiden legend, and shipwrecks at the Rhine's deepest, narrowest point. |
 
 ## The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along the Rhine — DW Travel
+
 Source: [Original](https://www.youtube.com/watch?v=31IXzkSdwgs) · [Readwise highlight](https://read.readwise.io/read/01m8mf0h69yvj156fh7w18gv7a)
 
 > Our first stop is Saint Goar to see the Loreley.This massive rock is associated with an old German legend,which was immortalised by German poet Heinrich Heine,making it globally famous.

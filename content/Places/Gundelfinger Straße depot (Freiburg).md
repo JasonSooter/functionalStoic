@@ -1,31 +1,31 @@
 ---
 publish: true
-title: Gundelfinger Straße depot (Freiburg)
-created: 2026-11-29
-modified: 2026-11-29T23:14:38.692Z
-published: 2026-11-29T23:14:38.692Z
 aliases:
   - Betriebshof Nord (new)
   - Gundelfinger Straße terminus
   - Zähringen tram depot
+title: Gundelfinger Straße depot (Freiburg)
+created: 2026-11-29
+modified: 2026-11-29T23:14:39.000Z
+published: 2026-11-29T23:14:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Gundelfinger Straße depot (Freiburg).svg
 books:
   - "New Depot: Investing in the Future of Tram Transport"
 categories:
   - "[[Places]]"
 color: purple
 coordinates: 48.0347,7.8633
-geo_note: approximate (Gundelfinger Straße tram terminus; the depot plot lies beside
-  it)
+geo_note: approximate (Gundelfinger Straße tram terminus; the depot plot lies beside it)
 geo_source: OSM node 2340331637
 icon: newspaper
 image: Attachments/Places/Gundelfinger Straße depot (Freiburg).svg
 location:
   - 48.0347
   - 7.8633
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Freiburg]]"
 ---
 
@@ -34,11 +34,13 @@ within: "[[Freiburg]]"
 Former tree-nursery plot by the Gundelfinger Straße tram terminus in Zähringen, north [[Freiburg]]. A VAG blog post explains why the city's second tram depot is planned here, for completion by 2031.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | New Depot: Investing in the Future of Tram Transport | VAG Freiburg | subject | VAG picks a 2.5-hectare former nursery by the terminus for a new tram storage depot due by 2031. |
 
 ## New Depot: Investing in the Future of Tram Transport — VAG Freiburg (2026)
+
 Source: [Original](https://blog.vag-freiburg.de/neuer-betriebshof-investition-in-die-zukunft-des-stadtbahnverkehrs/) · [Readwise highlight](https://read.readwise.io/read/01m8mscscgdqszx5mn57s9qcyh)
 
 > The location is in the commercial area in Zähringen – between the Gundelfinger Straße terminus and the Edeka (formerly Marktkauf) store. The roughly 2.5-hectare plot was formerly home to a tree nursery.

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Grace Cathedral
-created: 2026-06-14
-modified: 2026-11-30T20:19:38.965Z
-published: 2026-11-30T20:19:38.965Z
 aliases:
   - Grace Cathedral labyrinth
   - Grace Cathedral, San Francisco
+title: Grace Cathedral
+created: 2026-06-14
+modified: 2026-11-30T20:19:39.000Z
+published: 2026-11-30T20:19:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Grace Cathedral.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 37.7918
   - -122.4135
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[San Francisco]]"
 image: Attachments/Places/Grace Cathedral.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Grace Cathedral.svg
 Episcopal cathedral on Nob Hill in [[San Francisco]], with a labyrinth in its courtyard. In _Wanderlust_ Rebecca Solnit stumbles on the labyrinth and walks it, the starting point of her chapter on labyrinths.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | setting | Early for a drink at the Tonga Room, Solnit walks the courtyard labyrinth copied from Chartres and finds the map can be the territory. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01jxqkx8f5fmzketqrfws14ws9)
 
 > At Grace Cathedral in San Francisco, the labyrinth was commissioned by cathedral canon Lauren Artress in 1991.

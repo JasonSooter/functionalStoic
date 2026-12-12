@@ -1,14 +1,19 @@
 ---
 publish: true
-title: VAG depot (Haid)
-created: 2026-11-06
-modified: 2026-11-29T23:15:37.362Z
-published: 2026-11-29T23:15:37.362Z
 aliases:
   - VAG workshop
   - VAG-Zentrum
   - Freiburger Verkehrs AG depot
   - Betriebshof West
+title: VAG depot (Haid)
+created: 2026-11-06
+modified: 2026-11-29T23:15:37.000Z
+published: 2026-11-29T23:15:37.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/VAG depot (Haid).svg
 books:
   - "From servicing to repairs: The tasks of the VAG workshop are diverse"
   - "[[Safety Training for Children - First to Bus School, Then Onto the School Bus]]"
@@ -17,18 +22,13 @@ categories:
   - "[[Places]]"
 color: purple
 coordinates: 47.9922,7.7972
-geo_note: approximate (VAG site at Besançonallee 99, St. Georgen Nord, in the Haid
-  industrial area)
+geo_note: approximate (VAG site at Besançonallee 99, St. Georgen Nord, in the Haid industrial area)
 geo_source: OSM relation 1410156
 icon: newspaper
 image: Attachments/Places/VAG depot (Haid).svg
 location:
   - 47.9922
   - 7.7972
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Freiburg]]"
 ---
 
@@ -37,15 +37,17 @@ within: "[[Freiburg]]"
 The Freiburger Verkehrs AG's depot and workshops in the Haid industrial area on Freiburg's western edge. VAG blog posts go inside it, to the workshop halls and the bus-school stop, and explain why it has run out of room for trams.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | From servicing to repairs: The tasks of the VAG workshop are diverse | VAG Freiburg | setting | Inside the depot's two workshop halls, where buses and trams are repaired, serviced and inspected every day. |
 | [[Safety Training for Children - First to Bus School, Then Onto the School Bus\|Safety Training for Children: First to Bus School, Then onto the School Bus]] | VAG Freiburg | setting | The depot's own bus stop and tram hall host VAG's bus school, where children watch emergency stops up close. |
 | New Depot: Investing in the Future of Tram Transport | VAG Freiburg | subject | The West depot is full: trams park outside overnight and there is no room for longer Urbos trams. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.9922&mlon=7.7972#map=10/47.9922/7.7972) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47.9922,7.7972)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=47.9922\&mlon=7.7972#map=10/47.9922/7.7972) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=47.9922,7.7972)
 
 ## From servicing to repairs: The tasks of the VAG workshop are diverse — VAG Freiburg (2026)
+
 Source: [Original](https://blog.vag-freiburg.de/von-wartungen-bis-reparaturen-so-vielfaeltig-sind-die-aufgaben-der-vag-werkstatt/) · [Readwise highlight](https://read.readwise.io/read/01m6rxkg0x9xqdtpqa2thfnbm4)
 
 > Work like this is routine at VAG: in the two large workshop halls at the depot on the Haid, many buses and trams are repaired, serviced and maintained at the same time every day.
@@ -55,6 +57,7 @@ Source: [Original](https://blog.vag-freiburg.de/von-wartungen-bis-reparaturen-so
 - **Why it matters:** The depot is the whole setting: the piece is about the unseen work there that keeps the network running. ⚠️ The article says only "the depot on the Haid"; the pin is VAG's site at Besançonallee 99, which OpenStreetMap places in St. Georgen Nord, by the Haid.
 
 ## Safety Training for Children: First to Bus School, Then onto the School Bus — VAG Freiburg (2025)
+
 Source: [[Safety Training for Children - First to Bus School, Then Onto the School Bus]] · [Original](https://blog.vag-freiburg.de/sicherheitstraining-fuer-kinder-erst-zur-busschule-dann-in-den-schulbus/) · [Readwise highlight](https://read.readwise.io/read/01m7efjd8kexae1ggr8tm3mzdx)
 
 > The spots for the roughly two-hour traffic-safety training on the VAG operating grounds are in high demand, with dates often booked up half a year in advance (registration see below).
@@ -64,6 +67,7 @@ Source: [[Safety Training for Children - First to Bus School, Then Onto the Scho
 - **Why it matters:** The depot is where the lesson happens: a real stop, a real bus and a real tram hall make the forces vivid in a way a classroom couldn't. The programme matters because around 60 percent of Freiburg's children ride buses and trams to school, often from first grade. ⚠️ The article says only "the VAG operating grounds" and "the VAG depot"; it is placed here as VAG's depot site, and its publication year is inferred from the photo dates (October 2025).
 
 ## New Depot: Investing in the Future of Tram Transport — VAG Freiburg (2026)
+
 Source: [Original](https://blog.vag-freiburg.de/neuer-betriebshof-investition-in-die-zukunft-des-stadtbahnverkehrs/) · [Readwise highlight](https://read.readwise.io/read/01m8mscv0pj1ya6pjsxtpw9q95)
 
 > The VAG's existing West depot on Besançonallee has been at its capacity limit for some time. Even today, trams are parked outside the halls overnight.

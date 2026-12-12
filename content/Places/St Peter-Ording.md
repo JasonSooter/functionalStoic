@@ -1,12 +1,17 @@
 ---
 publish: true
-title: St Peter-Ording
-created: 2026-12-01
-modified: 2026-12-02T08:16:13.910Z
-published: 2026-12-02T08:16:13.910Z
 aliases:
   - St. Peter-Ording
   - Sankt Peter-Ording
+title: St Peter-Ording
+created: 2026-12-01
+modified: 2026-12-02T08:16:14.000Z
+published: 2026-12-02T08:16:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/St Peter-Ording.svg
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 54.3042
   - 8.6511
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Schleswig-Holstein]]"
 image: Attachments/Places/St Peter-Ording.svg
 ---
@@ -31,6 +32,7 @@ image: Attachments/Places/St Peter-Ording.svg
 Seaside resort on the Eiderstedt peninsula's North Sea shore in [[Schleswig-Holstein]]. In _German Men Sit Down to Pee_ it is where diggers refill the holes German holidaymakers dig in the sand.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | backdrop | Every morning digger trucks fill in the holes dug on the beach the day before. |

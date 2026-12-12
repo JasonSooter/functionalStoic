@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mustafa's Gemüse Kebap
-created: 2026-12-01
-modified: 2026-12-02T08:16:22.050Z
-published: 2026-12-02T08:16:22.050Z
 aliases:
   - Mustafa's Gemüse Kebab
   - Mehringdamm
+title: Mustafa's Gemüse Kebap
+created: 2026-12-01
+modified: 2026-12-02T08:16:22.000Z
+published: 2026-12-02T08:16:22.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mustafa's Gemüse Kebap.svg
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 52.4944
   - 13.3886
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Kreuzberg]]"
 image: Attachments/Places/Mustafa's Gemüse Kebap.svg
 ---
@@ -32,6 +33,7 @@ image: Attachments/Places/Mustafa's Gemüse Kebap.svg
 Döner stall on Mehringdamm in Berlin-[[Kreuzberg]], known for its roasted-vegetable kebab and long queues. _German Men Sit Down to Pee_ names it as the place to try a Gemüse Kebab.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | backdrop | Berlin's best-known vegetable döner, worth queuing up to an hour for. |

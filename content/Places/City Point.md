@@ -1,11 +1,16 @@
 ---
 publish: true
-title: City Point
-created: 2026-11-26
-modified: 2026-11-29T20:18:18.061Z
-published: 2026-11-29T20:18:18.061Z
 aliases:
   - City Point, Virginia
+title: City Point
+created: 2026-11-26
+modified: 2026-11-29T20:18:18.000Z
+published: 2026-11-29T20:18:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/City Point.svg
 books:
   - The Obstacle Is the Way
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 37.315
   - -77.2769
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Virginia]]"
 image: Attachments/Places/City Point.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/City Point.svg
 Landing at the junction of the James and Appomattox rivers, now part of Hopewell, [[Virginia]], Grant's Union headquarters during the siege of Petersburg. In _The Obstacle Is the Way_ it is the scene of Grant running toward an exploding steamboat.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Obstacle Is the Way | Ryan Holiday | setting | A steamboat explodes at Union HQ; everyone hits the dirt except Grant, who runs toward the blast. |
 
 ## The Obstacle Is the Way — Ryan Holiday (2014)
+
 Source: [Original](https://www.penguinrandomhouse.com/books/314003/the-obstacle-is-the-way-by-ryan-holiday/) · [Readwise highlight](https://read.readwise.io/read/01m8mf06xgv9xprtm5djg5ytsm)
 
 > There’s another story about Grant at City Point, Union headquarters, near Richmond. Troops were unloading a steamboat and it suddenly exploded.

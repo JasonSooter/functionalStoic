@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Gunung Api
-created: 2026-12-06
-modified: 2026-12-07T02:20:26.556Z
-published: 2026-12-07T02:20:26.556Z
 aliases:
   - Banda Api
   - Gunung Api (Banda)
+title: Gunung Api
+created: 2026-12-06
+modified: 2026-12-07T02:20:27.000Z
+published: 2026-12-07T02:20:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Gunung Api.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - -4.525
   - 129.8714
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Banda Islands]]"
 image: Attachments/Places/Gunung Api.svg
 ---

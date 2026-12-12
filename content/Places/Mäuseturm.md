@@ -1,15 +1,19 @@
 ---
 publish: true
-title: Mäuseturm
-created: 2026-11-29
-modified: 2026-11-29T20:18:18.105Z
-published: 2026-11-29T20:18:18.105Z
 aliases:
   - Mouse Tower
   - Binger Mäuseturm
+title: Mäuseturm
+created: 2026-11-29
+modified: 2026-11-29T20:18:18.000Z
+published: 2026-11-29T20:18:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mäuseturm.svg
 books:
-  - "The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along\
-    \ the Rhine"
+  - "The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along the Rhine"
 categories:
   - "[[Places]]"
 color: purple
@@ -19,10 +23,6 @@ icon: video
 location:
   - 49.9719
   - 7.8808
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rhineland-Palatinate]]"
 image: Attachments/Places/Mäuseturm.svg
 ---
@@ -32,11 +32,13 @@ image: Attachments/Places/Mäuseturm.svg
 Stone tower on a Rhine island at Bingen, opposite the ruin of Ehrenfels Castle, in [[Rhineland-Palatinate]]. In DW Travel's Middle Rhine train video it is the second stop, with the legend of Hatto II.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along the Rhine | DW Travel | journey waypoint | Bingen stop: Ehrenfels Castle on one bank, the Mouse Tower in the river and the tale of the cruel Hatto II eaten by mice. |
 
 ## The Middle Rhine Train: Germany’s Most Beautiful Train Ride – A Scenic Trip Along the Rhine — DW Travel
+
 Source: [Original](https://www.youtube.com/watch?v=31IXzkSdwgs) · [Readwise highlight](https://read.readwise.io/read/01m8mf0jkndvs9efagjt6cerba)
 
 > So here you can see Ehrenfels Castle.And on this side, there is the Mäuseturm or Mouse Tower.And it got its name from an old folk tale.

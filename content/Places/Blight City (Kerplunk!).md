@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Blight City (Kerplunk!)
-created: 2026-11-28
-modified: 2026-11-30T08:14:04.504Z
-published: 2026-11-30T08:14:04.504Z
 aliases:
   - Blight City
   - Greenhorn Mountain
   - Little Sand Creek
+title: Blight City (Kerplunk!)
+created: 2026-11-28
+modified: 2026-11-30T08:14:05.000Z
+published: 2026-11-30T08:14:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Blight City (Kerplunk!).svg
 books:
   - Kerplunk!
 categories:
@@ -15,19 +20,13 @@ categories:
 color: gray
 confidence: best-guess
 coordinates: 48.2822,-116.5614
-geo_note: "best-guess: McManus's fictional boyhood town, which the book places in\
-  \ Idaho; he grew up in Sandpoint, and the book's Sand Creek and Little Sand Creek\
-  \ echo Sandpoint's Sand Creek"
+geo_note: "best-guess: McManus's fictional boyhood town, which the book places in Idaho; he grew up in Sandpoint, and the book's Sand Creek and Little Sand Creek echo Sandpoint's Sand Creek"
 geo_source: Wikipedia (en)
 icon: book
 image: Attachments/Places/Blight City (Kerplunk!).svg
 location:
   - 48.2822
   - -116.5614
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Sandpoint]]"
 ---
 
@@ -36,11 +35,13 @@ within: "[[Sandpoint]]"
 Patrick McManus's fictional boyhood town in Idaho, with Greenhorn Mountain above it and Sand Creek running by. It is pinned at a best guess on [[Sandpoint]], where he grew up, and in _Kerplunk!_ it is home to Rancid Crabtree, Blue Lake and the road to Desolation Ridge.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Kerplunk! | Patrick F. McManus | setting | Home ground of the essays: Greenhorn Mountain, Rancid's shack, Sand Creek rafts and the bull's pasture, Desolation Ridge. |
 
 ## Kerplunk! — Patrick F. McManus (2007)
+
 Source: [Original](https://www.simonandschuster.com/books/Kerplunk!/Patrick-F-McManus/9780743280501) · [Readwise highlight](https://read.readwise.io/read/01m8n3km7j0bg40zp7d4ezbgkt) · [Readwise highlight](https://read.readwise.io/read/01m8nr813w15baw8hmg34jjm58)
 
 > Occasionally, I would slip down to Little Sand Creek, which wound around the base of the mountain. The creek furnished the town of Blight City with its water supply.

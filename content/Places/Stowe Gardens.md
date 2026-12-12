@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Stowe Gardens
-created: 2026-06-14
-modified: 2026-11-30T23:15:53.419Z
-published: 2026-11-30T23:15:53.419Z
 aliases:
   - Stowe
   - Stowe landscape garden
+title: Stowe Gardens
+created: 2026-06-14
+modified: 2026-11-30T23:15:53.000Z
+published: 2026-11-30T23:15:53.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Stowe Gardens.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.03
   - -1.015
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Buckinghamshire]]"
 image: Attachments/Places/Stowe Gardens.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Stowe Gardens.svg
 Eighteenth-century landscape garden at Stowe in [[Buckinghamshire]], England, full of temples and monuments. In _Wanderlust_ it is the example of a garden whose buildings make a political argument for anyone walking through it, and of the formal garden loosening into a landscape to wander in.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | subject | Whig temples cast the owner as heir to the ancients; then straight walks turn serpentine and Brown's Grecian Valley makes nature the subject. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8q1h9600vqs3cb15qp7na12) · [Readwise highlight (Grecian Valley)](https://read.readwise.io/read/01m8qbs4w96zzcq2w49476cw3q)
 
 > A century later, the celebrated formal garden at Stowe in Buckingham, England, was transformed into a more naturalistic landscape, but its rolling hills and groves were studded with even more pointedly political architectural motifs.

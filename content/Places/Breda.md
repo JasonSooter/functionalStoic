@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Breda
-created: 2026-12-06
-modified: 2026-12-07T02:20:26.576Z
-published: 2026-12-07T02:20:26.576Z
 aliases:
   - Treaty of Breda
+title: Breda
+created: 2026-12-06
+modified: 2026-12-07T02:20:27.000Z
+published: 2026-12-07T02:20:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Breda.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.5889
   - 4.7758
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Netherlands]]"
 image: Attachments/Places/Breda.svg
 ---

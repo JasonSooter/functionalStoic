@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Middlebury College
-created: 2016-07-28
-modified: 2026-11-29T02:12:41.850Z
-published: 2026-11-29T02:12:41.850Z
 aliases:
   - Middlebury College
   - Middlebury Language Schools
+title: Middlebury College
+created: 2016-07-28
+modified: 2026-11-29T02:12:42.000Z
+published: 2026-11-29T02:12:42.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Middlebury College.svg
 books:
   - "[[The Soul of an Octopus]]"
   - Schools Are Failing To Develop Students With Moral Identities
@@ -22,10 +27,6 @@ image: Attachments/Places/Middlebury College.svg
 location:
   - 44.0089
   - -73.1772
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vermont]]"
 ---
 
@@ -41,9 +42,10 @@ Liberal arts college in Middlebury, Vermont, home of the Middlebury Language Sch
 | Schools Are Failing To Develop Students With Moral Identities | Paul Barnwell | setting | The author recalls a freshman seminar at Middlebury where reading Kozol and wrestling with personal responsibility and injustice shaped… |
 | [[Fluent Forever]] | Gabriel Wyner | turning point | The immersion pledges where Wyner became fluent in German and French, and his model no-English immersion program |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.0089&mlon=-73.1772#map=10/44.0089/-73.1772) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.0089,-73.1772)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.0089\&mlon=-73.1772#map=10/44.0089/-73.1772) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.0089,-73.1772)
 
 ## The Soul of an Octopus — Sy Montgomery (2015)
+
 Source: [[The Soul of an Octopus]] · [Original](https://openlibrary.org/books/OL27182716M/The_Soul_of_an_Octopus) · [Readwise highlight](https://read.readwise.io/read/01m5fmt5hysbqppzkqkrzsvq1e)
 
 > Alexa was a pre-veterinary student at Middlebury College’s newly created octopus lab in Vermont.
@@ -53,6 +55,7 @@ Source: [[The Soul of an Octopus]] · [Original](https://openlibrary.org/books/O
 - **Why it matters:** A secondhand anecdote the narrator relays, but it dwells on the place and illustrates octopus intelligence in a research setting. Minor to the narrative route.
 
 ## Schools Are Failing To Develop Students With Moral Identities — Paul Barnwell (2016)
+
 Source: [Original](https://www.theatlantic.com/education/archive/2016/07/students-broken-moral-compasses/492866/) · [Readwise highlight](https://read.readwise.io/read/01m5jx8222dx8vf4q8r0vzmca4)
 
 > A couple years later, I signed up for a freshman seminar in college titled “Education and Social Inequality” at Middlebury College in Vermont.

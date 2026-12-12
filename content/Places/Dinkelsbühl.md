@@ -2,8 +2,13 @@
 publish: true
 title: Dinkelsbühl
 created: 2026-11-29
-modified: 2026-11-29T20:18:18.041Z
-published: 2026-11-29T20:18:18.041Z
+modified: 2026-11-29T20:18:18.000Z
+published: 2026-11-29T20:18:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Dinkelsbühl.svg
 aliases: []
 books:
   - "[[German - How to Speak and Write It]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 49.0708
   - 10.3194
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Bavaria]]"
 image: Attachments/Places/Dinkelsbühl.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Dinkelsbühl.svg
 Small walled medieval town in western Middle Franconia, [[Bavaria]]. In _German: How to Speak and Write It_ it is the subject of a short reading passage about a gabled Bavarian inn.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German - How to Speak and Write It\|German: How to Speak and Write It]] | Joseph Rosenberg | subject | A photo reading passage on a Bavarian inn whose high gable fits the medieval town visitors come to see. |
 
 ## German: How to Speak and Write It — Joseph Rosenberg (1962)
+
 Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://read.readwise.io/read/01m8mf044tb34hvz6rshetkw1z)
 
 > Dies ist ein Gasthaus in Dinkelsbühl, einem kleinen bayerischen Städtchen, das wegen seiner schönen, altertümlichen Häuser viel von Fremden besucht wird.

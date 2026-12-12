@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Nevada Test Site
-created: 2026-06-14
-modified: 2026-11-30T17:19:36.073Z
-published: 2026-11-30T17:19:36.073Z
 aliases:
   - Nevada National Security Site
+title: Nevada Test Site
+created: 2026-06-14
+modified: 2026-11-30T17:19:36.000Z
+published: 2026-11-30T17:19:36.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Nevada Test Site.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 37.1167
   - -116.05
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Nevada]]"
 image: Attachments/Places/Nevada Test Site.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Nevada Test Site.svg
 Former nuclear weapons testing ground in southern [[Nevada]], north-west of Las Vegas. In _Wanderlust_ it is where Rebecca Solnit's antinuclear marches turned walking into protest and led her to its history.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | turning point | Each spring, antinuclear marchers walk across the cattle guard into the off-limits zone; walking becomes trespass, and Solnit finds her subject. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8pq5fd30x12dvpk0andr68q)
 
 > I became in the 1980s an antinuclear activist and participated in the spring demonstrations at the Nevada Test Site, a Department of Energy site the size of Rhode Island in southern Nevada where the United States has been detonating nuclear bombs—more than a thousand to date—since 1951.

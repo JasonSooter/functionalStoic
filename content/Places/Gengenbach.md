@@ -2,8 +2,13 @@
 publish: true
 title: Gengenbach
 created: 2026-12-06
-modified: 2026-12-07T02:20:26.616Z
-published: 2026-12-07T02:20:26.616Z
+modified: 2026-12-07T02:20:27.000Z
+published: 2026-12-07T02:20:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Gengenbach.svg
 aliases: []
 books:
   - "[[German - How to Speak and Write It]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 48.4
   - 8.0167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Black Forest]]"
 image: Attachments/Places/Gengenbach.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Gengenbach.svg
 Small half-timbered town in the Kinzig valley on the western edge of the [[Black Forest]], Baden-Württemberg. In _German: How to Speak and Write It_ its market square is the subject of a picture reading.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German - How to Speak and Write It\|German: How to Speak and Write It]] | Joseph Rosenberg | subject | "Where time stands still": a picture reading on the market square, its gate tower and half-timbered houses. |
 
 ## German: How to Speak and Write It — Joseph Rosenberg (1962)
+
 Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://read.readwise.io/read/01m974en5t8z7ma1sx42vxmm0e)
 
 > Hier ist der Marktplatz von Gengenbach, einem kleinen Städtchen im Schwarzwald mit schönen, alten Häusern.

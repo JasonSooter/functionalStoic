@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Lake Roosevelt
-created: 2026-11-28
-modified: 2026-11-30T08:13:51.100Z
-published: 2026-11-30T08:13:51.100Z
 aliases:
   - Franklin D. Roosevelt Lake
   - Echo Bay Resort
   - Twilight Bay
+title: Lake Roosevelt
+created: 2026-11-28
+modified: 2026-11-30T08:13:51.000Z
+published: 2026-11-30T08:13:51.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Roosevelt.svg
 books:
   - Kerplunk!
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 48.1381
   - -118.2192
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington (state)]]"
 image: Attachments/Places/Lake Roosevelt.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Lake Roosevelt.svg
 Reservoir on the Columbia River in northeastern Washington, behind [[Grand Coulee Dam]]. In Patrick McManus's _Kerplunk!_ it is where Fenton Quagmire loses the narrator's boat, and where the narrator shows off his "performance netting" to an editor.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Kerplunk! | Patrick F. McManus | setting | Quagmire never reaches the Echo Bay slip; later, a windy walleye day here is the stage for the narrator's showy netting. |
 
 ## Kerplunk! — Patrick F. McManus (2007)
+
 Source: [Original](https://www.simonandschuster.com/books/Kerplunk!/Patrick-F-McManus/9780743280501) · [Readwise highlight](https://read.readwise.io/read/01m8n3kk73shr4n5cpp75yeve9)
 
 > launching of my boat at Echo Bay Resort on Lake Roosevelt, where I had rented a slip for the summer.

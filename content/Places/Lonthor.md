@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Lonthor
-created: 2026-12-04
-modified: 2026-12-07T02:14:57.374Z
-published: 2026-12-07T02:14:57.374Z
 aliases:
   - Lonthoir
   - Lontor
+title: Lonthor
+created: 2026-12-04
+modified: 2026-12-07T02:14:57.000Z
+published: 2026-12-07T02:14:57.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lonthor.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -15,15 +20,11 @@ color: purple
 coordinates: -4.5488,129.8799
 geo_source: OSM node 1308650790 (Nominatim)
 icon: book
-image: Attachments/Places/Lonthor.svg
 location:
   - -4.5488
   - 129.8799
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Banda Islands]]"
+image: Attachments/Places/Lonthor.svg
 ---
 
 # Lonthor

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Friedrichshain
-created: 2026-11-26
-modified: 2026-11-29T14:13:53.849Z
-published: 2026-11-29T14:13:53.849Z
 aliases:
   - Dragon Park
+title: Friedrichshain
+created: 2026-11-26
+modified: 2026-11-29T14:13:54.000Z
+published: 2026-11-29T14:13:54.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Friedrichshain.svg
 books:
   - "[[Achtung Baby]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 52.5158
   - 13.4542
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Friedrichshain.svg
 ---
@@ -30,14 +31,17 @@ image: Attachments/Places/Friedrichshain.svg
 Former East Berlin district on the north bank of the Spree, east of Mitte. In _Achtung Baby_ it is Sara Zaske's family home and the neighbourhood where she first sees German children left to take risks.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Achtung Baby]] | Sara Zaske | setting | The family's kiez: a 1910 flat, a home birth, and "Dragon Park", where Sophia conquers the dragon and later plays alone. |
 
 ## Sub-places
+
 - [[Forckenbeckplatz]]
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8kg3rnk82455fjtcyb4yw5q)
 
 > Sandwiched between blocks of apartment houses, Dragon Park featured a huge green wooden dragon about twenty feet high with big teeth and a gullet made of rope mesh that kids could sit in.

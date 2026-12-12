@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Banda Islands
-created: 2026-11-22
-modified: 2026-12-07T02:17:01.992Z
-published: 2026-12-07T02:17:01.992Z
 aliases:
   - Bandas
   - Banda archipelago
+title: Banda Islands
+created: 2026-11-22
+modified: 2026-12-07T02:17:02.000Z
+published: 2026-12-07T02:17:02.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Banda Islands.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -20,10 +25,6 @@ image: Attachments/Places/Banda Islands.svg
 location:
   - -4.5833
   - 129.9167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 ---
 

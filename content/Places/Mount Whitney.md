@@ -2,8 +2,13 @@
 publish: true
 title: Mount Whitney
 created: 2026-06-14
-modified: 2026-11-30T23:21:34.732Z
-published: 2026-11-30T23:21:34.732Z
+modified: 2026-11-30T23:21:35.000Z
+published: 2026-11-30T23:21:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Whitney.svg
 aliases: []
 books:
   - "[[Wanderlust - A History of Walking]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 36.5786
   - -118.292
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[California]]"
 image: Attachments/Places/Mount Whitney.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Mount Whitney.svg
 Highest peak of the contiguous United States, in the Sierra Nevada of [[California]]. In _Wanderlust_ Clarence King reaches its summit in 1871 and finds that someone got there first.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | subject | Clarence King's 1871 "first ascent" finds a rock cairn and an Indian arrow-shaft already on the peak. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8qbrp9g6emncd25wf6stax4)
 
 > Of course, as the great surveyor and mountaineer Clarence King recounts, when in 1871 he got to the top of Mount Whitney, the highest point in the contiguous forty-eight states, he found that “a small mound of rock was piled on the peak, and solidly built into it an Indian arrow-shaft, pointing due west.”

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Labyrinth of Versailles
-created: 2026-06-14
-modified: 2026-11-30T20:19:38.985Z
-published: 2026-11-30T20:19:38.985Z
 aliases:
   - Versailles labyrinth
   - Gardens of Versailles
+title: Labyrinth of Versailles
+created: 2026-06-14
+modified: 2026-11-30T20:19:39.000Z
+published: 2026-11-30T20:19:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Labyrinth of Versailles.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 48.8036
   - 2.1167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[France]]"
 image: Attachments/Places/Labyrinth of Versailles.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Labyrinth of Versailles.svg
 Lost hedge maze in the gardens of the Palace of Versailles, near Paris, destroyed in 1775. In _Wanderlust_ it is Rebecca Solnit's example of a garden that told stories to the people walking through it.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | subject | Aesop's fables as talking fountains along the maze path, inside Europe's largest formal garden built to glorify the Sun King. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8q1h7bcpdv5s9q36ys6y61g)
 
 > A more completely lost narrative was the labyrinth at Versailles, destroyed in 1775.

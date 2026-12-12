@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Jakarta
-created: 2024-10-04
-modified: 2026-12-07T02:17:20.373Z
-published: 2026-12-07T02:17:20.373Z
 aliases:
   - Batavia
   - DKI Jakarta
+title: Jakarta
+created: 2024-10-04
+modified: 2026-12-07T02:17:20.000Z
+published: 2026-12-07T02:17:20.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Jakarta.svg
 books:
   - The $40BN Plan to Save The World’s Fastest Sinking City
   - Life on Air
@@ -22,10 +27,6 @@ image: Attachments/Places/Jakarta.svg
 location:
   - -6.1754
   - 106.8272
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 ---
 
@@ -41,12 +42,14 @@ Capital city of [[Indonesia]], on the north coast of Java, once the Dutch Batavi
 | Life on Air | David Attenborough | turning point | Officials impound the Zoo Quest gear and forbid the trip to Aru. |
 | [[Nathaniel's Nutmeg — Reader's Companion\|Nathaniel's Nutmeg]] | Giles Milton | turning point | Coen's fort survives Dale's 1618–19 siege; Coen then burns Jakarta and rebuilds it as Batavia, his capital. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-6.1754&mlon=106.8272#map=11/-6.1754/106.8272) · [Google Maps](https://www.google.com/maps/search/?api=1&query=-6.1754,106.8272)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=-6.1754\&mlon=106.8272#map=11/-6.1754/106.8272) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=-6.1754,106.8272)
 
 ## Sub-places
+
 - [[Jakarta Bay]]
 
-## The $40BN Plan to Save The World’s Fastest Sinking City — The B1M (2025)
+## The \$40BN Plan to Save The World’s Fastest Sinking City — The B1M (2025)
+
 Source: [Original](https://www.youtube.com/watch?v=B7PHRVQgTKM) · [Readwise highlight](https://read.readwise.io/read/01m5dqxkhe3zy1r2qny2rt3gba)
 
 > Jakarta is the largest city in Southeast Asia, but it’s sinking at a rate of up to 15 centimetres a year
@@ -56,6 +59,7 @@ Source: [Original](https://www.youtube.com/watch?v=B7PHRVQgTKM) · [Readwise hig
 - **Why it matters:** The city is the article's whole subject: a real-world case of a capital literally sinking and being partly abandoned.
 
 ## Life on Air — David Attenborough (2002)
+
 Source: [Original](https://openlibrary.org/books/OL24547776M/Life_on_air) · [Readwise highlight](https://read.readwise.io/read/01m5hx2e1fppwh6bm16t8spd2y)
 
 > When we landed in Jakarta, our letter did us no good whatsoever.

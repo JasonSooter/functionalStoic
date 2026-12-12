@@ -2,8 +2,13 @@
 publish: true
 title: Lowther Castle
 created: 2026-06-14
-modified: 2026-11-30T23:21:34.712Z
-published: 2026-11-30T23:21:34.712Z
+modified: 2026-11-30T23:21:35.000Z
+published: 2026-11-30T23:21:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lowther Castle.svg
 aliases: []
 books:
   - "[[Wanderlust - A History of Walking]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 54.6058
   - -2.7403
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 image: Attachments/Places/Lowther Castle.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Lowther Castle.svg
 Country house of the Lowther family near Penrith, Cumbria, [[England]]. In _Wanderlust_ it is where, in one version of the story, the old Wordsworth defends a public right of way at the dinner table.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | setting | At dinner, the lord threatens to horsewhip whoever broke his wall; Wordsworth answers that he did, to reopen an ancient right of way. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8qbrmx5n2wrs1yw76v8n24s)
 
 > Another version situates the confrontation at Lowther Castle, where Wordsworth, Coleridge’s nephew, and the lord in question were dining.

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Grasmere
-created: 2026-06-14
-modified: 2026-11-30T23:16:41.848Z
-published: 2026-11-30T23:16:41.848Z
 aliases:
   - Grasmere (Cumbria)
+title: Grasmere
+created: 2026-06-14
+modified: 2026-11-30T23:16:42.000Z
+published: 2026-11-30T23:16:42.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Grasmere.svg
 books:
   - "[[Wanderlust - A History of Walking]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 54.4581
   - -3.0246
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[England]]"
 image: Attachments/Places/Grasmere.svg
 ---
@@ -30,14 +31,17 @@ image: Attachments/Places/Grasmere.svg
 Lakeside village in the Lake District, Cumbria, in north-west [[England]]. In _Wanderlust_ it is the new home William and Dorothy Wordsworth walk to across the snowbound Pennines in December 1799.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | journey waypoint | The cottage the Wordsworths walk toward over the Pennines in midwinter 1799, the walk Solnit puts at the start of walking as a cultural act. |
 
 ## Sub-places
+
 - [[Dove Cottage]]
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8q1hat3gjnc4mm2b67tjx0e)
 
 > The century they were approaching as fast as their new home was the nineteenth century, and the home was a cottage on the outskirts of the small lakeside village of Grasmere; the two vigorous walkers themselves were, as many may have already guessed, William and Dorothy Wordsworth.

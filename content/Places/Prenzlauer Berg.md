@@ -2,8 +2,13 @@
 publish: true
 title: Prenzlauer Berg
 created: 2026-11-26
-modified: 2026-11-29T17:14:51.921Z
-published: 2026-11-29T17:14:51.921Z
+modified: 2026-11-29T17:14:52.000Z
+published: 2026-11-29T17:14:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Prenzlauer Berg.svg
 aliases: []
 books:
   - "[[Achtung Baby]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 52.5392
   - 13.4242
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Prenzlauer Berg.svg
 ---
@@ -29,14 +30,17 @@ image: Attachments/Places/Prenzlauer Berg.svg
 Sought-after district of former East Berlin, north of Mitte. In _Achtung Baby_ it is where Sara Zaske learns how German parents give teenagers room: at a friend's kitchen table, and in a small park built for the teenagers from a nearby gymnasium.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Achtung Baby]] | Sara Zaske | setting | A kitchen-table talk about trusting teens, and an odd little park built for gymnasium students to skate and hang out in. |
 
 ## Sub-places
+
 - [[Kolle 37]]
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8m4ptdbp6kkbg8m9jyg9r9a)
 
 > This was in the Prenzlauer Berg neighborhood, which has many desirable apartments, popular shops, and restaurants. I couldn’t imagine a space like this made on purpose for adolescents in a similar area in the United States.

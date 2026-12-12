@@ -16,7 +16,9 @@ image: Attachments/Site Headers/Projects Hero.jpg
 
 - [[Projects/Claude Action Log.md|Claude Action Log]]
 - [[Projects/Danish-Style Sleeping Shelter.md|Danish-Style Sleeping Shelter]]
+- [[Projects/Email of the Minds - Reply to Ajay (Dec 2026).md|Email of the Minds - Reply to Ajay (Dec 2026)]]
 - [[Projects/Email Triage Log.md|Email Triage Log]]
+- [[Projects/EU Blue Card Permits.md|EU Blue Card Permits]]
 - [[Bookshelf/Highlights & Notes/Articles/Follow Up Friday - Tiny House Projects Go Extra Mile.md|Follow Up Friday - Tiny House Projects Go Extra Mile]]
 - [[Projects/Move to Freiburg/Freiburg School Cycle Route Map.md|Freiburg School Cycle Route Map]]
 - [[Projects/How to Freeze Your Child's Credit.md|How to Freeze Your Child's Credit]]

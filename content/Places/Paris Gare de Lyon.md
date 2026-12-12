@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Paris Gare de Lyon
-created: 2026-12-06
-modified: 2026-12-07T02:20:26.636Z
-published: 2026-12-07T02:20:26.636Z
 aliases:
   - Gare de Lyon
   - Le Train Bleu
+title: Paris Gare de Lyon
+created: 2026-12-06
+modified: 2026-12-07T02:20:27.000Z
+published: 2026-12-07T02:20:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Paris Gare de Lyon.svg
 books:
   - I Rode France’s BRAND-NEW High-Speed train on Its Very First Trip 🇫🇷
 categories:
@@ -18,10 +23,6 @@ icon: video
 location:
   - 48.8448
   - 2.3735
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Paris]]"
 image: Attachments/Places/Paris Gare de Lyon.svg
 ---

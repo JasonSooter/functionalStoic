@@ -2,8 +2,13 @@
 publish: true
 title: Hawkshead
 created: 2026-06-14
-modified: 2026-11-30T23:21:34.796Z
-published: 2026-11-30T23:21:34.796Z
+modified: 2026-11-30T23:21:35.000Z
+published: 2026-11-30T23:21:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hawkshead.svg
 aliases: []
 books:
   - "[[Wanderlust - A History of Walking]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 54.375
   - -2.999
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Lake District]]"
 image: Attachments/Places/Hawkshead.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Hawkshead.svg
 Village in the [[Lake District]], Cumbria, England, with an old grammar school. In _Wanderlust_ it is where the schoolboy Wordsworth roamed and walked incessantly.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | setting | Wordsworth's idyllic school years: snares, skating, birds'-nesting and five-mile walks round the lake before school. |
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8qbrxtsy6tyr8wvjd3aaswq)
 
 > But the years at Hawkshead’s excellent school were idyllic despite or perhaps because of all the family turmoil. There he set snares, ice-skated, climbed the cliffs for birds’ eggs, boated, and walked incessantly, at night and often in the morning before school, when he and a friend would go the five miles around the nearby lake.

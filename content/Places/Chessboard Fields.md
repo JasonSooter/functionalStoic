@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Chessboard Fields
-created: 2026-10-07
-modified: 2026-12-03T23:12:49.299Z
-published: 2026-12-03T23:12:49.299Z
 aliases:
   - the Chessboard Fields
   - Lake Halikiopoulou fields
   - Chalikiopoulou Lagoon
+title: Chessboard Fields
+created: 2026-10-07
+modified: 2026-12-03T23:12:49.000Z
+published: 2026-12-03T23:12:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Chessboard Fields.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -15,17 +20,12 @@ categories:
 color: purple
 confidence: documented
 coordinates: 39.5974,19.9078
-geo_note: approximate (centre of the Chalikiopoulou lagoon; the fields fringe its
-  banks below Perama)
+geo_note: approximate (centre of the Chalikiopoulou lagoon; the fields fringe its banks below Perama)
 geo_source: OSM relation 3545831
 icon: book
 location:
   - 39.5974
   - 19.9078
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Chessboard Fields.svg
 ---

@@ -2,18 +2,18 @@
 publish: true
 title: Wales
 created: 2026-10-20T10:42:38.000Z
-modified: 2026-11-30T23:17:19.337Z
-published: 2026-11-30T23:17:19.337Z
+modified: 2026-11-30T23:17:19.000Z
+published: 2026-11-30T23:17:19.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Wales

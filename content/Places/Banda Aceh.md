@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Banda Aceh
-created: 2026-11-22
-modified: 2026-12-07T02:14:35.476Z
-published: 2026-12-07T02:14:35.476Z
 aliases:
   - Achin
   - Aceh
+title: Banda Aceh
+created: 2026-11-22
+modified: 2026-12-07T02:14:35.000Z
+published: 2026-12-07T02:14:35.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Banda Aceh.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -15,15 +20,11 @@ color: purple
 coordinates: 5.55,95.3175
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Banda Aceh.svg
 location:
   - 5.55
   - 95.3175
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
+image: Attachments/Places/Banda Aceh.svg
 ---
 
 # Banda Aceh

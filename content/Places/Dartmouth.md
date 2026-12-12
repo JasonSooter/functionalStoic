@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Dartmouth
-created: 2026-11-26
-modified: 2026-12-07T02:14:01.538Z
-published: 2026-12-07T02:14:01.538Z
 aliases:
   - Dartmouth, Devon
+title: Dartmouth
+created: 2026-11-26
+modified: 2026-12-07T02:14:02.000Z
+published: 2026-12-07T02:14:02.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Dartmouth.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -14,15 +19,11 @@ color: purple
 coordinates: 50.351,-3.579
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Dartmouth.svg
 location:
   - 50.351
   - -3.579
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Devon]]"
+image: Attachments/Places/Dartmouth.svg
 ---
 
 # Dartmouth

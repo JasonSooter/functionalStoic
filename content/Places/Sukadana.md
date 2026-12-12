@@ -2,8 +2,13 @@
 publish: true
 title: Sukadana
 created: 2026-11-26
-modified: 2026-12-07T02:13:47.957Z
-published: 2026-12-07T02:13:47.957Z
+modified: 2026-12-07T02:13:48.000Z
+published: 2026-12-07T02:13:48.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Sukadana.svg
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -17,10 +22,6 @@ image: Attachments/Places/Sukadana.svg
 location:
   - -1.25
   - 109.95
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Borneo]]"
 ---
 
@@ -41,5 +42,5 @@ Source: [[Nathaniel's Nutmeg — Reader's Companion]] · [[Nathaniel's Nutmeg]] 
 > Sukadana was already home to one of the Company’s more flamboyant factors, a professional sailor called Sophony Cozucke.
 
 - **Role:** setting
-- **In the book:** In spring 1614 Courthope is sent here, where it was rumoured "the best diamonds in the world [are] to be procured". With "Sophony the Russe" he turns the factory into "a going concern, buying gemstones on the cheap and exporting them to Bantam", but they are so short of money they must "refuse 1,000 carats of diamonds". When Courthope leaves in 1616, he goes to command the voyage to Run.
+- **In the book:** In spring 1614 Courthope is sent here, where it was rumoured "the best diamonds in the world \[are] to be procured". With "Sophony the Russe" he turns the factory into "a going concern, buying gemstones on the cheap and exporting them to Bantam", but they are so short of money they must "refuse 1,000 carats of diamonds". When Courthope leaves in 1616, he goes to command the voyage to Run.
 - **Why it matters:** It is Courthope's apprenticeship as a factor, just before the mission that makes him the book's hero.

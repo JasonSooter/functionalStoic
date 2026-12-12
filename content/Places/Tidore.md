@@ -2,8 +2,13 @@
 publish: true
 title: Tidore
 created: 2026-11-22
-modified: 2026-12-07T02:16:07.520Z
-published: 2026-12-07T02:16:07.520Z
+modified: 2026-12-07T02:16:08.000Z
+published: 2026-12-07T02:16:08.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Tidore.svg
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -17,10 +22,6 @@ image: Attachments/Places/Tidore.svg
 location:
   - 0.6833
   - 127.4
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 ---
 

@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Fort St George
-created: 2026-12-06
-modified: 2026-12-07T02:20:26.596Z
-published: 2026-12-07T02:20:26.596Z
 aliases:
   - Fort St. George
   - Fort Saint George (Madras)
+title: Fort St George
+created: 2026-12-06
+modified: 2026-12-07T02:20:27.000Z
+published: 2026-12-07T02:20:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Fort St George.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 13.0797
   - 80.2869
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Chennai]]"
 image: Attachments/Places/Fort St George.svg
 ---

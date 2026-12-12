@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Kolmeshöhe Cemetery
-created: 2026-11-26
-modified: 2026-11-29T17:14:51.897Z
-published: 2026-11-29T17:14:51.897Z
 aliases:
   - Bitburg military cemetery
   - Kolmeshöhe
+title: Kolmeshöhe Cemetery
+created: 2026-11-26
+modified: 2026-11-29T17:14:52.000Z
+published: 2026-11-29T17:14:52.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Kolmeshöhe Cemetery.svg
 books:
   - "[[Achtung Baby]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 49.9628
   - 6.5128
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rhineland-Palatinate]]"
 image: Attachments/Places/Kolmeshöhe Cemetery.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Kolmeshöhe Cemetery.svg
 German military cemetery at Bitburg in the Eifel, where Ronald Reagan laid a wreath in 1985. In _Achtung Baby_ it is where Sara Zaske finds her own uncommon surname among the SS dead, and that discovery shapes how she feels about her German heritage.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Achtung Baby]] | Sara Zaske | subject | Reagan's 1985 visit, and a Georg Zaske listed among the SS members buried there, aged seventeen. |
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8m4psenyp9ddjdh8j126z3n)
 
 > I remember reading an article about Reagan’s visit, and there listed among the names of the SS members buried was one Georg Zaske.

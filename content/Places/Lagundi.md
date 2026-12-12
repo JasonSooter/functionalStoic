@@ -1,14 +1,19 @@
 ---
 publish: true
-title: Lagundi
-created: 2026-12-04
-modified: 2026-12-07T02:15:54.887Z
-published: 2026-12-07T02:15:54.887Z
 aliases:
   - Legundi
   - Pulau Legundi
   - Lagoendi
   - Prince Charles Island
+title: Lagundi
+created: 2026-12-04
+modified: 2026-12-07T02:15:55.000Z
+published: 2026-12-07T02:15:55.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lagundi.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -17,15 +22,11 @@ color: purple
 coordinates: -5.8269,105.2728
 geo_source: Wikipedia (en) Legundi Island
 icon: book
-image: Attachments/Places/Lagundi.svg
 location:
   - -5.8269
   - 105.2728
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Sunda Strait]]"
+image: Attachments/Places/Lagundi.svg
 ---
 
 # Lagundi

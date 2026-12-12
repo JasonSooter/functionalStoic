@@ -2,8 +2,13 @@
 publish: true
 title: Perugia
 created: 2026-08-28
-modified: 2026-11-29T02:13:39.956Z
-published: 2026-11-29T02:13:39.956Z
+modified: 2026-11-29T02:13:40.000Z
+published: 2026-11-29T02:13:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Perugia.svg
 aliases: []
 books:
   - "[[Fluent Forever]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 43.1122
   - 12.3889
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Umbria]]"
 image: Attachments/Places/Perugia.svg
 ---
@@ -35,6 +36,7 @@ Hilltop capital of Umbria in central Italy. It appears in Jason's reading as the
 | [[Fluent Forever]] | Gabriel Wyner | backdrop | Where Wyner learned Italian in 2008 and a Neapolitan housemate's pizza rhapsody taught him "the Italian soul" |
 
 ## Fluent Forever — Gabriel Wyner (2014)
+
 Source: [[Fluent Forever]] · [[Bookshelf/Highlights & Notes/Books/Fluent Forever|Fluent Forever highlights]] · [Original](https://www.penguinrandomhouse.com/books/224541/fluent-forever-by-gabriel-wyner/) · [Readwise highlight](https://read.readwise.io/read/01m8jh65sd7bhkmdm0hh31tyzg)
 
 > I learned Italian in Perugia, Italy. I lived with a man from Naples, who once sat me down and explained the difference between ordinary pizza and real Neapolitan pizza.

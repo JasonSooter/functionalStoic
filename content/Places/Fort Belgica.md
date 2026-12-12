@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Fort Belgica
-created: 2026-12-06
-modified: 2026-12-07T02:20:26.532Z
-published: 2026-12-07T02:20:26.532Z
 aliases:
   - Benteng Belgica
+title: Fort Belgica
+created: 2026-12-06
+modified: 2026-12-07T02:20:27.000Z
+published: 2026-12-07T02:20:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Fort Belgica.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -4.5261
   - 129.8989
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Banda Islands]]"
 image: Attachments/Places/Fort Belgica.svg
 ---

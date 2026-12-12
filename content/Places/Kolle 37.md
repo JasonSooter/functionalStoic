@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Kolle 37
-created: 2026-11-26
-modified: 2026-11-29T17:13:25.687Z
-published: 2026-11-29T17:13:25.687Z
 aliases:
   - Abenteuerlicher Bauspielplatz Kolle 37
+title: Kolle 37
+created: 2026-11-26
+modified: 2026-11-29T17:13:26.000Z
+published: 2026-11-29T17:13:26.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Kolle 37.svg
 books:
   - "[[Achtung Baby]]"
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Kolle 37.svg
 location:
   - 52.5336
   - 13.4144
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Prenzlauer Berg]]"
 ---
 
@@ -30,11 +31,13 @@ within: "[[Prenzlauer Berg]]"
 Adventure playground on Kollwitzstraße in Berlin's Prenzlauer Berg. In _Achtung Baby_ it is where a marble block, chisel and hammer lie out unsupervised for any child to use.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Achtung Baby]] | Sara Zaske | setting | Adventure playground where a hammer and chisel lie out unsupervised and two kids start pounding marble. |
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8ktd2e4vqeggyz9jttx3c97)
 
 > At Kolle 37, an adventure playground tucked between trendy restaurants in the bustling Prenzlauer Berg neighborhood, someone had set out a marble block on a stump, along with a chisel and a heavy metal hammer.

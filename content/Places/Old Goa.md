@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Old Goa
-created: 2026-11-22
-modified: 2026-12-07T02:15:40.269Z
-published: 2026-12-07T02:15:40.269Z
 aliases:
   - Goa
+title: Old Goa
+created: 2026-11-22
+modified: 2026-12-07T02:15:40.000Z
+published: 2026-12-07T02:15:40.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Old Goa.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -18,10 +23,6 @@ image: Attachments/Places/Old Goa.svg
 location:
   - 15.503
   - 73.912
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[India]]"
 ---
 

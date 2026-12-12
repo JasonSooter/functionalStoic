@@ -2,8 +2,13 @@
 publish: true
 title: Table Bay
 created: 2026-11-22
-modified: 2026-12-07T02:15:49.054Z
-published: 2026-12-07T02:15:49.054Z
+modified: 2026-12-07T02:15:49.000Z
+published: 2026-12-07T02:15:49.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Table Bay.svg
 aliases: []
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
@@ -14,15 +19,11 @@ coordinates: -33.85,18.45
 geo_note: approximate (bay representative point)
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Table Bay.svg
 location:
   - -33.85
   - 18.45
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Cape Town]]"
+image: Attachments/Places/Table Bay.svg
 ---
 
 # Table Bay

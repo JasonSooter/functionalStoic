@@ -1,12 +1,17 @@
 ---
 publish: true
-title: James Bay
-created: 2026-11-26
-modified: 2026-12-07T02:13:22.179Z
-published: 2026-12-07T02:13:22.179Z
 aliases:
   - Hudson Bay
   - Hudson Strait
+title: James Bay
+created: 2026-11-26
+modified: 2026-12-07T02:13:22.000Z
+published: 2026-12-07T02:13:22.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/James Bay.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -16,15 +21,11 @@ coordinates: 53.5,-80.5
 geo_note: approximate (the bay's representative point)
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/James Bay.svg
 location:
   - 53.5
   - -80.5
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Canada]]"
+image: Attachments/Places/James Bay.svg
 ---
 
 # James Bay

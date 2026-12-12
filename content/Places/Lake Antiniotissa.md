@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Lake Antiniotissa
-created: 2026-11-30
-modified: 2026-12-03T20:11:55.214Z
-published: 2026-12-03T20:11:55.214Z
 aliases:
   - Antiniotissa
   - Antinioti Lagoon
   - Lake Antinioti
+title: Lake Antiniotissa
+created: 2026-11-30
+modified: 2026-12-03T20:11:55.000Z
+published: 2026-12-03T20:11:55.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Antiniotissa.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 39.8131
   - 19.8505
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Lake Antiniotissa.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Lake Antiniotissa.svg
 Shallow coastal lagoon in the far north of [[Corfu]], cut off from the sea by a sand dune. In _My Family and Other Animals_ it is the Durrells' favourite haunt and the goal of their biggest family expeditions.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[My Family and Other Animals]] | Gerald Durrell | setting | The family's favourite haunt behind a lily-covered dune, reached by boat for a long day of fishing, collecting and lunch on the sand. |
 
 ## My Family and Other Animals — Gerald Durrell (1956)
+
 Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomhouse.com/books/289004/my-family-and-other-animals-by-gerald-durrell/) · [Readwise highlight](https://read.readwise.io/read/01m8q1dqxfnww213zhafedp0gc)
 
 > Up in the north of the island lay a large lake with the pleasant, jingling name of Antiniotissa, and this place was one of our favourite haunts.

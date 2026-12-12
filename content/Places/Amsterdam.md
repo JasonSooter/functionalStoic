@@ -2,8 +2,13 @@
 publish: true
 title: Amsterdam
 created: 2024-05-18
-modified: 2026-12-03T05:13:33.566Z
-published: 2026-12-03T05:13:33.566Z
+modified: 2026-12-03T05:13:34.000Z
+published: 2026-12-03T05:13:34.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Amsterdam.svg
 aliases: []
 books:
   - The Absolute Best Transportation for Cities (trams)
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.3728
   - 4.8936
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Amsterdam.svg
 ---
 
@@ -37,7 +38,7 @@ Capital of the [[Netherlands]], whose tram network is the model in a Not Just Bi
 | [[Walkable City]] | Jeff Speck | subject | The Netherlands discussion centers on Amsterdam, with its chief planner crediting Jane Jacobs for turning from car-friendliness in the… |
 | Sapiens: A Brief History of Humankind | Yuval Noah Harari | subject | Europe's 17th-century financial capital, where reliable courts and repaid loans drew investors. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.3728&mlon=4.8936#map=11/52.3728/4.8936) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.3728,4.8936)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.3728\&mlon=4.8936#map=11/52.3728/4.8936) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=52.3728,4.8936)
 
 ## Sub-places
 
@@ -51,6 +52,7 @@ Capital of the [[Netherlands]], whose tram network is the model in a Not Just Bi
 - [[Warmoesstraat]]
 
 ## The Absolute Best Transportation for Cities (trams) — Not Just Bikes (2025)
+
 Source: [Original](https://www.youtube.com/watch?v=bNTg9EX7MLw) · [Readwise highlight](https://read.readwise.io/read/01m5ce4c0gce6ey5182hv2c750)
 
 > The tram network here in Amsterdam is pretty great.
@@ -60,6 +62,7 @@ Source: [Original](https://www.youtube.com/watch?v=bNTg9EX7MLw) · [Readwise hig
 - **Why it matters:** The city is the baseline the whole video measures other places against.
 
 ## Walkable City — Jeff Speck (2012)
+
 Source: [[Walkable City]] · [Original](https://openlibrary.org/books/OL36883695M/Walkable_City) · [Readwise highlight](https://read.readwise.io/read/01m5fbnew5cs7pqav2kdech21t)
 
 > In Amsterdam, a city of 783,000, about 400,000 people are out riding their bikes on any given day.
@@ -69,6 +72,7 @@ Source: [[Walkable City]] · [Original](https://openlibrary.org/books/OL36883695
 - **Why it matters:** Model of the cycling revolution and a reminder that it was not always so.
 
 ## Sapiens: A Brief History of Humankind — Yuval Noah Harari (2014)
+
 Source: [Original](https://openlibrary.org/works/OL17075811W) · [Readwise highlight](https://read.readwise.io/read/01m5m76c9h2aktdh62a7eb9rt4)
 
 > Amsterdam was fast becoming not only one of the most important ports of Europe, but also the continent’s financial Mecca.
@@ -80,6 +84,6 @@ Source: [Original](https://openlibrary.org/works/OL17075811W) · [Readwise highl
 ## To do when there
 
 - [ ] **See the portrait of Jan Pieterszoon Coen at the Rijksmuseum.** From Giles Milton, _Nathaniel's Nutmeg_: _"A portrait of Coen hangs in the Rijksmuseum in Amsterdam. Painted in Bantam, it depicts a tall, upright figure with a long and narrow face and deep-set eyes. His lips are thin, his nose aquiline and his cheeks hollow and pale. It is by no means a flattering portrait but it does suggest that Coen was a man in total control of his destiny."_ ([Readwise highlight](https://readwise.io/open/1078821211))
-	- **Which painting:** the Rijksmuseum has two. The one on show is _**Governor-General Jan Pietersz Coen**_, **SK-A-3758**, anonymous, dated 1620–1675, half-length with a walking stick and his arms upper left, part of a series of governors-general; listed **on display in gallery 2.9** ([Rijksmuseum](https://www.rijksmuseum.nl/en/collection/SK-A-3758)). The other, **SK-A-4528**, is an 18th-century copy made in Batavia, with no display location given ([Rijksmuseum](https://www.rijksmuseum.nl/en/collection/SK-A-4528)).
-	- ⚠️ **"Painted in Bantam" isn't confirmed:** neither museum page mentions Bantam. Check the gallery number before you go; displays change.
-	- **The museum's own label** doesn't flatter him either: it says Coen founded Batavia in 1619, used violent force, and wiped out the population of the Banda Islands to win the nutmeg monopoly (SK-A-3758 page, paraphrased). That's the 1621 Banda conquest at the centre of Milton's book.
+  - **Which painting:** the Rijksmuseum has two. The one on show is _**Governor-General Jan Pietersz Coen**_, **SK-A-3758**, anonymous, dated 1620–1675, half-length with a walking stick and his arms upper left, part of a series of governors-general; listed **on display in gallery 2.9** ([Rijksmuseum](https://www.rijksmuseum.nl/en/collection/SK-A-3758)). The other, **SK-A-4528**, is an 18th-century copy made in Batavia, with no display location given ([Rijksmuseum](https://www.rijksmuseum.nl/en/collection/SK-A-4528)).
+  - ⚠️ **"Painted in Bantam" isn't confirmed:** neither museum page mentions Bantam. Check the gallery number before you go; displays change.
+  - **The museum's own label** doesn't flatter him either: it says Coen founded Batavia in 1619, used violent force, and wiped out the population of the Banda Islands to win the nutmeg monopoly (SK-A-3758 page, paraphrased). That's the 1621 Banda conquest at the centre of Milton's book.

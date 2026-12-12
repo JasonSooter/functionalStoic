@@ -1,12 +1,16 @@
 ---
 publish: true
-title: St Helena
-created: 2026-11-22
-modified: 2026-12-07T02:16:10.780Z
-published: 2026-12-07T02:16:10.780Z
 aliases:
   - Saint Helena
-  - Jamestown (St Helena)
+title: St Helena
+created: 2026-11-22
+modified: 2026-12-07T02:16:11.000Z
+published: 2026-12-07T02:16:11.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/St Helena.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -15,14 +19,10 @@ color: purple
 coordinates: -15.9244,-5.7181
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/St Helena.svg
 location:
   - -15.9244
   - -5.7181
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
+image: Attachments/Places/St Helena.svg
 ---
 
 # St Helena

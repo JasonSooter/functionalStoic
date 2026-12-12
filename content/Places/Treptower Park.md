@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Treptower Park
-created: 2026-11-26
-modified: 2026-11-29T14:13:46.768Z
-published: 2026-11-29T14:13:46.768Z
 aliases:
   - Treptower Park (Berlin)
+title: Treptower Park
+created: 2026-11-26
+modified: 2026-11-29T14:13:47.000Z
+published: 2026-11-29T14:13:47.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Treptower Park.svg
 books:
   - "[[Achtung Baby]]"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 52.4883
   - 13.4697
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Treptower Park.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Treptower Park.svg
 Large riverside park on the Spree in Berlin's Treptow district. In _Achtung Baby_ it is the woods and playground across the street from Sophia Zaske's first kita.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Achtung Baby]] | Sara Zaske | backdrop | The park by Sophia's first kita: outdoor play, and the path where her group returns singing from a two-night trip. |
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8kg3vnrm8qajw0a8acje5j9)
 
 > often visited the playground or the woods in the massive 216-acre Treptower Park across the street.

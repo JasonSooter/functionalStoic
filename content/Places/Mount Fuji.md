@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mount Fuji
-created: 2026-03-07
-modified: 2026-11-30T23:16:05.111Z
-published: 2026-11-30T23:16:05.111Z
 aliases:
   - Fuji
   - Fujisan
+title: Mount Fuji
+created: 2026-03-07
+modified: 2026-11-30T23:16:05.000Z
+published: 2026-11-30T23:16:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mount Fuji.svg
 books:
   - "[[Hunchback]]"
   - "[[Wanderlust - A History of Walking]]"
@@ -19,10 +24,6 @@ image: Attachments/Places/Mount Fuji.svg
 location:
   - 35.3608
   - 138.7275
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Japan]]"
 ---
 
@@ -31,14 +32,16 @@ within: "[[Japan]]"
 Japan's highest mountain, on the border of Shizuoka and Yamanashi prefectures in [[Japan]]. In Saou Ichikawa's Hunchback it is the faint view the narrator cannot turn her head toward; in _Wanderlust_ Hokusai's views of it show how a mountain's form dissolves as you climb.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Hunchback]] | Saou Ichikawa | backdrop | Faintly visible from Shaka's window, on the side she cannot turn her head toward. |
 | [[Wanderlust - A History of Walking\|Wanderlust: A History of Walking]] | Rebecca Solnit | subject | In Hokusai's prints the cone orients everything, except in the one where pilgrims climb it and it becomes rough rock underfoot. |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.3608&mlon=138.7275#map=16/35.3608/138.7275) · [Google Maps](https://www.google.com/maps/search/?api=1&query=35.3608,138.7275)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=35.3608\&mlon=138.7275#map=16/35.3608/138.7275) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=35.3608,138.7275)
 
 ## Hunchback — Saou Ichikawa (2023)
+
 Source: [[Hunchback]] · [Original](https://openlibrary.org/works/OL42393648W) · [Readwise highlight](https://read.readwise.io/read/01m5c3nx2vqa95zd0zg8fnqtc4)
 
 > On clear days, the peak of Mount Fuji was faintly visible from my west-facing floor-to-ceiling window, but west lay to the right, meaning I couldn’t turn my head in that direction.
@@ -49,6 +52,7 @@ Source: [[Hunchback]] · [Original](https://openlibrary.org/works/OL42393648W) �
 - **Real vs. fictional:** A real mountain, seen from a fictional group home.
 
 ## Wanderlust: A History of Walking — Rebecca Solnit (2000)
+
 Source: [[Wanderlust - A History of Walking]] · [Original](https://www.penguinrandomhouse.com/books/332360/wanderlust-by-rebecca-solnit/) · [Readwise highlight](https://read.readwise.io/read/01m8qbrkhdy1ag9f7pvt8rmzgq)
 
 > Only in the print of pilgrims actually ascending the mountain does the familiar shape that unites the other prints vanish.

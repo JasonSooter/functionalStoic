@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Ambon
-created: 2026-11-22
-modified: 2026-12-07T02:13:27.283Z
-published: 2026-12-07T02:13:27.283Z
 aliases:
   - Amboyna
   - Ambon Island
+title: Ambon
+created: 2026-11-22
+modified: 2026-12-07T02:13:27.000Z
+published: 2026-12-07T02:13:27.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Ambon.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -15,15 +20,11 @@ color: purple
 coordinates: -3.6381,128.1172
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Ambon.svg
 location:
   - -3.6381
   - 128.1172
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
+image: Attachments/Places/Ambon.svg
 ---
 
 # Ambon

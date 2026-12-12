@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Lake Koocanusa
-created: 2026-11-28
-modified: 2026-11-30T08:15:58.967Z
-published: 2026-11-30T08:15:58.967Z
 aliases:
   - Koocanusa
+title: Lake Koocanusa
+created: 2026-11-28
+modified: 2026-11-30T08:15:59.000Z
+published: 2026-11-30T08:15:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Lake Koocanusa.svg
 books:
   - Kerplunk!
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 48.92
   - -115.18
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Montana]]"
 image: Attachments/Places/Lake Koocanusa.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Lake Koocanusa.svg
 Long reservoir on the Kootenai River behind Libby Dam, reaching from northwest Montana into British Columbia. In Patrick McManus's _Kerplunk!_ it is where a bull trout is lost for want of a decent netter.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Kerplunk! | Patrick F. McManus | backdrop | After a fishless day for kokanee, the narrator hooks a big bull trout under a cliff, and Dave botches the netting. |
 
 ## Kerplunk! — Patrick F. McManus (2007)
+
 Source: [Original](https://www.simonandschuster.com/books/Kerplunk!/Patrick-F-McManus/9780743280501) · [Readwise highlight](https://read.readwise.io/read/01m8nr7ban6158c1qp0r68erts)
 
 > Once, we had been fishing for kokanee at Lake Koocanusa without taking a single fish in several hours.

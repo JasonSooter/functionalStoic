@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Fort Amsterdam
-created: 2026-11-26
-modified: 2026-12-07T02:16:19.789Z
-published: 2026-12-07T02:16:19.789Z
 aliases:
   - New Amsterdam
   - Fort New Amsterdam
+title: Fort Amsterdam
+created: 2026-11-26
+modified: 2026-12-07T02:16:20.000Z
+published: 2026-12-07T02:16:20.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Fort Amsterdam.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Fort Amsterdam.svg
 location:
   - 40.7042
   - -74.0137
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Manhattan]]"
 ---
 

@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Nailaka
-created: 2026-12-02
-modified: 2026-12-07T02:14:24.019Z
-published: 2026-12-07T02:14:24.019Z
 aliases:
   - Pulau Nailaka
+title: Nailaka
+created: 2026-12-02
+modified: 2026-12-07T02:14:24.000Z
+published: 2026-12-07T02:14:24.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Nailaka.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -14,15 +19,11 @@ color: purple
 coordinates: -4.5351,129.6972
 geo_source: OSM relation 20682033
 icon: book
-image: Attachments/Places/Nailaka.svg
 location:
   - -4.5351
   - 129.6972
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Banda Islands]]"
+image: Attachments/Places/Nailaka.svg
 ---
 
 # Nailaka

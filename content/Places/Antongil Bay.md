@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Antongil Bay
-created: 2026-11-22
-modified: 2026-12-07T02:14:31.368Z
-published: 2026-12-07T02:14:31.368Z
 aliases:
   - Atongill
+title: Antongil Bay
+created: 2026-11-22
+modified: 2026-12-07T02:14:31.000Z
+published: 2026-12-07T02:14:31.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Antongil Bay.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -15,15 +20,11 @@ coordinates: -15.75,49.8403
 geo_note: approximate (bay representative point)
 geo_source: Wikipedia (en)
 icon: book
-image: Attachments/Places/Antongil Bay.svg
 location:
   - -15.75
   - 49.8403
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Madagascar]]"
+image: Attachments/Places/Antongil Bay.svg
 ---
 
 # Antongil Bay

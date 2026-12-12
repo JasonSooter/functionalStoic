@@ -1,12 +1,17 @@
 ---
 publish: true
-title: ATLAS experiment
-created: 2026-12-01
-modified: 2026-12-01T20:13:14.038Z
-published: 2026-12-01T20:13:14.038Z
 aliases:
   - ATLAS cavern
   - LHC Point 1
+title: ATLAS experiment
+created: 2026-12-01
+modified: 2026-12-01T20:13:14.000Z
+published: 2026-12-01T20:13:14.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/ATLAS experiment.svg
 books:
   - Inside CERN’s Huge Upgrade
 categories:
@@ -18,10 +23,6 @@ icon: video
 location:
   - 46.2356
   - 6.0553
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[CERN]]"
 image: Attachments/Places/ATLAS experiment.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/ATLAS experiment.svg
 Particle detector in a cavern about 80 metres under Point 1 of the Large Hadron Collider, beside the main [[CERN]] campus near Geneva. The B1M's tour of CERN's High-Luminosity upgrade goes down to it as the spot where the Higgs boson was found.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Inside CERN’s Huge Upgrade | The B1M | setting | A 7,000-tonne detector in a cavern 80 m down, where the Higgs boson was discovered in 2012. |
 
 ## Inside CERN’s Huge Upgrade — The B1M
+
 Source: [Original](https://www.youtube.com/watch?v=8ZyyyshzKw8) · [Readwise highlight](https://read.readwise.io/read/01m8sks8r7xwpkgrsdc2sdq425)
 
 > Point 1 is the site closest to the main CERN campus, and it's where ATLAS, one of the main experimental caverns, can be found.

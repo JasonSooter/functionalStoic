@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Madura
-created: 2026-11-22
-modified: 2026-12-07T02:15:58.895Z
-published: 2026-12-07T02:15:58.895Z
 aliases:
   - Madura Island
+title: Madura
+created: 2026-11-22
+modified: 2026-12-07T02:15:59.000Z
+published: 2026-12-07T02:15:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Madura.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Madura.svg
 location:
   - -7.06
   - 113.4
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Indonesia]]"
 ---
 

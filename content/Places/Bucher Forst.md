@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Bucher Forst
-created: 2026-11-26
-modified: 2026-11-29T14:13:36.419Z
-published: 2026-11-29T14:13:36.419Z
 aliases:
   - Bucher wald
   - Bucher Wald
+title: Bucher Forst
+created: 2026-11-26
+modified: 2026-11-29T14:13:36.000Z
+published: 2026-11-29T14:13:36.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bucher Forst.svg
 books:
   - "[[Achtung Baby]]"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Bucher Forst.svg
 location:
   - 52.6482
   - 13.4814
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 ---
 
@@ -31,11 +32,13 @@ within: "[[Berlin]]"
 Forest at Buch on Berlin's northern edge. In _Achtung Baby_ it is "Bucher wald", the forest Ozzie discovers with his kita and proudly leads his family through.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Achtung Baby]] | Sara Zaske | turning point | The forest Ozzie found on kita trips; he leads the family on a long walk and finds quiet there. |
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8ktd3qvxrgpdwbd7hpc9e3n)
 
 > Bucher wald was large and far enough from the busy streets that once in the woods almost all outside sound faded away. It was easy to feel like we weren’t near a city but deep in the wilds somewhere.

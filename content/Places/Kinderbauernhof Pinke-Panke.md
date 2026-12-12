@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Kinderbauernhof Pinke-Panke
-created: 2026-11-26
-modified: 2026-11-29T14:13:18.366Z
-published: 2026-11-29T14:13:18.366Z
 aliases:
   - Pinke Panke
   - Pinke-Panke
+title: Kinderbauernhof Pinke-Panke
+created: 2026-11-26
+modified: 2026-11-29T14:13:18.000Z
+published: 2026-11-29T14:13:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Kinderbauernhof Pinke-Panke.svg
 books:
   - "[[Achtung Baby]]"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Kinderbauernhof Pinke-Panke.svg
 location:
   - 52.5689
   - 13.3887
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 ---
 
@@ -31,11 +32,13 @@ within: "[[Berlin]]"
 Children's farm by the Bürgerpark in Berlin-Pankow. In _Achtung Baby_ it is the child farm where school-age kids muck out stalls on their own and teenagers claim the old barn.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Achtung Baby]] | Sara Zaske | backdrop | A muddy March visit to a child farm where kids work the animals alone and teens hang out in the barn. |
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8ktd0rhrhhtvpaakbmtch13)
 
 > One of the best was Pinke Panke, located north of Berlin. We visited this child farm on a cold misty day in March, when it seemed the whole place was nothing but a huge mud puddle.

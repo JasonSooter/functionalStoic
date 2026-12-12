@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Myrtle Beach (The Sense of Wonder)
-created: 2026-11-28
-modified: 2026-11-30T08:15:59.011Z
-published: 2026-11-30T08:15:59.011Z
 aliases:
   - The night beach (The Sense of Wonder)
+title: Myrtle Beach (The Sense of Wonder)
+created: 2026-11-28
+modified: 2026-11-30T08:15:59.000Z
+published: 2026-11-30T08:15:59.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Myrtle Beach (The Sense of Wonder).svg
 books:
   - Sense of Wonder
 categories:
@@ -13,17 +18,12 @@ categories:
 color: gray
 confidence: inferred
 coordinates: 33.7303,-78.8697
-geo_note: "inferred: the book's night beach is unnamed; one study of the essay's settings\
-  \ places it at Myrtle Beach, SC; pin is the city's point"
+geo_note: "inferred: the book's night beach is unnamed; one study of the essay's settings places it at Myrtle Beach, SC; pin is the city's point"
 geo_source: Wikipedia (en)
 icon: book
 location:
   - 33.7303
   - -78.8697
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Myrtle Beach, South Carolina]]"
 image: Attachments/Places/Myrtle Beach (The Sense of Wonder).svg
 ---
@@ -33,6 +33,7 @@ image: Attachments/Places/Myrtle Beach (The Sense of Wonder).svg
 The stormy night beach that opens Rachel Carson's _The Sense of Wonder_, where she carries her infant nephew Roger to the surf. The book never names it; it is pinned on Myrtle Beach, South Carolina, where one study of the essay places it.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Sense of Wonder | Rachel Carson | setting | On a stormy autumn night Carson carries twenty-month-old Roger to the surf; later they hunt ghost crabs by flashlight. |

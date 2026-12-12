@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Hotel Metropole (Vienna)
-created: 2026-11-28
-modified: 2026-11-30T11:11:04.649Z
-published: 2026-11-30T11:11:04.649Z
 aliases:
   - Hotel Metropole
   - Gestapo headquarters (Vienna)
+title: Hotel Metropole (Vienna)
+created: 2026-11-28
+modified: 2026-11-30T11:11:05.000Z
+published: 2026-11-30T11:11:05.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hotel Metropole (Vienna).svg
 books:
   - Chess Story
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Hotel Metropole (Vienna).svg
 location:
   - 48.2131
   - 16.3742
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Vienna]]"
 ---
 
@@ -31,11 +32,13 @@ within: "[[Vienna]]"
 Former grand hotel on the Morzinplatz in [[Vienna]], taken over as the Gestapo's headquarters after 1938. In Zweig's _Chess Story_ it is where Dr. B. is held in a locked room in total isolation, the ordeal at the heart of the novella.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Chess Story | Stefan Zweig | setting | Held alone in a Gestapo hotel room, Dr. B. learns chess from a stolen book, then plays himself into breakdown. |
 
 ## Chess Story — Stefan Zweig (1942)
+
 Source: [Original](https://www.nyrb.com/products/chess-story) · [Readwise highlight](https://read.readwise.io/read/01m8mf00hnj28x5ktgb44jjcpd) · [Readwise highlight](https://read.readwise.io/read/01m8mscy1cqah0m3hs03035dhc)
 
 > Instead, as if they were being accorded preferential treatment, they were taken to a hotel, the Hotel Metropole—also the Gestapo’s headquarters—where they were each given separate rooms.

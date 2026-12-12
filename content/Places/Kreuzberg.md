@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Kreuzberg
-created: 2026-11-08
-modified: 2026-12-02T08:15:39.019Z
-published: 2026-12-02T08:15:39.019Z
 aliases:
   - Oberbaum Bridge
+title: Kreuzberg
+created: 2026-11-08
+modified: 2026-12-02T08:15:39.000Z
+published: 2026-12-02T08:15:39.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Kreuzberg.svg
 books:
   - Bicycle Diaries
   - "[[Achtung Baby]]"
@@ -20,10 +25,6 @@ image: Attachments/Places/Kreuzberg.svg
 location:
   - 52.4875
   - 13.3833
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 ---
 
@@ -32,6 +33,7 @@ within: "[[Berlin]]"
 District of [[Berlin]] that lay against the Wall in the West. David Byrne remembers it as the city's Wall-era punk underworld, Sara Zaske finds her midwife and hospital there in _Achtung Baby_, and _German Men Sit Down to Pee_ makes it the home of the May Day riots.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Bicycle Diaries | David Byrne | backdrop | "The Lower East Side of West Berlin": a decadent bohemia in full view of the East. |
@@ -44,6 +46,7 @@ District of [[Berlin]] that lay against the Wall in the West. David Byrne rememb
 - [[Mustafa's Gemüse Kebap]]
 
 ## Bicycle Diaries — David Byrne (2009)
+
 Source: [Original](https://openlibrary.org/works/OL14993423W) · [Readwise highlight](https://read.readwise.io/read/01m7641t4f2p9dhm8xazb4g4f5)
 
 > Kreuzberg, the Lower East Side of West Berlin, was one of the most decadent low-life places I’ve ever seen.
@@ -53,6 +56,7 @@ Source: [Original](https://openlibrary.org/works/OL14993423W) · [Readwise highl
 - **Why it matters:** Kreuzberg is his memory of divided Berlin, set against the post-Wall luxury that has since moved into Mitte and Friedrichstrasse.
 
 ## Achtung Baby — Sara Zaske (2018)
+
 Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/achtung-baby-the-german-art-of-raising-self-reliant-children) · [Readwise highlight](https://read.readwise.io/read/01m8kg3tg5b8xjvzvrndmshpa4)
 
 > a second ancient U-Bahn that traveled on top of the historic redbrick Oberbaum Bridge over the Spree River into Kreuzberg.
@@ -62,6 +66,7 @@ Source: [[Achtung Baby]] · [Original](https://www.hachette.co.nz/sara-zaske/ach
 - **Why it matters:** The Kreuzberg chapters are where German birth care (midwives, an unhurried hospital) wins Zaske over; the hospital is unnamed, so it stays in this note rather than getting its own pin. ⚠️
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)
+
 Source: [[German Men Sit Down to Pee and Other Insights Into German Culture]] · [Original](https://www.goodreads.com/book/show/30556935) · [Readwise highlight](https://read.readwise.io/read/01m8tx1wa78whnsyd0y8hz7kwg)
 
 > The first May Day riot in Kreuzberg took place in 1987 when civilian unrest drove the police out of the SO36 postcode for several hours.

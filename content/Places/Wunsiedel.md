@@ -2,8 +2,13 @@
 publish: true
 title: Wunsiedel
 created: 2026-12-01
-modified: 2026-12-02T08:16:06.277Z
-published: 2026-12-02T08:16:06.277Z
+modified: 2026-12-02T08:16:06.000Z
+published: 2026-12-02T08:16:06.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Wunsiedel.svg
 aliases: []
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 50.0167
   - 12.0167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Bavaria]]"
 image: Attachments/Places/Wunsiedel.svg
 ---
@@ -29,6 +30,7 @@ image: Attachments/Places/Wunsiedel.svg
 Small town in Upper Franconia, [[Bavaria]], once the burial place of Rudolf Heß. In _German Men Sit Down to Pee_ it is the example of how a town fights the Neo-Nazis who march there every year.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | subject | A Neo-Nazi pilgrimage town turns the 2014 march into an involuntary charity walk for EXIT Deutschland. |

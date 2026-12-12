@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Mocha
-created: 2026-11-26
-modified: 2026-12-07T02:16:12.324Z
-published: 2026-12-07T02:16:12.324Z
 aliases:
   - Mokha
   - Al-Makha
+title: Mocha
+created: 2026-11-26
+modified: 2026-12-07T02:16:12.000Z
+published: 2026-12-07T02:16:12.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mocha.svg
 books:
   - "[[Nathaniel's Nutmeg — Reader's Companion]]"
 categories:
@@ -19,10 +24,6 @@ image: Attachments/Places/Mocha.svg
 location:
   - 13.3179
   - 43.2501
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Yemen]]"
 ---
 
