@@ -39,8 +39,8 @@
       }
     },
     {
-      "name": "Let feed readers fetch the RSS feeds",
-      "description": "Skip Bot Protection on /feed.xml and /index.xml; runs after the crawler deny rule.",
+      "name": "Let feed readers and robots.txt past Bot Protection",
+      "description": "Skip Bot Protection on /feed.xml, /index.xml and /robots.txt; runs after the crawler deny rule.",
       "active": true,
       "conditionGroup": [
         {
@@ -50,7 +50,8 @@
               "op": "inc",
               "value": [
                 "/feed.xml",
-                "/index.xml"
+                "/index.xml",
+                "/robots.txt"
               ]
             }
           ]
