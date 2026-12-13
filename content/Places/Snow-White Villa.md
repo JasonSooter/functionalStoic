@@ -1,18 +1,13 @@
 ---
 publish: true
+title: Snow-White Villa
+created: 2026-10-07
+modified: 2026-12-13T02:17:27.307Z
+published: 2026-12-13T02:17:27.307Z
 aliases:
   - Criseda
   - Villa Criseda
   - the white villa
-title: Snow-White Villa
-created: 2026-10-07
-modified: 2026-11-28T02:12:44.000Z
-published: 2026-11-28T02:12:44.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Snow-White Villa.svg
 books:
   - "[[My Family and Other Animals]]"
 categories:
@@ -20,12 +15,17 @@ categories:
 color: purple
 confidence: documented
 coordinates: 39.5798,19.9128
-geo_note: approximate (Perama village; the villa, Criseda, stands on a rise above the Chalikiopoulou lagoon, plot not given)
+geo_note: approximate (Perama village; the villa, Criseda, stands on a rise above
+  the Chalikiopoulou lagoon, plot not given)
 geo_source: OSM node 1771649741
 icon: book
 location:
   - 39.5798
   - 19.9128
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Snow-White Villa.svg
 ---
@@ -50,4 +50,3 @@ Source: [[My Family and Other Animals]] · [Original](https://www.penguinrandomh
 - **In the book:** When Great-Aunt Hermione threatens to visit, Larry proposes they move "to a smaller villa" so there is no room for her, and Mother agrees. Spiro finds the new house: a white villa on a hilltop among olive trees, with a walled wild-flower garden, a magnolia, and a rutted drive down through olive groves, vineyards and orchards to the road. Gerry says it was here that he "got on really intimate terms with the mantids", and the garden wall's geckos, among them Geronimo under a stone in the zinnia bed beneath his window, become his new hunting ground. Geronimo's fight with the mantis Cicely is staged on Gerry's bed. In the olive valley to the left of the villa, ringed by clay cliffs and myrtle-covered boulders, Gerry rolls a rotten trunk and finds the two huge toads. Half a mile away rises a conical hill crowned with three little olive groves he calls the Cyclamen Woods; from a thorny nest there he takes the two magpie nestlings, the Magenpies, whose raids on Larry's room start "a chain of coincidences" involving Larry and Mr Kralefsky.
 - **Why it matters:** The third villa gives the book its last part and a smaller, quieter household after the crowded middle section. Its garden wall, olive valley and the Cyclamen Woods hill are the stage for the mantid, gecko, toad and magpie episodes of the later chapters.
 - **Real vs. fictional:** The book names no village. The Durrelliana "Corfu landscapes" page identifies it as Criseda in Perama, which "stands on a prominent rise overlooking Lake Halikiopoulou". ⚠️ The pin is Perama village, which it shares with the [[Strawberry-Pink Villa]], not the house itself. The Cyclamen Woods are Gerry's own name for an unnamed hill "half a mile or so from the villa", so they are folded in here rather than pinned.
-- **Read so far:** about 66% (still reading).
