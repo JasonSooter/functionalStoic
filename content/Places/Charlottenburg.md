@@ -2,13 +2,8 @@
 publish: true
 title: Charlottenburg
 created: 2026-12-01
-modified: 2026-12-02T08:16:02.000Z
-published: 2026-12-02T08:16:02.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Charlottenburg.svg
+modified: 2026-12-14T02:13:04.617Z
+published: 2026-12-14T02:13:04.617Z
 aliases: []
 books:
   - "[[German Men Sit Down to Pee and Other Insights Into German Culture]]"
@@ -21,6 +16,10 @@ icon: book
 location:
   - 52.5167
   - 13.3
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Charlottenburg.svg
 ---
@@ -30,10 +29,12 @@ image: Attachments/Places/Charlottenburg.svg
 Locality in western [[Berlin]]. In _German Men Sit Down to Pee_ it is where Herta Heuwer sold the first Currywurst from a snack stand in 1949.
 
 ## At a glance
-
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German Men Sit Down to Pee and Other Insights Into German Culture\|German Men Sit Down to Pee and Other Insights into German Culture]] | Niklas Frank, James Cave | setting | Herta Heuwer's 1949 snack stand, where Currywurst fed the workers rebuilding the ruined city. |
+
+## Sub-places
+- [[Kurfürstendamm]]
 
 ## German Men Sit Down to Pee and Other Insights into German Culture — Niklas Frank, James Cave (2016)
 
