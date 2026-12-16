@@ -37,7 +37,7 @@ npm run build -- --serve
 The site is closed to crawlers: search engines, AI crawlers, SEO tools and scraping libraries. Link-preview fetchers (Facebook/iMessage, X, Slack, LinkedIn, Discord, Telegram, WhatsApp…) are still let in, so a shared link keeps its preview. Three layers:
 
 - `root/robots.txt` disallows everything except the link-preview agents, and every response carries `X-Robots-Tag: noindex, …` (`vercel.json`).
-- The Vercel Firewall enforces it: the managed AI Bots ruleset denies AI crawlers, Bot Protection challenges non-browser traffic (verified link-preview bots pass), and a custom rule denies the user agents listed in `firewall/config.json`. A second rule lets feed readers and polite crawlers past Bot Protection on `/feed.xml`, `/index.xml` and `/robots.txt` (it runs after the deny rule, so named crawlers stay blocked there too).
+- The Vercel Firewall enforces it: the managed AI Bots ruleset denies AI crawlers, Bot Protection challenges other non-browser traffic, and a custom rule denies the user agents listed in `firewall/config.json`. A second rule lets feed readers and polite crawlers past Bot Protection on `/feed.xml`, `/index.xml` and `/robots.txt`, and link-preview user agents past it everywhere (it runs after the deny rule, so named crawlers stay blocked). Previews need this because apps such as WhatsApp and iMessage fetch them from the sender's own device, which Vercel can't verify as a known bot; the cost is that a scraper posing as one of them gets through.
 - The firewall isn't part of the deployment. Change it by editing `firewall/config.json` and running `sh scripts/apply-firewall.sh`, which replaces the project's whole firewall configuration.
 
 ## Upgrading Quartz
