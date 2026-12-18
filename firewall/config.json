@@ -39,8 +39,8 @@
       }
     },
     {
-      "name": "Let feed readers and robots.txt past Bot Protection",
-      "description": "Skip Bot Protection on /feed.xml, /index.xml and /robots.txt; runs after the crawler deny rule.",
+      "name": "Let feeds, robots.txt and link previews past Bot Protection",
+      "description": "Skip Bot Protection on the feeds and robots.txt, and for link-preview user agents; runs after the crawler deny rule.",
       "active": true,
       "conditionGroup": [
         {
@@ -53,6 +53,15 @@
                 "/index.xml",
                 "/robots.txt"
               ]
+            }
+          ]
+        },
+        {
+          "conditions": [
+            {
+              "type": "user_agent",
+              "op": "re",
+              "value": "(facebookexternalhit|twitterbot|slackbot|linkedinbot|discordbot|telegrambot|whatsapp|skypeuripreview|redditbot|mastodon|bluesky)"
             }
           ]
         }
