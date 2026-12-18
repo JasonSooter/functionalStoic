@@ -1,12 +1,12 @@
 ---
 publish: true
+title: Spain
+created: 2023-12-12T03:43:03.000Z
+modified: 2026-12-18T02:13:49.080Z
+published: 2026-12-18T02:13:49.080Z
 aliases:
   - Barcelona, Spain
   - Barcelona
-title: Spain
-created: 2023-12-12T03:43:03.000Z
-modified: 2026-10-23T11:13:06.000Z
-published: 2026-10-23T11:13:06.000Z
 tags:
   - travel/europe/europe-2023
   - travel/europe/spain/barcelona
@@ -45,10 +45,10 @@ flag: 🇪🇸
 ## Barcelona
 
 - Public Transportation
-  - TMB App (City of Barcelona)
-  - Donkey Republic Bike Rental App
+	- TMB App (City of Barcelona)
+	- Donkey Republic Bike Rental App
 - Flight from Barcelona to [[Portugal|Portugal]]
-  - EasyJet
+	- EasyJet
 
 ### Superilla de Sant Antoni (superblock)
 
@@ -64,6 +64,7 @@ _Added 2026-09-25 by Claude (source/ai/claude)._
 - [[Badajoz]]
 - [[Canary Islands]]
 - [[Cádiz]]
+- [[Linares]]
 - [[Madrid]]
 - [[Numantia]]
 - [[Pamplona]]
