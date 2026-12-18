@@ -2,8 +2,8 @@
 publish: true
 title: Boulevard du Temple
 created: 2026-12-17
-modified: 2026-12-18T02:15:35.523Z
-published: 2026-12-18T02:15:35.523Z
+modified: 2026-12-18T05:36:10.686Z
+published: 2026-12-18T05:36:10.686Z
 aliases: []
 books:
   - "[[Non-Things - Upheaval in the Lifeworld]]"
@@ -34,7 +34,8 @@ Boulevard in the 3rd and 11th arrondissements of [[Paris]], the street in Daguer
 | [[Non-Things - Upheaval in the Lifeworld\|Non-Things: Upheaval in the Lifeworld]] | Byung-Chul Han | subject | Daguerre's long exposure empties a busy Paris street, leaving only what stands still: "stillness redeems". |
 
 ## Non-Things: Upheaval in the Lifeworld — Byung-Chul Han (2021)
-Source: [[Non-Things - Upheaval in the Lifeworld]] · [Original](https://www.politybooks.com/bookdetail?book_slug=non-things-upheaval-in-the-lifeworld--9781509551699) · [Readwise highlight](https://read.readwise.io/read/01ma3ercqss65tkgajw0v588wb)
+
+Source: [[Non-Things - Upheaval in the Lifeworld]] · [Original](https://openlibrary.org/works/OL26356002W) · [Readwise highlight](https://read.readwise.io/read/01ma3ercqss65tkgajw0v588wb)
 
 > Apart from buildings and trees, only one human figure is recognizable, a man who is standing still to have his shoes cleaned.
 

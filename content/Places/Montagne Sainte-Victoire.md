@@ -2,8 +2,8 @@
 publish: true
 title: Montagne Sainte-Victoire
 created: 2026-12-16
-modified: 2026-12-18T02:13:42.532Z
-published: 2026-12-18T02:13:42.532Z
+modified: 2026-12-18T05:36:14.554Z
+published: 2026-12-18T05:36:14.554Z
 aliases:
   - Sainte-Victoire
   - Mont Sainte-Victoire
@@ -38,7 +38,7 @@ Limestone ridge east of Aix-en-Provence that Cézanne painted again and again. I
 
 ## Non-Things: Upheaval in the Lifeworld — Byung-Chul Han (2021)
 
-Source: [[Non-Things - Upheaval in the Lifeworld]] · [Original](https://www.politybooks.com/bookdetail?book_slug=non-things-upheaval-in-the-lifeworld--9781509551699) · [Readwise highlight](https://read.readwise.io/read/01ma0wfqgsxr191028x4sq1xnn)
+Source: [[Non-Things - Upheaval in the Lifeworld]] · [Original](https://openlibrary.org/works/OL26356002W) · [Readwise highlight](https://read.readwise.io/read/01ma0wfqgsxr191028x4sq1xnn)
 
 > For Cézanne, the task of the painter is _to establish silence_. The Montagne Sainte-Victoire appears to him as a _rising massif of stillness_ that he must _obey_.
 

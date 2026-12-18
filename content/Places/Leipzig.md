@@ -2,8 +2,8 @@
 publish: true
 title: Leipzig
 created: 2026-11-17T02:16:39.000Z
-modified: 2026-12-18T02:15:35.551Z
-published: 2026-12-18T02:15:35.551Z
+modified: 2026-12-18T05:36:17.919Z
+published: 2026-12-18T05:36:17.919Z
 aliases: []
 books:
   - "How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss"
@@ -39,7 +39,8 @@ City in [[Saxony]], eastern Germany. In Adam Fletcher's How to Be German, a job 
 - [[Waldstraßenviertel]]
 
 ## How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss — Adam Fletcher (2013)
-Source: [Original](https://www.lovelybooks.de/autor/Adam-Fletcher/How-to-be-German-in-50-easy-steps-1344898970-w/) · [Readwise highlight](https://read.readwise.io/read/01ma3erdescfzkyjnbvc9bnxtr)
+
+Source: [Original](https://openlibrary.org/works/OL33675574W) · [Readwise highlight](https://read.readwise.io/read/01ma3erdescfzkyjnbvc9bnxtr)
 
 > ‹Would you like to move to Leipzig?›
 

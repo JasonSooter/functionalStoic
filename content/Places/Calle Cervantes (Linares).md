@@ -2,8 +2,8 @@
 publish: true
 title: Calle Cervantes (Linares)
 created: 2026-12-17
-modified: 2026-12-18T02:15:35.495Z
-published: 2026-12-18T02:15:35.495Z
+modified: 2026-12-18T05:36:08.230Z
+published: 2026-12-18T05:36:08.230Z
 aliases:
   - Calle Cervantes
 books:
@@ -36,7 +36,8 @@ Street in [[Linares]], Andalusia. In Byung-Chul Han's Non-Things, quoting Peter 
 | [[Non-Things - Upheaval in the Lifeworld\|Non-Things: Upheaval in the Lifeworld]] | Byung-Chul Han | subject | Handke's tiny basement bar off Calle Cervantes, where a jukebox "performs a spatial miracle". |
 
 ## Non-Things: Upheaval in the Lifeworld — Byung-Chul Han (2021)
-Source: [[Non-Things - Upheaval in the Lifeworld]] · [Original](https://www.politybooks.com/bookdetail?book_slug=non-things-upheaval-in-the-lifeworld--9781509551699) · [Readwise highlight](https://read.readwise.io/read/01ma3erb6txqyjf6czapvg1d1v)
+
+Source: [[Non-Things - Upheaval in the Lifeworld]] · [Original](https://openlibrary.org/works/OL26356002W) · [Readwise highlight](https://read.readwise.io/read/01ma3erb6txqyjf6czapvg1d1v)
 
 > The protagonist comes across it in a lower ground-floor bar in a side street of the Calle Cervantes in Linares.
 
