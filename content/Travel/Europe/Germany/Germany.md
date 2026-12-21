@@ -1,20 +1,14 @@
 ---
 publish: true
+title: Germany
+created: 2024-08-10T03:01:42.779Z
+modified: 2026-12-21T02:13:53.700Z
+published: 2026-12-21T02:13:53.700Z
 aliases:
   - Berlin, Germany
   - Berlin
-title: Germany
-created: 2024-08-10T03:01:42.779Z
-modified: 2026-11-23T02:21:18.000Z
-published: 2026-11-23T02:21:18.000Z
-tags:
-  - travel/europe/europe-2023
-  - travel/europe/germany/berlin
-  - travel/europe/germany
-  - places
-  - place/literary
-  - source/ai/claude
-books: []
+books:
+  - "How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss"
 categories:
   - "[[Places]]"
 color: blue
@@ -31,11 +25,19 @@ locations:
     name: Hamburg
   - coordinates: 54.3039,9.6690
     name: Rendsburg
+tags:
+  - travel/europe/europe-2023
+  - travel/europe/germany/berlin
+  - travel/europe/germany
+  - places
+  - place/literary
+  - source/ai/claude
+reading_icon: book
 ---
 
 # Germany
 
-Germany is a country in central Europe, and it groups the places in Germany that show up in the reading, listed below.
+Germany is a country in central Europe. It is the subject of Adam Fletcher's How to Be German, an Englishman's comic guide to fitting in, and it groups the places in Germany that show up in the reading.
 
 ## Summary
 
@@ -50,7 +52,6 @@ Germany is a country in central Europe, and it groups the places in Germany that
 ## FAQ
 
 ---
-
 🙋
 ✨
 
@@ -60,10 +61,9 @@ Germany is a country in central Europe, and it groups the places in Germany that
 
 ## Rendsburg High Bridge
 
-![[Attachments/Travel/Rendsburg High Bridge.png]]
+![[Rendsburg High Bridge.png]]
 
-\#🗓️/2023/10/02 On the way from [[Denmark]] to Hamburg, Germany, we went through Rendsburg. It had a very impressive "High Bridge". This bridge is known as the [Rendsburg High Bridge](https://omni.wikiwand.com/en/articles/Rendsburg_High_Bridge). The bridge was erected between 1911 and 1913. Here are a few good videos of riding through town on the train:
-
+#🗓️/2023/10/02 On the way from [[Denmark]] to Hamburg, Germany, we went through Rendsburg. It had a very impressive "High Bridge". This bridge is known as the [Rendsburg High Bridge](https://omni.wikiwand.com/en/articles/Rendsburg_High_Bridge). The bridge was erected between 1911 and 1913. Here are a few good videos of riding through town on the train:
 - [The view as we cruised through town](https://youtu.be/OUTb3MffAhY)
 - [A view of the Bridge from various points in town](https://youtu.be/OypqREQnkEw)
 
@@ -86,13 +86,13 @@ Germany is a country in central Europe, and it groups the places in Germany that
 ## Resources Mentioned
 
 - German Museum of Technology (Teknik Museum)
-  - <https://anhalter.technikmuseum.berlin/>
-    - 3D Walk-thru of an old train station in Berlin
+	- <https://anhalter.technikmuseum.berlin/>
+		- 3D Walk-thru of an old train station in Berlin
 - Public Transit
-  - BVG App (City of Berlin)
-  - Deutche Bahn
-    - DB Navigator (mobile app)
-    - [[Trains]] into / out of Germany
+	- BVG App (City of Berlin)
+	- Deutche Bahn
+		- DB Navigator (mobile app)
+		- [[Trains]] into / out of Germany
 
 ## Notes From the Family
 
@@ -127,6 +127,11 @@ Germany is renowned for its cultural events like Oktoberfest, classical composer
 
 ## Content
 
+## At a glance
+| Source | Author | Role | In one line |
+|---|---|---|---|
+| How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss | Adam Fletcher | subject | An Englishman in Berlin turns German habits into fifty mock lessons for the aspiring local. |
+
 ## Sub-places
 
 - [[Buchenwald]]
@@ -137,3 +142,12 @@ Germany is renowned for its cultural events like Oktoberfest, classical composer
 - [[Schleswig-Holstein]]
 - [[St Burchardi Church (Halberstadt)]]
 - [[University of Tübingen]]
+
+## How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss — Adam Fletcher (2013)
+Source: [Original](https://openlibrary.org/works/OL33675574W) · [Readwise highlight](https://read.readwise.io/read/01mab5ykmt7km0dtew4d3y09r2)
+
+> With the exception of Oktoberfest, Germany is not famous for its excesses. It’s actually rightly appreciated for its modesty and humility.
+
+- **Role:** subject
+- **In the book:** Fifty short steps coach a foreigner into becoming German: house shoes, long breakfasts, insurance, waiting for the red man, Sunday _Tatort_, tilted windows and a drawn-out "Tschüss". Fletcher moved over in 2007 with "little more than my own ignorance" and writes as a fond outsider. A run of steps in the middle turns to the country's map: mixed feelings about [[Berlin]], mockery of [[Bavaria]] and the [[Saxony]] dialect, and an East–West divide that lives on in people's minds more than twenty years after reunification.
+- **Why it matters:** Germany is the whole subject. The jokes rest on real affection: he says that since Germans aren't allowed to be proud of their country, he will do it for them.

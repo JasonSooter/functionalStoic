@@ -2,8 +2,8 @@
 publish: true
 title: Leipzig
 created: 2026-11-17T02:16:39.000Z
-modified: 2026-12-18T05:36:17.919Z
-published: 2026-12-18T05:36:17.919Z
+modified: 2026-12-21T02:13:18.054Z
+published: 2026-12-21T02:13:18.054Z
 aliases: []
 books:
   - "How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss"
@@ -45,6 +45,5 @@ Source: [Original](https://openlibrary.org/works/OL33675574W) · [Readwise highl
 > ‹Would you like to move to Leipzig?›
 
 - **Role:** turning point
-- **In the book:** The introduction opens with the phone call that moved Fletcher to Germany: standing in his parents' house in Cambridge in the warm summer of 2007, he is offered a job in Leipzig, admits he doesn't know where it is, and says "Oh. Err. Yeah, why not." His first year in Germany was "the most enjoyable of my life", and Leipzig, then Berlin, are the only places he has loved enough to call home.
+- **In the book:** The introduction opens with the phone call that moved Fletcher to Germany: standing in his parents' house in Cambridge in the warm summer of 2007, he is offered a job in Leipzig, admits he doesn't know where it is, and says "Oh. Err. Yeah, why not." His first year in Germany was "the most enjoyable of my life", and Leipzig, then Berlin, are the only places he has loved enough to call home. The city returns twice later: he learned German at its Volkshochschule, to the horror of people who dislike the Saxon dialect (step 35), and it is his example of a once-struggling eastern city turned "buzzing" logistics hub (step 40).
 - **Why it matters:** Leipzig is the book's origin story: the whim that turned an English graduate into the outsider-insider narrating German habits. Any German city could have been the offer, but the shrugging acceptance of an unknown eastern city sets the book's tone.
-- **Read so far:** about 18% (still reading).

@@ -2,13 +2,14 @@
 publish: true
 title: Berlin
 created: 2016-06-27
-modified: 2026-12-18T02:13:47.440Z
-published: 2026-12-18T02:13:47.440Z
+modified: 2026-12-21T02:13:25.503Z
+published: 2026-12-21T02:13:25.503Z
 aliases: []
 books:
   - "[[Four Thousand Weeks]]"
   - On the Rebound from Epic Failure
   - Bicycle Diaries
+  - "How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss"
 categories:
   - "[[Places]]"
 color: purple
@@ -37,6 +38,7 @@ Capital of Germany; see also the [[Germany]] travel note. Hub for literary place
 | [[Four Thousand Weeks]] | Oliver Burkeman | journey waypoint | His Jewish paternal grandmother lived in Berlin when Hitler came to power; after Kristallnacht her stepfather planned the family's escape… |
 | On the Rebound from Epic Failure | Jason Goldberg | setting | After selling Fab, Goldberg moved to Berlin to build Hem near the design and manufacturing teams |
 | Bicycle Diaries | David Byrne | subject | Civilised bike lanes, Wall-era memories and a city rebuilding itself as "a colossal experiment". |
+| How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss | Adam Fletcher | subject | Step 33, "Feel mixed about Berlin": the capital as the black sheep of the German family. |
 
 📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=52.52&mlon=13.405#map=11/52.52/13.405) · [Google Maps](https://www.google.com/maps/search/?api=1&query=52.52,13.405)
 
@@ -110,3 +112,12 @@ Source: [Original](https://openlibrary.org/works/OL14993423W) · [Readwise highl
 - **Role:** subject
 - **In the book:** Byrne flies into Tegel over neatly ordered fields, then praises Berlin's bike lanes, bike traffic lights and practical black bikes against New York. The long Berlin chapter goes gallery hopping, rides [[Karl-Marx-Allee]] to the [[Stasi Museum]], recalls Wall-era [[Kreuzberg]] and the vanished [[Spandau Prison]], and ends at a rebuilt [[Potsdamer Platz]].
 - **Why it matters:** Berlin is the book's richest city portrait: a place whose history is written in what it builds, tears down and keeps, and a model of everyday cycling.
+
+## How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss — Adam Fletcher (2013)
+Source: [Original](https://openlibrary.org/works/OL33675574W) · [Readwise highlight](https://read.readwise.io/read/01mab5y2gn5z87wrnhzdxg10tn)
+
+> Berlin is the black sheep of the German family. Creative, unpunctual, prone to spontaneous displays of techno, unable to pay its taxes, and overly familiar with foreigners.
+
+- **Role:** subject
+- **In the book:** Step 33 is "Feel mixed about Berlin". Fletcher, who lives there, says many Germans see it less as their capital than as "a giant art project or social experiment" that turns up hung over and in need of a handout; for them the true capital is probably somewhere more like Frankfurt. In the introduction he names [[Leipzig]] and then Berlin as the only places he has loved enough to call home.
+- **Why it matters:** Berlin opens the book's short tour of German regional prejudice, followed by [[Bavaria]] and [[Saxony]]. The capital is the joke because it breaks every rule the other steps teach: planning, punctuality and paying up.
