@@ -2,8 +2,8 @@
 publish: true
 title: Books Read in 2026
 created: 2026-08-08T20:53:51.097Z
-modified: 2026-12-21T04:19:58.546Z
-published: 2026-12-21T04:19:58.546Z
+modified: 2026-12-22T04:20:43.810Z
+published: 2026-12-22T04:20:43.810Z
 date created: 2025-11-30T18:32:03+01:00
 date modified: 2026-12-13T18:04:52+01:00
 aliases:
@@ -23,17 +23,17 @@ Read 40 Books in 2026
 
 #🗓️/2026/11/30 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). One Superlist task per day in the _Books_ list, label `reading`.
 
-**Status (#🗓️/2026/12/21):** 37/40 · **45 min weekday mornings, ~2h30 on Sun Dec 27** · **behind (reading track 6 days late)**: How to Be German done Sunday, but Hour of the Star only got to 11% (target 34%). 42.4k words left would need ~4h on Dec 27 alone, over the ~3h cap, so the reading track spills through **Tue Dec 29**. My Family Christmas Day (#38), Hour of the Star Sun Dec 27 (#39), Elements Tue Dec 29 (**#40**). How They Get You (~Dec 28) is the realistic #40 if it lands first. Re-planned every morning from Reader actuals.
+**Status (#🗓️/2026/12/22):** 37/40 · **45 min weekday mornings, ~2h55 on Sun Dec 27** · **behind (reading track 6 days late)**: Monday got Hour of the Star to 18% (target 29%, ~3k words short). 40.4k words are left. With 45 min on Dec 22–23 and Mon–Tue Dec 28–29, Sun Dec 27 needs ~2h55, just under the ~3h cap, so the reading track still ends **Tue Dec 29**. My Family Christmas Day (#38), Hour of the Star Sun Dec 27 (#39), Elements Tue Dec 29 (**#40**). How They Get You (~Dec 28) is the realistic #40 if it lands first. Re-planned every morning from Reader actuals.
 
 **Rules:** finish before starting; when a new book is needed, take the shortest good one (the [[Great Short Books]] / [[Chess Story]] lane). Three tracks a day: reading (45 min weekday mornings, ~2h20 weekends), ~30 min listening at lunch, ~14 min family read-aloud. Reading percentages are Reader progress; audio percentages are StoryGraph.
 
-**Reading track** (42,436 words left on Dec 21, ~114 wpm, through Tue Dec 29):
+**Reading track** (40,377 words left on Dec 22, ~114 wpm, through Tue Dec 29):
 1. ✅ German Men Sit Down to Pee — finished #🗓️/2026/12/02 (book #30)
 2. ✅ [[Nathaniel's Nutmeg]] — finished #🗓️/2026/12/06 (book #32), archived
 3. ✅ [[The Pleasures of Reading in an Age of Distraction]] — finished #🗓️/2026/12/12 (book #33), archived
 4. ✅ Non-Things — Byung-Chul Han — finished #🗓️/2026/12/16 (book #34), archived (see [[Byung-Chul Han]])
 5. ✅ How to Be German in 50 Easy Steps — finished #🗓️/2026/12/20 (book #36), archived
-6. The Hour of the Star — Clarice Lispector, 11%, ~24.9k words left (Reader count, incl. Tóibín intro + translator's afterword), a Great Short Books entry and 🇧🇷 for the around-the-world challenge → 66% by Wed Dec 23, done **Sun Dec 27** (#39). ✅ In Reader (Inbox)
+6. The Hour of the Star — Clarice Lispector, 18%, ~22.9k words left (Reader count, incl. Tóibín intro + translator's afterword), a Great Short Books entry and 🇧🇷 for the around-the-world challenge → 36% Tue, 55% by Wed Dec 23, done **Sun Dec 27** (#39). ✅ In Reader (Inbox)
 7. The Elements of Style — 0%, ~17.5k words left → 41% Sun Dec 27, 71% Mon, done **Tue Dec 29** (#40)
 8. ✅ Ensorcelled — Eliot Peper — finished #🗓️/2026/12/19 (book #35), read out of order, archived. Replaced Outside Lies Magic (38k words), which is in _Paused for the sprint_
 
@@ -42,9 +42,9 @@ Read 40 Books in 2026
 2. ✅ Evil Under the Sun — finished #🗓️/2026/12/20 on schedule (book #37)
 3. How They Get You (Kohler) — 3h38m left on Dec 6 → lunch slot from Dec 21 → ~Dec 28 if you also listen over Christmas (~Dec 30 if Dec 24–25 are skipped). The realistic **#40** if it beats Elements, otherwise stretch **#41**
 
-**Family read-aloud:** [[My Family and Other Animals]] — 93% → ~1.4%/night (~12 min), **no read-aloud Tue–Thu Dec 8–10** (done), nightly incl. Dec 24–25 → done **Christmas Day = #38**
+**Family read-aloud:** [[My Family and Other Animals]] — 94% → ~1.5%/night (~12 min), **no read-aloud Tue–Thu Dec 8–10** (done), nightly incl. Dec 24–25 → done **Christmas Day = #38**
 
-**Buffer needed (Dec 27–29):** finishing by Dec 23 would take ~2h a morning, and finishing on Dec 27 ~4h that day. Using Mon Dec 28 and Tue Dec 29 mornings brings Sunday down to ~2h30. Dec 24–25 have no solo reading, just the family read-aloud; Dec 26 off; Dec 30–31 are the last slack / stretch to #41. In Patagonia (Chatwin) is barely started, so it moves to 2027.
+**Buffer needed (Dec 27–29):** finishing by Dec 23 would take ~3h a morning, and finishing on Dec 27 ~4h25 that day. Using Mon Dec 28 and Tue Dec 29 mornings brings Sunday to ~2h55, right under the cap, so one more short morning pushes Elements to Wed Dec 30. Dec 24–25 have no solo reading, just the family read-aloud; Dec 26 off; Dec 30–31 are the last slack / stretch to #41. In Patagonia (Chatwin) is barely started, so it moves to 2027.
 
 **Deliberately left out:** Great Short Books itself (86k words left, works better as a menu than as a book to count), [[Wanderlust - A History of Walking]] (82k left), [[Middlemarch]] (210k left). Candide and Animal Farm are already read.
 
@@ -73,13 +73,13 @@ Read 40 Books in 2026
 | Fri Dec 18 | How to Be German 19→**43%** (actual 49%; Ensorcelled also read 13→42%); 🎧 Evil Under the Sun →**87%**; My Family (read-aloud) 88→**90%** (actual 88%) | 34 | [task](https://app.superlist.com/tasks/6b9fe443-41f3-4472-9231-def89c8aa0d9) |
 | Sat Dec 19 | Ensorcelled 42→**100%** ✅ (morning, archived); How to Be German 49→**100%** (actual 49%, no reading after Ensorcelled); Hour of the Star 0→**34%** (actual 0%); 🎧 Evil Under the Sun →**93%**; My Family (read-aloud) 88→**90%** (actual 90%) | 35 | [task](https://app.superlist.com/tasks/d9c87bef-7fbd-4536-a229-e4e4bddff903) |
 | Sun Dec 20 | How to Be German 49→**100%** ✅ (actual 100%, archived); Hour of the Star 0→**34%** (actual 11%); 🎧 Evil Under the Sun →**100%** ✅; My Family (read-aloud) 90→**92%** (actual 93%) | 37 | [task](https://app.superlist.com/tasks/2c156508-a6d0-425c-9cb5-6d29ecac5476) |
-| Mon Dec 21 | Hour of the Star 11→**29%**; 🎧 How They Get You (stretch); My Family (read-aloud) 93→**94%** | 37 | [task](https://app.superlist.com/tasks/933a34d6-a9e5-49b4-86e2-47579cb9141a) |
-| Tue Dec 22 | Hour of the Star 29→**47%**; 🎧 How They Get You (stretch); My Family (read-aloud) 94→**96%** | 37 | [task](https://app.superlist.com/tasks/edf86792-e837-488e-9dee-8deed44ac2ce) |
-| Wed Dec 23 | Hour of the Star 47→**66%**; 🎧 How They Get You (stretch); My Family (read-aloud) 96→**97%** | 37 | [task](https://app.superlist.com/tasks/020061fa-0803-42d2-bec4-9ac1fe8cc08d) |
+| Mon Dec 21 | Hour of the Star 11→**29%** (actual 18%); 🎧 How They Get You (stretch); My Family (read-aloud) 93→**94%** (actual 94%) | 37 | [task](https://app.superlist.com/tasks/933a34d6-a9e5-49b4-86e2-47579cb9141a) |
+| Tue Dec 22 | Hour of the Star 18→**36%**; 🎧 How They Get You (stretch); My Family (read-aloud) 94→**96%** | 37 | [task](https://app.superlist.com/tasks/edf86792-e837-488e-9dee-8deed44ac2ce) |
+| Wed Dec 23 | Hour of the Star 36→**55%**; 🎧 How They Get You (stretch); My Family (read-aloud) 96→**97%** | 37 | [task](https://app.superlist.com/tasks/020061fa-0803-42d2-bec4-9ac1fe8cc08d) |
 | Thu Dec 24 | 🎄 No solo reading; My Family (read-aloud) 97→**99%** | 37 | [task](https://app.superlist.com/tasks/1dcbaacb-fc01-4139-b2aa-f748691165ae) |
 | Fri Dec 25 | 🎄 My Family (read-aloud) 99→**100%** ✅ | 38 | [task](https://app.superlist.com/tasks/2dff10fa-a74d-44f5-bd5b-f8ab535a0d7c) |
 | Sat Dec 26 | 🎄 Rest day | 38 | [task](https://app.superlist.com/tasks/fceb4b85-af93-47fb-aafc-f165caf0d5ef) |
-| Sun Dec 27 | Hour of the Star 66→**100%** ✅; Elements of Style 0→**41%** | 39 | [task](https://app.superlist.com/tasks/9a1deb8c-fb55-45c5-a6d9-6b2bb1e932d2) |
+| Sun Dec 27 | Hour of the Star 55→**100%** ✅; Elements of Style 0→**41%** (~2h55) | 39 | [task](https://app.superlist.com/tasks/9a1deb8c-fb55-45c5-a6d9-6b2bb1e932d2) |
 | Mon Dec 28 | Elements of Style 41→**71%** (How They Get You ~done = #40 early) | 39 | [task](https://app.superlist.com/tasks/165bf24e-ce68-4b8d-8708-076661e47167) |
 | Tue Dec 29 | Elements of Style 71→**100%** ✅ | 40 | [task](https://app.superlist.com/tasks/2a50540c-4874-407f-9e53-9cc6ed50cc3d) |
 | Wed Dec 30 | 🛟 Buffer / stretch to #41 | 40 | [task](https://app.superlist.com/tasks/93678145-f5b5-4fd0-ab29-d6526df0bc9a) |
@@ -111,6 +111,7 @@ Read 40 Books in 2026
 - #🗓️/2026/12/19 (15:30 re-plan, Jason) 35/40 · Ensorcelled ✅ (#35, Sat morning) · How to Be German 49% · Hour of the Star 0% · My Family 88% · **on track** · Ensorcelled done means 56.3k words are left, which fits by Wed Dec 23 at ~3h per weekend day (right at the cap), so the Dec 27 spill is gone; How to Be German done tonight (#36), Hour of the Star 0→34% tonight, done Sun Dec 20 (#38, was Tue); Elements 0→12% Sun, 41% Mon, 71% Tue, done **Wed Dec 23** (#39); Evil Under the Sun Dec 20 = #37; My Family unchanged at ~1.7%/night, done Dec 25 = **#40**; Dec 27 back to buffer; How They Get You = stretch #41
 - #🗓️/2026/12/20 35/40 · How to Be German 49% · Hour of the Star 0% · Elements 0% · My Family 90% · 4 days behind (reading track) · no reading Sat after the re-plan (How to Be German 49% vs 100%, Hour of the Star 0% vs 34%), My Family 90% hit; 56.3k words would need ~6h today to finish by Dec 23, over the cap → reading spills into **Sun Dec 27** again (both Sundays ~3h); How to Be German done today (#36) with Evil Under the Sun (#37); Hour of the Star 0→34% today, 53/71/89% Mon–Wed, done Dec 27 (#39) with Elements 0→100% (#40); My Family ~1.66%/night, Dec 20 target 91→92%, still done Dec 25 (now #38); How They Get You (~Dec 28) = realistic #40 if a Sunday slips
 - #🗓️/2026/12/21 37/40 · How to Be German ✅ (#36) · Evil Under the Sun ✅ (#37, assumed on schedule) · Hour of the Star 11% · Elements 0% · My Family 93% · 6 days behind (reading track) · Sun read How to Be German through but Hour of the Star stopped at 11% vs 34% (~6.5k words short); one Sunday can't absorb it (~4h), so reading spills through **Tue Dec 29** (Sun Dec 27 ~2h30, 45 min Mon + Tue); Hour of the Star 29/47/66% Mon–Wed, still done Dec 27 (#39); Elements Dec 27→29 (#40); My Family 93% beat 92%, ~1.4%/night (~12 min), still done Dec 25 (#38); How They Get You (~Dec 28) = realistic #40 if it lands first
+- #🗓️/2026/12/22 37/40 · Hour of the Star 18% · Elements 0% · My Family 94% · 6 days behind (reading track, unchanged) · Mon read ~17 min (Hour of the Star 18% vs 29%, ~3k words short), My Family 94% hit; Sun Dec 27 ~2h30→~2h55, right under the 3h cap; Hour of the Star 36/55% Tue–Wed (was 47/66%), still done Dec 27 (#39); Elements 41/71/100% Dec 27–29 unchanged (#40); My Family ~1.5%/night (~12 min), Dec 22–25 targets unchanged, done Dec 25 (#38); one more short morning pushes Elements to Dec 30
 
 ## Resources
 
@@ -164,7 +165,7 @@ Read 40 Books in 2026
 
 1. The Hour of the Star by Clarice Lispector #📚/status/currently-reading #media-type/ebook #priority/1 — sprint: done Dec 27
 	- A [[Great Short Books]] entry, 77pp (New Directions, Benjamin Moser translation). 🇧🇷 for the around-the-world challenge
-	- ✅ In Reader (Inbox). ~28k words by Reader's count, with the Tóibín introduction and translator's afterword. 11% on Dec 21
+	- ✅ In Reader (Inbox). ~28k words by Reader's count, with the Tóibín introduction and translator's afterword. 18% on Dec 22
 2. How They Get You by Chris Kohler #📚/status/currently-reading #media-type/audio — lunch slot from Dec 21, ~Dec 28
 	- 3h38m left on Dec 6. The realistic #40 if it beats Elements (Dec 29), otherwise stretch #41
 3. [[My Family and Other Animals]] #📚/status/currently-reading #media-type/family #priority/1 — sprint: done Dec 25 (no read-aloud Dec 8–10)
@@ -173,7 +174,7 @@ Read 40 Books in 2026
 
 ### Sprint Queue (December)
 
-Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/21 at ~114 wpm: 45 min weekdays, ~2h30 Sun Dec 27; reading now ends Tue Dec 29).
+Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/22 at ~114 wpm: 45 min weekdays, ~2h55 Sun Dec 27; reading ends Tue Dec 29).
 
 1. The Elements of Style by William Strunk Jr. and E. B. White #📚/status/to-read #media-type/ebook #priority/1 — Dec 27–29 (#40)
 	- ~18k words. Flagged #add-book-to-read in [[Great Short Books]]
