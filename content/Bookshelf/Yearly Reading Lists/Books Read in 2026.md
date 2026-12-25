@@ -2,8 +2,8 @@
 publish: true
 title: Books Read in 2026
 created: 2026-08-08T20:53:51.097Z
-modified: 2026-12-22T04:20:43.810Z
-published: 2026-12-22T04:20:43.810Z
+modified: 2026-12-25T04:20:22.345Z
+published: 2026-12-25T04:20:22.345Z
 date created: 2025-11-30T18:32:03+01:00
 date modified: 2026-12-13T18:04:52+01:00
 aliases:
@@ -23,28 +23,28 @@ Read 40 Books in 2026
 
 #🗓️/2026/11/30 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). One Superlist task per day in the _Books_ list, label `reading`.
 
-**Status (#🗓️/2026/12/22):** 37/40 · **45 min weekday mornings, ~2h55 on Sun Dec 27** · **behind (reading track 6 days late)**: Monday got Hour of the Star to 18% (target 29%, ~3k words short). 40.4k words are left. With 45 min on Dec 22–23 and Mon–Tue Dec 28–29, Sun Dec 27 needs ~2h55, just under the ~3h cap, so the reading track still ends **Tue Dec 29**. My Family Christmas Day (#38), Hour of the Star Sun Dec 27 (#39), Elements Tue Dec 29 (**#40**). How They Get You (~Dec 28) is the realistic #40 if it lands first. Re-planned every morning from Reader actuals.
+**Status (#🗓️/2026/12/25):** 38/40 · **no solo reading Dec 25, ~2h44 on Sat Dec 26 and Sun Dec 27** · **#40 on track for Sun Dec 27; #38 a day ahead, #39 still a day behind**: My Family finished on Christmas Eve (#38, planned Christmas Day), and Hour of the Star picked up a bonus 21→28.5% on Dec 24, so 37.4k words are left and each weekend day drops ~2h53→~2h44. Hour of the Star 28.5→96% Sat, finishes Sun morning (#39), Elements Sun Dec 27 (**#40**). Buffer not needed. Re-planned every morning from Reader actuals.
 
-**Rules:** finish before starting; when a new book is needed, take the shortest good one (the [[Great Short Books]] / [[Chess Story]] lane). Three tracks a day: reading (45 min weekday mornings, ~2h20 weekends), ~30 min listening at lunch, ~14 min family read-aloud. Reading percentages are Reader progress; audio percentages are StoryGraph.
+**Rules:** finish before starting; when a new book is needed, take the shortest good one (the [[Great Short Books]] / [[Chess Story]] lane). Three tracks a day: reading (45 min weekday mornings, ~2h20 weekends), ~30 min listening at lunch, ~14 min family read-aloud. Reading percentages are Reader progress; audio percentages are estimates from the listening schedule.
 
-**Reading track** (40,377 words left on Dec 22, ~114 wpm, through Tue Dec 29):
+**Reading track** (37,434 words left on Dec 25, ~114 wpm, through Sun Dec 27):
 1. ✅ German Men Sit Down to Pee — finished #🗓️/2026/12/02 (book #30)
 2. ✅ [[Nathaniel's Nutmeg]] — finished #🗓️/2026/12/06 (book #32), archived
 3. ✅ [[The Pleasures of Reading in an Age of Distraction]] — finished #🗓️/2026/12/12 (book #33), archived
 4. ✅ Non-Things — Byung-Chul Han — finished #🗓️/2026/12/16 (book #34), archived (see [[Byung-Chul Han]])
 5. ✅ How to Be German in 50 Easy Steps — finished #🗓️/2026/12/20 (book #36), archived
-6. The Hour of the Star — Clarice Lispector, 18%, ~22.9k words left (Reader count, incl. Tóibín intro + translator's afterword), a Great Short Books entry and 🇧🇷 for the around-the-world challenge → 36% Tue, 55% by Wed Dec 23, done **Sun Dec 27** (#39). ✅ In Reader (Inbox)
-7. The Elements of Style — 0%, ~17.5k words left → 41% Sun Dec 27, 71% Mon, done **Tue Dec 29** (#40)
+6. The Hour of the Star — Clarice Lispector, 28.5%, ~19.9k words left (Reader count, incl. Tóibín intro + translator's afterword), a Great Short Books entry and 🇧🇷 for the around-the-world challenge → 96% by Sat Dec 26, done **Sun Dec 27** morning (#39; ~10 extra min Saturday finishes it a day early). ✅ In Reader (Later)
+7. The Elements of Style — 0%, ~17.5k words left → read in one sitting, done **Sun Dec 27** (#40)
 8. ✅ Ensorcelled — Eliot Peper — finished #🗓️/2026/12/19 (book #35), read out of order, archived. Replaced Outside Lies Magic (38k words), which is in _Paused for the sprint_
 
 **Listening track** (lunch, ~30 min):
 1. ✅ Fluent Forever — finished #🗓️/2026/12/05 on schedule (book #31). (The Reader ebook is for reference only.)
-2. ✅ Evil Under the Sun — finished #🗓️/2026/12/20 on schedule (book #37)
-3. How They Get You (Kohler) — 3h38m left on Dec 6 → lunch slot from Dec 21 → ~Dec 28 if you also listen over Christmas (~Dec 30 if Dec 24–25 are skipped). The realistic **#40** if it beats Elements, otherwise stretch **#41**
+2. ✅ Evil Under the Sun — finished #🗓️/2026/12/23 (book #37)
+3. How They Get You (Kohler) — 3h38m left on Dec 6 → lunch slot from Dec 21 → ~Dec 28 if you also listen over Christmas (~Dec 30 if Dec 24–25 are skipped). Stretch **#41**, or the fallback **#40** if Elements slips
 
-**Family read-aloud:** [[My Family and Other Animals]] — 94% → ~1.5%/night (~12 min), **no read-aloud Tue–Thu Dec 8–10** (done), nightly incl. Dec 24–25 → done **Christmas Day = #38**
+**Family read-aloud:** ✅ [[My Family and Other Animals]] — finished #🗓️/2026/12/24 on Christmas Eve (book #38, a day ahead of the Christmas Day plan), archived. No read-aloud Tue–Thu Dec 8–10, as planned
 
-**Buffer needed (Dec 27–29):** finishing by Dec 23 would take ~3h a morning, and finishing on Dec 27 ~4h25 that day. Using Mon Dec 28 and Tue Dec 29 mornings brings Sunday to ~2h55, right under the cap, so one more short morning pushes Elements to Wed Dec 30. Dec 24–25 have no solo reading, just the family read-aloud; Dec 26 off; Dec 30–31 are the last slack / stretch to #41. In Patagonia (Chatwin) is barely started, so it moves to 2027.
+**Buffer (Dec 28–31) not needed:** the reading track still ends Sun Dec 27, at ~2h44 Saturday and Sunday (under the ~3h cap). Dec 25 has no solo reading. Dec 28–31 are slack for a slipped day or stretch #41 (How They Get You). A short weekend day pushes Elements into Mon Dec 28. In Patagonia (Chatwin) is barely started, so it moves to 2027.
 
 **Deliberately left out:** Great Short Books itself (86k words left, works better as a menu than as a book to count), [[Wanderlust - A History of Walking]] (82k left), [[Middlemarch]] (210k left). Candide and Animal Farm are already read.
 
@@ -74,14 +74,14 @@ Read 40 Books in 2026
 | Sat Dec 19 | Ensorcelled 42→**100%** ✅ (morning, archived); How to Be German 49→**100%** (actual 49%, no reading after Ensorcelled); Hour of the Star 0→**34%** (actual 0%); 🎧 Evil Under the Sun →**93%**; My Family (read-aloud) 88→**90%** (actual 90%) | 35 | [task](https://app.superlist.com/tasks/d9c87bef-7fbd-4536-a229-e4e4bddff903) |
 | Sun Dec 20 | How to Be German 49→**100%** ✅ (actual 100%, archived); Hour of the Star 0→**34%** (actual 11%); 🎧 Evil Under the Sun →**100%** ✅; My Family (read-aloud) 90→**92%** (actual 93%) | 37 | [task](https://app.superlist.com/tasks/2c156508-a6d0-425c-9cb5-6d29ecac5476) |
 | Mon Dec 21 | Hour of the Star 11→**29%** (actual 18%); 🎧 How They Get You (stretch); My Family (read-aloud) 93→**94%** (actual 94%) | 37 | [task](https://app.superlist.com/tasks/933a34d6-a9e5-49b4-86e2-47579cb9141a) |
-| Tue Dec 22 | Hour of the Star 18→**36%**; 🎧 How They Get You (stretch); My Family (read-aloud) 94→**96%** | 37 | [task](https://app.superlist.com/tasks/edf86792-e837-488e-9dee-8deed44ac2ce) |
-| Wed Dec 23 | Hour of the Star 36→**55%**; 🎧 How They Get You (stretch); My Family (read-aloud) 96→**97%** | 37 | [task](https://app.superlist.com/tasks/020061fa-0803-42d2-bec4-9ac1fe8cc08d) |
-| Thu Dec 24 | 🎄 No solo reading; My Family (read-aloud) 97→**99%** | 37 | [task](https://app.superlist.com/tasks/1dcbaacb-fc01-4139-b2aa-f748691165ae) |
-| Fri Dec 25 | 🎄 My Family (read-aloud) 99→**100%** ✅ | 38 | [task](https://app.superlist.com/tasks/2dff10fa-a74d-44f5-bd5b-f8ab535a0d7c) |
-| Sat Dec 26 | 🎄 Rest day | 38 | [task](https://app.superlist.com/tasks/fceb4b85-af93-47fb-aafc-f165caf0d5ef) |
-| Sun Dec 27 | Hour of the Star 55→**100%** ✅; Elements of Style 0→**41%** (~2h55) | 39 | [task](https://app.superlist.com/tasks/9a1deb8c-fb55-45c5-a6d9-6b2bb1e932d2) |
-| Mon Dec 28 | Elements of Style 41→**71%** (How They Get You ~done = #40 early) | 39 | [task](https://app.superlist.com/tasks/165bf24e-ce68-4b8d-8708-076661e47167) |
-| Tue Dec 29 | Elements of Style 71→**100%** ✅ | 40 | [task](https://app.superlist.com/tasks/2a50540c-4874-407f-9e53-9cc6ed50cc3d) |
+| Tue Dec 22 | Hour of the Star 18→**36%** (actual 18%, no reading); 🎧 How They Get You (stretch); My Family (read-aloud) 94→**96%** (actual 96%) | 37 | [task](https://app.superlist.com/tasks/edf86792-e837-488e-9dee-8deed44ac2ce) |
+| Wed Dec 23 | Hour of the Star 18→**36%** (actual 21%); 🎧 How They Get You (stretch); My Family (read-aloud) 96→**97.5%** (actual 97.5%) | 37 | [task](https://app.superlist.com/tasks/020061fa-0803-42d2-bec4-9ac1fe8cc08d) |
+| Thu Dec 24 | 🎄 No solo reading (actual: Hour of the Star 21→28.5% bonus); My Family (read-aloud) 97.5→**98.8%** (actual 100% ✅, archived) | 38 | [task](https://app.superlist.com/tasks/1dcbaacb-fc01-4139-b2aa-f748691165ae) |
+| Fri Dec 25 | 🎄 No reading planned (My Family already done) | 38 | [task](https://app.superlist.com/tasks/2dff10fa-a74d-44f5-bd5b-f8ab535a0d7c) |
+| Sat Dec 26 | Hour of the Star 28.5→**96%** (~2h44) | 38 | [task](https://app.superlist.com/tasks/fceb4b85-af93-47fb-aafc-f165caf0d5ef) |
+| Sun Dec 27 | Hour of the Star 96→**100%** ✅ (~10 min); Elements of Style 0→**100%** ✅ (~2h34) | 40 | [task](https://app.superlist.com/tasks/9a1deb8c-fb55-45c5-a6d9-6b2bb1e932d2) |
+| Mon Dec 28 | 🛟 Buffer / stretch to #41 (How They Get You ~done) | 40 | [task](https://app.superlist.com/tasks/165bf24e-ce68-4b8d-8708-076661e47167) |
+| Tue Dec 29 | 🛟 Buffer / stretch to #41 | 40 | [task](https://app.superlist.com/tasks/2a50540c-4874-407f-9e53-9cc6ed50cc3d) |
 | Wed Dec 30 | 🛟 Buffer / stretch to #41 | 40 | [task](https://app.superlist.com/tasks/93678145-f5b5-4fd0-ab29-d6526df0bc9a) |
 | Thu Dec 31 | 🛟 Buffer / stretch to #41 | 40 | [task](https://app.superlist.com/tasks/3760f4fd-f0c3-460c-aab7-1b9f48a3d166) |
 
@@ -112,76 +112,79 @@ Read 40 Books in 2026
 - #🗓️/2026/12/20 35/40 · How to Be German 49% · Hour of the Star 0% · Elements 0% · My Family 90% · 4 days behind (reading track) · no reading Sat after the re-plan (How to Be German 49% vs 100%, Hour of the Star 0% vs 34%), My Family 90% hit; 56.3k words would need ~6h today to finish by Dec 23, over the cap → reading spills into **Sun Dec 27** again (both Sundays ~3h); How to Be German done today (#36) with Evil Under the Sun (#37); Hour of the Star 0→34% today, 53/71/89% Mon–Wed, done Dec 27 (#39) with Elements 0→100% (#40); My Family ~1.66%/night, Dec 20 target 91→92%, still done Dec 25 (now #38); How They Get You (~Dec 28) = realistic #40 if a Sunday slips
 - #🗓️/2026/12/21 37/40 · How to Be German ✅ (#36) · Evil Under the Sun ✅ (#37, assumed on schedule) · Hour of the Star 11% · Elements 0% · My Family 93% · 6 days behind (reading track) · Sun read How to Be German through but Hour of the Star stopped at 11% vs 34% (~6.5k words short); one Sunday can't absorb it (~4h), so reading spills through **Tue Dec 29** (Sun Dec 27 ~2h30, 45 min Mon + Tue); Hour of the Star 29/47/66% Mon–Wed, still done Dec 27 (#39); Elements Dec 27→29 (#40); My Family 93% beat 92%, ~1.4%/night (~12 min), still done Dec 25 (#38); How They Get You (~Dec 28) = realistic #40 if it lands first
 - #🗓️/2026/12/22 37/40 · Hour of the Star 18% · Elements 0% · My Family 94% · 6 days behind (reading track, unchanged) · Mon read ~17 min (Hour of the Star 18% vs 29%, ~3k words short), My Family 94% hit; Sun Dec 27 ~2h30→~2h55, right under the 3h cap; Hour of the Star 36/55% Tue–Wed (was 47/66%), still done Dec 27 (#39); Elements 41/71/100% Dec 27–29 unchanged (#40); My Family ~1.5%/night (~12 min), Dec 22–25 targets unchanged, done Dec 25 (#38); one more short morning pushes Elements to Dec 30
+- #🗓️/2026/12/23 37/40 · Hour of the Star 18% · Elements 0% · My Family 96% · 7 days behind (reading track) · no reading Tue (Hour of the Star 18% vs 36%, ~5k words short), My Family 96% hit; finishing by Tue Dec 29 would need ~3h39 on Sun Dec 27, over the cap → reading track gets one more morning, **Wed Dec 30** (Sun ~2h54); Hour of the Star 18→36% today, done Sun Dec 27 (#39); Elements 12/41/71/100% Dec 27–30 (#40, was Dec 29); My Family ~1.25%/night (~11 min), done Dec 25 (#38); Dec 31 is the last slack; How They Get You (~Dec 28) now the likely #40
+- #🗓️/2026/12/23 (08:40 re-plan, Jason) 37/40 · Hour of the Star 18% · Elements 0% · My Family 96% · back on track for Dec 27 · Jason is off work Dec 24–31, so Sat Dec 26 is a reading day, not a rest day; 40.4k words now fit in 45 min today + ~2h35 Sat + ~2h34 Sun; Hour of the Star done Sat Dec 26 (#39, was Dec 27), Elements done Sun Dec 27 in one sitting (#40, was Dec 30); Dec 28–30 back to buffer; How They Get You = stretch #41; Dec 24–25 unchanged (family read-aloud only)
+- #🗓️/2026/12/24 37/40 · Hour of the Star 21% · Elements 0% · My Family 97.5% · #40 on track for Sun Dec 27, #39 one day behind · Wed read ~10 min (Hour of the Star 21% vs 36%, ~4k words short), My Family 97.5% hit; 39.5k words left → Sat + Sun ~2h35→~2h53 each, under the 3h cap; Hour of the Star 21→92% Sat, finishes Sun morning (#39, was Sat); Elements Sun Dec 27 (#40) unchanged; My Family ~1.2%/night (~10 min), done Dec 25 (#38); buffer still not needed, one more short weekend day spills Elements into Dec 28
+- #🗓️/2026/12/25 38/40 · My Family ✅ (#38, Christmas Eve, a day early) · Hour of the Star 28.5% · Elements 0% · #40 on track for Sun Dec 27 · Hour of the Star got a bonus 21→28.5% on a no-reading day (~2k words); 37.4k words left → Sat + Sun ~2h53→~2h44 each; Hour of the Star 28.5→96% Sat, finishes Sun morning (#39, ~10 extra min Sat makes it Sat); Elements Sun Dec 27 (#40) unchanged; Christmas Day now has nothing planned; Dec 31 buffer note swapped StoryGraph for Readwise Books; buffer not needed
 
 ## Resources
 
-- [Storygraph 2026 Book Challenge](https://app.thestorygraph.com/reading_challenges/dashboard/functionalstoic)
 - [Politics and Prose 2026 Reading Challenge](https://app.thestorygraph.com/reading_challenges/8db481d0-3c8c-4f98-95ad-5d3e91ab52c4)
 
 ## Finished Books
 
-1. #🗓️/2026/01/01 [[Good Inside]] #📚/status/finished
-2. #🗓️/2026/01/04 [[Charlotte's Web]] #📚/status/finished
-3. #🗓️/2026/01/06 [[Captains Courageous]] #📚/status/finished
-4. #🗓️/2026/01/19 [Abundance](https://app.thestorygraph.com/books/d66b6c1a-12ab-48a6-9468-822ae0338c79) #📚/status/finished
-5. #🗓️/2026/01/25 [[The Country Girls]] #📚/status/finished
-6. #🗓️/2026/01/31 [Walking Practice](https://app.thestorygraph.com/books/de718286-865f-40c8-8772-d95807cb9c89) #📚/status/finished
-7. #🗓️/2026/02/03 [[Quiet]] #📚/status/finished
-8. #🗓️/2026/03/07 [[Hunchback]] #📚/status/finished
-9. #🗓️/2026/03/11 [Last of the Breed](https://app.thestorygraph.com/books/063887bd-bd61-4514-aa4b-f819a79ecf1d) #📚/status/finished
-10. #🗓️/2026/03/17 [Born a Crime](https://app.thestorygraph.com/books/3e69f5e2-e09b-4f8f-8bd7-54c88422ce82) #📚/status/finished
-11. #🗓️/2026/04/01 [Greenlights](https://app.thestorygraph.com/books/456898cc-17fd-41c3-bfe9-354e5f7c8fa7) #📚/status/finished
-12. #🗓️/2026/04/02 [[Brave New World]] #📚/status/finished
-13. #🗓️/2026/06/13 [[Project Hail Mary]] #📚/status/finished
-14. #🗓️/2026/06/13 [[Jonathan Livingston Seagull]] #📚/status/finished
-15. #🗓️/2026/06/17 [[The Subtle Art of Not Giving a Fck]] #📚/status/finished
-16. #🗓️/2026/06/25 [Surely You're Joking Mr. Feynman](https://app.thestorygraph.com/books/ba8a36f6-853e-4666-a661-e7f610070efd) #📚/status/finished
-17. #🗓️/2026/07/06 [[Death in Venice]] #📚/status/finished
-18. #🗓️/2026/07/18 [The Wonderful Wizard of Oz](https://app.thestorygraph.com/books/71d34290-c7b7-42ed-a880-bc983e7858ec) #📚/status/finished
-19. #🗓️/2026/07/19 [[Dept. Of Speculation]] #📚/status/finished
-20. #🗓️/2026/07/27 [[The Dry Heart]] #📚/status/finished
-21. #🗓️/2026/08/13 [[Ethan Frome]] #📚/status/finished
-22. #🗓️/2026/08/18 [Sapiens](https://app.thestorygraph.com/books/a18282a8-5369-47ad-9603-1f403a7cd8fa) #📚/status/finished
-23. #🗓️/2026/09/07 [[Neither Here Nor There]] #📚/status/finished
-24. #🗓️/2026/09/23 [[Small Things Like These]] #📚/status/finished
-25. #🗓️/2026/10/04 [[Peace Corps - The Great Adventure]] #📚/status/finished
-26. #🗓️/2026/10/14 [The Hitchhiker's Guide to the Galaxy](https://app.thestorygraph.com/books/7b033d84-a144-4703-b531-bc4a60ec9bea) #📚/status/finished
-27. #🗓️/2026/10/18 [[There Are Places in the World Where Rules Are Less Important Than Kindness]] #📚/status/finished
-28. #🗓️/2026/11/22 [[The Place of Tides]] by James Rebanks #📚/status/finished
-29. #🗓️/2026/11/30 Chess Story by Stefan Zweig #📚/status/finished
-30. #🗓️/2026/12/02 [[German Men Sit Down to Pee and Other Insights Into German Culture]] #📚/status/finished
-31. #🗓️/2026/12/05 [[Fluent Forever]] #📚/status/finished
-32. #🗓️/2026/12/06 [[Nathaniel's Nutmeg]] #📚/status/finished
-33. #🗓️/2026/12/12 [[The Pleasures of Reading in an Age of Distraction]] #📚/status/finished
-34. #🗓️/2026/12/16 Non-Things: Upheaval in the Lifeworld by [[Byung-Chul Han]] #📚/status/finished
-
+1. #🗓️/2026/01/01 [[Good Inside]] · [Open Library](https://openlibrary.org/works/OL26876258W) #📚/status/finished
+2. #🗓️/2026/01/04 [[Charlotte's Web]] · [Open Library](https://openlibrary.org/works/OL483391W) #📚/status/finished
+3. #🗓️/2026/01/06 [[Captains Courageous]] · [Open Library](https://openlibrary.org/works/OL19842W) #📚/status/finished
+4. #🗓️/2026/01/19 [Abundance](https://openlibrary.org/works/OL42415680W) #📚/status/finished
+5. #🗓️/2026/01/25 [[The Country Girls]] · [Open Library](https://openlibrary.org/works/OL69252W) #📚/status/finished
+6. #🗓️/2026/01/31 [Walking Practice](https://openlibrary.org/works/OL28021938W) #📚/status/finished
+7. #🗓️/2026/02/03 [[Quiet]] · [Open Library](https://openlibrary.org/works/OL16484595W) #📚/status/finished
+8. #🗓️/2026/03/07 [[Hunchback]] · [Open Library](https://openlibrary.org/works/OL42393648W) #📚/status/finished
+9. #🗓️/2026/03/11 [Last of the Breed](https://openlibrary.org/works/OL51048W) #📚/status/finished
+10. #🗓️/2026/03/17 [Born a Crime](https://openlibrary.org/works/OL17824318W) #📚/status/finished
+11. #🗓️/2026/04/01 [Greenlights](https://openlibrary.org/works/OL21911019W) #📚/status/finished
+12. #🗓️/2026/04/02 [[Brave New World]] · [Open Library](https://openlibrary.org/works/OL64365W) #📚/status/finished
+13. #🗓️/2026/06/13 [[Project Hail Mary]] · [Open Library](https://openlibrary.org/works/OL21745884W) #📚/status/finished
+14. #🗓️/2026/06/13 [[Jonathan Livingston Seagull]] · [Open Library](https://openlibrary.org/works/OL62073W) #📚/status/finished
+15. #🗓️/2026/06/17 [[The Subtle Art of Not Giving a Fck]] · [Open Library](https://openlibrary.org/works/OL17590212W) #📚/status/finished
+16. #🗓️/2026/06/25 [Surely You're Joking Mr. Feynman](https://openlibrary.org/works/OL514629W) #📚/status/finished
+17. #🗓️/2026/07/06 [[Death in Venice]] · [Open Library](https://openlibrary.org/works/OL16246083W) #📚/status/finished
+18. #🗓️/2026/07/18 [The Wonderful Wizard of Oz](https://openlibrary.org/works/OL18417W) #📚/status/finished
+19. #🗓️/2026/07/19 [[Dept. Of Speculation]] · [Open Library](https://openlibrary.org/works/OL24393895W) #📚/status/finished
+20. #🗓️/2026/07/27 [[The Dry Heart]] · [Open Library](https://openlibrary.org/works/OL1449796W) #📚/status/finished
+21. #🗓️/2026/08/13 [[Ethan Frome]] · [Open Library](https://openlibrary.org/works/OL98501W) #📚/status/finished
+22. #🗓️/2026/08/18 [Sapiens](https://openlibrary.org/works/OL17075811W) #📚/status/finished
+23. #🗓️/2026/09/07 [[Neither Here Nor There]] · [Open Library](https://openlibrary.org/works/OL74125W) #📚/status/finished
+24. #🗓️/2026/09/23 [[Small Things Like These]] · [Open Library](https://openlibrary.org/works/OL23020966W) #📚/status/finished
+25. #🗓️/2026/10/04 [[Peace Corps - The Great Adventure]] · [Open Library](https://openlibrary.org/works/OL16050643W) #📚/status/finished
+26. #🗓️/2026/10/14 [The Hitchhiker's Guide to the Galaxy](https://openlibrary.org/works/OL2163649W) #📚/status/finished
+27. #🗓️/2026/10/18 [[There Are Places in the World Where Rules Are Less Important Than Kindness]] · [Open Library](https://openlibrary.org/works/OL21681470W) #📚/status/finished
+28. #🗓️/2026/11/22 [[The Place of Tides]] by James Rebanks · [Open Library](https://openlibrary.org/works/OL38122451W) #📚/status/finished
+29. #🗓️/2026/11/30 [Chess Story](https://openlibrary.org/works/OL44561641W) by Stefan Zweig #📚/status/finished
+30. #🗓️/2026/12/02 [[German Men Sit Down to Pee and Other Insights Into German Culture]] · [Open Library](https://openlibrary.org/works/OL27273813W) #📚/status/finished
+31. #🗓️/2026/12/05 [[Fluent Forever]] · [Open Library](https://openlibrary.org/works/OL19984266W) #📚/status/finished
+32. #🗓️/2026/12/06 [[Nathaniel's Nutmeg]] · [Open Library](https://openlibrary.org/works/OL1970048W) #📚/status/finished
+33. #🗓️/2026/12/12 [[The Pleasures of Reading in an Age of Distraction]] · [Open Library](https://openlibrary.org/works/OL15444966W) #📚/status/finished
+34. #🗓️/2026/12/16 [Non-Things: Upheaval in the Lifeworld](https://openlibrary.org/works/OL26356002W) by [[Byung-Chul Han]] #📚/status/finished
 35. #🗓️/2026/12/19 Ensorcelled by Eliot Peper #📚/status/finished
-36. #🗓️/2026/12/20 How to Be German in 50 Easy Steps by Adam Fletcher #📚/status/finished
-37. #🗓️/2026/12/20 Evil Under the Sun by Agatha Christie #📚/status/finished
+36. #🗓️/2026/12/20 [How to Be German in 50 Easy Steps](https://openlibrary.org/works/OL33675574W) by Adam Fletcher #📚/status/finished
+37. #🗓️/2026/12/23 [Evil Under the Sun](https://openlibrary.org/works/OL472049W) by Agatha Christie #📚/status/finished
+
+38. #🗓️/2026/12/24 [[My Family and Other Animals]] by Gerald Durrell (family read-aloud) #📚/status/finished
 
 ## Currently Reading
 
 #🗓️/2026/11/30 Pruned to the six books in [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]]. Everything else that was open is under _Up Next → Paused for the sprint_.
 
-1. The Hour of the Star by Clarice Lispector #📚/status/currently-reading #media-type/ebook #priority/1 — sprint: done Dec 27
+1. The Hour of the Star by Clarice Lispector #📚/status/currently-reading #media-type/ebook #priority/1 — sprint: done Dec 27 (96% by end of Sat Dec 26)
 	- A [[Great Short Books]] entry, 77pp (New Directions, Benjamin Moser translation). 🇧🇷 for the around-the-world challenge
-	- ✅ In Reader (Inbox). ~28k words by Reader's count, with the Tóibín introduction and translator's afterword. 18% on Dec 22
+	- ✅ In Reader (Later). ~28k words by Reader's count, with the Tóibín introduction and translator's afterword. 28.5% on Dec 25
 2. How They Get You by Chris Kohler #📚/status/currently-reading #media-type/audio — lunch slot from Dec 21, ~Dec 28
-	- 3h38m left on Dec 6. The realistic #40 if it beats Elements (Dec 29), otherwise stretch #41
-3. [[My Family and Other Animals]] #📚/status/currently-reading #media-type/family #priority/1 — sprint: done Dec 25 (no read-aloud Dec 8–10)
+	- 3h38m left on Dec 6. Stretch #41 (Elements is planned as #40 on Dec 27)
 
 ## Up Next
 
 ### Sprint Queue (December)
 
-Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/22 at ~114 wpm: 45 min weekdays, ~2h55 Sun Dec 27; reading ends Tue Dec 29).
+Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/25: Sat Dec 26 and Sun Dec 27 get ~2h44 each; Hour of the Star finishes Sun morning, reading ends Sun Dec 27).
 
-1. The Elements of Style by William Strunk Jr. and E. B. White #📚/status/to-read #media-type/ebook #priority/1 — Dec 27–29 (#40)
+1. The Elements of Style by William Strunk Jr. and E. B. White #📚/status/to-read #media-type/ebook #priority/1 — Sun Dec 27 (#40)
 	- ~18k words. Flagged #add-book-to-read in [[Great Short Books]]
 
 ### Paused for the Sprint
 
-#🗓️/2026/11/30 Moved out of _Currently Reading_ so the active shelf only holds what the plan finishes. These go back on the shelf in January. Mark them paused in StoryGraph too, since that is where reading state really lives.
+#🗓️/2026/11/30 Moved out of _Currently Reading_ so the active shelf only holds what the plan finishes. These go back on the shelf in January. Mark them paused in Readwise Books too, since that is where reading state lives now.
 
 1. Entangled Life by Merlin Sheldrake #📚/status/paused #media-type/audio #priority/1 #📚/library/audible
 2. [[Great Short Books]] #📚/status/paused #media-type/ebook #priority/3
@@ -191,13 +194,11 @@ Start each one only after the book before it is finished. Dates from [[#Sprint t
 4. Hot and Bothered #📚/status/paused #media-type/audio #priority/1 #people/family/andrea-sooter
 	- Reading this for [[Andrea]], not for me. Menopause affects her now or in the near future and I would rather understand it early than react to it late.
 	- Sits with [[Untangled]] as the other book here about a phase happening to someone I love on a timeline I do not control
-5. How They Get You by Chris Kohler #📚/status/paused #media-type/audio — started #🗓️/2026/11/22
-	- Stretch goal #41 if Dec 27–31 has room
-6. #🗓️/2025/02/11 In Patagonia by Bruce Chatwin #📚/status/paused #media-type/audio #priority/1 #📚/library/audible — started #🗓️/2026/11/20
+5. #🗓️/2025/02/11 In Patagonia by Bruce Chatwin #📚/status/paused #media-type/audio #priority/1 #📚/library/audible — started #🗓️/2026/11/20
 	- #🗓️/2026/07/31 Purchased on Audible before cancelling. Unabridged Penguin Audio edition narrated by Hugh Fraser, 8h27m
 	- Stretch goal #41 if Dec 27–31 has room
 
-7. Outside Lies Magic by John R. Stilgoe #📚/status/paused #media-type/print — started #🗓️/2023/11/11
+6. Outside Lies Magic by John R. Stilgoe #📚/status/paused #media-type/print — started #🗓️/2023/11/11
 	- #🗓️/2026/12/06 Moved out of the Sprint queue: 38k words doesn't fit at my measured ~114 wpm. Still the walking/place/noticing cluster, so it's first in line for January
 
 ### 2027
@@ -231,7 +232,7 @@ Start each one only after the book before it is finished. Dates from [[#Sprint t
 14. #🗓️/2024/08/31 Faust by [[Goethe]] #📚/status/paused #media-type/ebook #priority/2
 	- #🗓️/2026/08/02 Restored and moved here from _Up Next_. I culled this claiming it was the wrong entry point to German literature and that I had "read exactly one play in five years." StoryGraph says I started it #🗓️/2025/12/07 and it is **currently-reading**. I was arguing against a book I am in the middle of.
 	- The lesson is about sources, not about Goethe: my Obsidian list did not know this. StoryGraph is where my real reading state lives.
-15. #🗓️/2025/06/26 [The Joy Luck Club](https://app.thestorygraph.com/books/52320baa-8e13-4e76-b9cf-4d7de50ac94c) recommended by #people/friends/clarissa-lee #📚/status/to-read #media-type/audio #priority/1 #📚/library/audible
+15. #🗓️/2025/06/26 [The Joy Luck Club](https://openlibrary.org/works/OL1843720W) recommended by #people/friends/clarissa-lee #📚/status/to-read #media-type/audio #priority/1 #📚/library/audible
 	- #🗓️/2026/07/31 Purchased on Audible before cancelling
 16. Thoreau
 	1. Walden by Henry David Thoreau #📚/status/paused #media-type/ebook — started #🗓️/2025/09/27
@@ -314,7 +315,7 @@ Start each one only after the book before it is finished. Dates from [[#Sprint t
 	- This novel is a key work of modernist literature, known for its stream-of-consciousness technique and its deep exploration of the interior lives of its characters. It reflects on themes of time, memory, and the nature of artistic creation.
 41. #🗓️/2024/07/22 The Open-Air Life #📚/status/to-read #media-type/ebook #priority/1
 42. The Invention of Nature by Andrea Wulf #📚/status/to-read #media-type/ebook #priority/1
-43. #🗓️/2024/07/22 [Dark Matter](https://www.goodreads.com/book/show/27833670-dark-matter) #📚/status/to-read #media-type/ebook #priority/1 #twilio/people/kat-chaires
+43. #🗓️/2024/07/22 [Dark Matter](https://openlibrary.org/works/OL17358795W) #📚/status/to-read #media-type/ebook #priority/1 #twilio/people/kat-chaires
 44. #🗓️/2024/06/17 Amusing Ourselves to Death by Neil Postman #📚/status/to-read #media-type/ebook #priority/1
 45. #🗓️/2025/01/16 Nexus by Yuval Noah Harari #📚/status/to-read #media-type/audio #priority/2
 	- [Interview on the Daily Show](https://www.youtube.com/watch?v=euBAVec2RhE)
