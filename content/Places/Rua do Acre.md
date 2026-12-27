@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Rua do Acre
-created: 2026-12-26
-modified: 2026-12-27T02:12:54.849Z
-published: 2026-12-27T02:12:54.849Z
 aliases:
   - Acre Street
   - Rua Acre
+title: Rua do Acre
+created: 2026-12-26
+modified: 2026-12-27T02:12:55.000Z
+published: 2026-12-27T02:12:55.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Rua do Acre.svg
 books:
   - The Hour of the Star
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - -22.8977
   - -43.1808
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rio de Janeiro]]"
 image: Attachments/Places/Rua do Acre.svg
 ---
@@ -32,11 +33,13 @@ image: Attachments/Places/Rua do Acre.svg
 Street in the old port district of central [[Rio de Janeiro]], near the docks. In Clarice Lispector's The Hour of the Star it is where Macabéa lives, in a crowded tenement among sailors' prostitutes and warehouses.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Hour of the Star | Clarice Lispector | setting | Macabéa shares a tenement room on rough Acre Street near the docks, among warehouses, rats and crowing roosters. |
 
 ## The Hour of the Star — Clarice Lispector (1977)
+
 Source: [Original](https://openlibrary.org/works/OL1002120W) · [Readwise highlight](https://read.readwise.io/read/01matm8rkan3hdardqcrvjd4xx)
 
 > The tenement was in an old colonial house on rough Acre Street amongst the prostitutes who served sailors, coal and cement warehouses, not far from the docks.

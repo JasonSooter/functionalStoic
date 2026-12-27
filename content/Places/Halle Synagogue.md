@@ -1,15 +1,19 @@
 ---
 publish: true
-title: Halle Synagogue
-created: 2026-12-12
-modified: 2026-12-13T02:18:22.564Z
-published: 2026-12-13T02:18:22.564Z
 aliases:
   - Synagoge Halle
   - Synagogue in Halle (Saale)
+title: Halle Synagogue
+created: 2026-12-12
+modified: 2026-12-13T02:18:23.000Z
+published: 2026-12-13T02:18:23.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Halle Synagogue.svg
 books:
-  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach\
-    \ 1945"
+  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945"
 categories:
   - "[[Places]]"
 color: purple
@@ -20,10 +24,6 @@ icon: book
 location:
   - 51.4932
   - 11.9803
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Saxony-Anhalt]]"
 image: Attachments/Places/Halle Synagogue.svg
 ---
@@ -39,6 +39,7 @@ Synagogue of the Jewish community of Halle (Saale) in Saxony-Anhalt, attacked by
 | Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 | Daniel Mahla | turning point | The door held on 9 October 2019 and stopped a massacre; such attacks force security that walls communities off |
 
 ## Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 — Bundeszentrale für politische Bildung (2021)
+
 Source: [Original](https://www.bpb.de/system/files/dokument_pdf/IzPB_348_Juedisches-Leben-in-Deutschland-nach-1945_barrierefrei-NEU.pdf) · [Readwise highlight](https://read.readwise.io/read/01m9pjwz3psgmzcmt21trz08nv)
 
 > Ein jüngeres Beispiel dafür ist der Anschlag auf die Synagoge in Halle vom 9. Oktober 2019, bei dem nur die Standhaftigkeit der Synagogentür den rechtsradikalen Täter davon abhielt, unter der dort zum Beten versammelten Gemeinde ein Massaker anzurichten.

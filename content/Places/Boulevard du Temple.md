@@ -2,8 +2,13 @@
 publish: true
 title: Boulevard du Temple
 created: 2026-12-17
-modified: 2026-12-18T05:36:10.686Z
-published: 2026-12-18T05:36:10.686Z
+modified: 2026-12-18T05:36:11.000Z
+published: 2026-12-18T05:36:11.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Boulevard du Temple.svg
 aliases: []
 books:
   - "[[Non-Things - Upheaval in the Lifeworld]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 48.8633
   - 2.3665
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Paris]]"
 image: Attachments/Places/Boulevard du Temple.svg
 ---
@@ -29,6 +30,7 @@ image: Attachments/Places/Boulevard du Temple.svg
 Boulevard in the 3rd and 11th arrondissements of [[Paris]], the street in Daguerre's 1838 daguerreotype. Byung-Chul Han's Non-Things reads that photograph as an image of stillness.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Non-Things - Upheaval in the Lifeworld\|Non-Things: Upheaval in the Lifeworld]] | Byung-Chul Han | subject | Daguerre's long exposure empties a busy Paris street, leaving only what stands still: "stillness redeems". |

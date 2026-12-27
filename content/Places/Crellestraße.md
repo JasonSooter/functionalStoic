@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Crellestraße
-created: 2026-12-17
-modified: 2026-12-18T05:36:04.073Z
-published: 2026-12-18T05:36:04.073Z
 aliases:
   - Jukeland
+title: Crellestraße
+created: 2026-12-17
+modified: 2026-12-18T05:36:04.000Z
+published: 2026-12-18T05:36:04.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Crellestraße.svg
 books:
   - "[[Non-Things - Upheaval in the Lifeworld]]"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 52.4884
   - 13.3619
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Berlin]]"
 image: Attachments/Places/Crellestraße.svg
 ---
@@ -31,6 +32,7 @@ image: Attachments/Places/Crellestraße.svg
 Street in Berlin-Schöneberg. In Byung-Chul Han's Non-Things, a bicycle fall here leaves him at the door of a jukebox shop and opens his excursus on things.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Non-Things - Upheaval in the Lifeworld\|Non-Things: Upheaval in the Lifeworld]] | Byung-Chul Han | turning point | A rainy fall off his bike lands Han at Jukeland, where a 1950s jukebox pulls him "into the world of things". |

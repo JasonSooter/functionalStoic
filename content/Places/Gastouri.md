@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Gastouri
-created: 2026-12-12
-modified: 2026-12-13T02:18:15.740Z
-published: 2026-12-13T02:18:15.740Z
 aliases:
   - Gastoúri
+title: Gastouri
+created: 2026-12-12
+modified: 2026-12-13T02:18:16.000Z
+published: 2026-12-13T02:18:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Gastouri.svg
 books:
   - Birds, Beasts and Relatives
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 39.5614
   - 19.8986
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Gastouri.svg
 ---
@@ -37,6 +38,7 @@ Hill village in the olive groves south of [[Corfu Town]] on [[Corfu]], best know
 | Birds, Beasts and Relatives | Gerald Durrell | journey waypoint | Sally the donkey's birthplace; Gerry rides there to thank Katerina and walks in on her giving birth |
 
 ## Birds, Beasts and Relatives — Gerald Durrell (1969)
+
 Source: [[My Family and Other Animals]] (preview chapters at the end of that ebook) · [Original](http://www.openroadmedia.com/ebook/birds-beasts-and-relatives/9781504041669) · [Readwise highlight](https://read.readwise.io/read/01m9pjwrzcnkedrw50np5xpga7)
 
 > round each great shining eye she had a neat white circle which denoted that she came from the village of Gastouri.

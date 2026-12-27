@@ -1,13 +1,18 @@
 ---
 publish: true
-title: Pondikonissi
-created: 2026-12-12
-modified: 2026-12-13T02:18:15.720Z
-published: 2026-12-13T02:18:15.720Z
 aliases:
   - Mouse Island
   - Pontikonisi
   - Pontikonissi
+title: Pondikonissi
+created: 2026-12-12
+modified: 2026-12-13T02:18:16.000Z
+published: 2026-12-13T02:18:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Pondikonissi.svg
 books:
   - Birds, Beasts and Relatives
 categories:
@@ -20,10 +25,6 @@ icon: book
 location:
   - 39.5864
   - 19.9178
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Corfu]]"
 image: Attachments/Places/Pondikonissi.svg
 ---
@@ -39,6 +40,7 @@ Small cypress-covered islet with a white chapel off Kanoni, just south of [[Corf
 | Birds, Beasts and Relatives | Gerald Durrell | setting | Mouse Island's monk curses Margo as a "white witch" on her dawn swims, then swaps figs for cigarettes |
 
 ## Birds, Beasts and Relatives — Gerald Durrell (1969)
+
 Source: [[My Family and Other Animals]] (preview chapters at the end of that ebook) · [Original](http://www.openroadmedia.com/ebook/birds-beasts-and-relatives/9781504041669) · [Readwise highlight](https://read.readwise.io/read/01m9pjwqp3rfh75jh016s2j842)
 
 > To the left of the little bay, a quarter of a mile or so from the shore, lay an island called Pondikonissi, or Mouse Island. It was shaped not unlike an isosceles triangle and was thick with elderly cypress trees and oleander bushes, which guarded a small snow-white church and tiny living quarters adjoining it.

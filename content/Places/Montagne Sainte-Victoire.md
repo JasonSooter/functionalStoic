@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Montagne Sainte-Victoire
-created: 2026-12-16
-modified: 2026-12-18T05:36:14.554Z
-published: 2026-12-18T05:36:14.554Z
 aliases:
   - Sainte-Victoire
   - Mont Sainte-Victoire
+title: Montagne Sainte-Victoire
+created: 2026-12-16
+modified: 2026-12-18T05:36:15.000Z
+published: 2026-12-18T05:36:15.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Montagne Sainte-Victoire.svg
 books:
   - "[[Non-Things - Upheaval in the Lifeworld]]"
 categories:
@@ -19,10 +24,6 @@ icon: book
 location:
   - 43.5392
   - 5.6453
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Provence]]"
 image: Attachments/Places/Montagne Sainte-Victoire.svg
 ---
@@ -32,6 +33,7 @@ image: Attachments/Places/Montagne Sainte-Victoire.svg
 Limestone ridge east of Aix-en-Provence that Cézanne painted again and again. In Byung-Chul Han's Non-Things it is the "rising massif of stillness" that stands for the silence the digital world has lost.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[Non-Things - Upheaval in the Lifeworld\|Non-Things: Upheaval in the Lifeworld]] | Byung-Chul Han | subject | Cézanne's mountain as a vertical "massif of stillness" the painter must obey, against the noise of digital hypercommunication. |

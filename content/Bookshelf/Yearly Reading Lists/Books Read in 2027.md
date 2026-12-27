@@ -1,14 +1,18 @@
 ---
 publish: true
-title: Books Read in 2027
-created: 2026-12-18T08:49:53.723Z
-modified: 2026-12-26T05:09:26.112Z
-published: 2026-12-26T05:09:26.112Z
 aliases:
   - 40 Books in 2027
+title: Books Read in 2027
+created: 2026-12-18T08:48:35.000Z
+modified: 2026-12-27T11:38:30.768Z
+published: 2026-12-27T11:38:30.768Z
+socialImage: Attachments/Site Headers/Book Counts/Books Read in 2027 Hero 00.jpg
+image: Attachments/Site Headers/Book Counts/Books Read in 2027 Hero 00.jpg
 ---
 
 # Books Read in 2027
+
+![[Attachments/Site Headers/Book Counts/Books Read in 2027 Hero 00.jpg]] ^hero
 
 ## Goal
 
@@ -16,7 +20,7 @@ Read 40 Books in 2027
 
 ### Plan for 2027
 
-#🗓️/2026/12/18 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). Run by the _📚 Read 40 in 2027_ scheduled task: every morning it closes yesterday's Superlist task and keeps the next 14 days of tasks filled (_Books_ list, label `reading`); every Monday it re-plans from Reader and rewrites this section.
+\#🗓️/2026/12/18 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). Run by the _📚 Read 40 in 2027_ scheduled task: every morning it closes yesterday's Superlist task and keeps the next 14 days of tasks filled (_Books_ list, label `reading`); every Monday it re-plans from Reader and rewrites this section.
 
 **Status (#🗓️/2026/12/26):** 0/40 · starts Fri Jan 1 · **45 min weekday mornings (reading track), 70 min weekend mornings (War and Peace)** · projected **40** · Middlemarch done ~Mar 11 (hard deadline Mar 31) · War and Peace done ~Sep 5 · reading track done ~Dec 3, ~2 weeks of slack before Dec 15.
 
@@ -29,6 +33,7 @@ Read 40 Books in 2027
 **War and Peace lane** (weekend mornings, #🗓️/2026/12/26): Tolstoy, Louise & Aylmer Maude translation (Standard Ebooks), 572,949 words, 0%. [Reader](https://read.readwise.io/read/01hzm5p81qbtj0f2xzjkx1y963) (id 01hzm5p81qbtj0f2xzjkx1y963). Starts Sat Jan 2 at ~7,980 words per weekend day (~1–2 of its 361 short chapters a sitting) → done **~Sep 5**. Must finish by Oct 31; if it slips, weekends grow (up to 2h) before anything else moves.
 
 **Reading track** (weekdays; weekends too once War and Peace is done; ~1.43M words: How to Know a Person and Elements, then Middlemarch, then the 10 started books and the next 13 _Great Short Books_ novels, alternating):
+
 1. [[How to Know a Person]]: 75%, ~22k left → ~Jan 7
 2. The Elements of Style (Strunk & White): 0%, 17.5k → ~Jan 12. Moved from the 2026 sprint (#🗓️/2026/12/26). [Reader](https://read.readwise.io/read/01m3c0q3jf7yxv3b8vp8w6a1jj) (id 01m3c0q3jf7yxv3b8vp8w6a1jj)
 3. ⭐ [[Middlemarch]]: 34%, ~213k left → ~Mar 11 (weekdays only). **Protected:** must finish by Mar 31 at the latest. [Reader](https://read.readwise.io/read/01jq2g7g432bvsx4e3058k9ggk)
@@ -54,9 +59,10 @@ Read 40 Books in 2027
 23. Revolutions (Hannah Ross): 17%, ~89k left → ~Nov 12
 24. Of Thorn & Briar (Paul Lamb): 3%, ~73k left → ~Nov 24
 25. Everything Is Tuberculosis (John Green): 2%, ~52k left → ~Dec 3
-(est.) = Davis's page count × 280 words. Replaced with Reader's word count once the book is in Reader. Dates assume no missed days. The Monday re-plan moves them.
+    (est.) = Davis's page count × 280 words. Replaced with Reader's word count once the book is in Reader. Dates assume no missed days. The Monday re-plan moves them.
 
 **Listening track** (weekday lunch, ~30 min ≈ 2.5 h/week, ~116 h planned; durations are estimates until checked):
+
 1. How They Get You (Chris Kohler): only if it isn't finished in 2026. Planned as 2026's #40 (Sun Dec 27, 2026)
 2. In Patagonia (Bruce Chatwin): 8h27, barely started
 3. Entangled Life (Merlin Sheldrake): ~10h, started
@@ -70,6 +76,7 @@ Read 40 Books in 2027
 11. Nexus (Yuval Noah Harari): ~18h
 
 **Family read-aloud** (evenings, ~14 min):
+
 1. The Fallacy Detective (Nathaniel & Hans Bluedorn): starts Sat Dec 26, 2026, ~1 lesson a night → ~early Feb. ⚠️ not in Reader, so it's tracked by lesson
 2. Momo (Michael Ende): ~65k words (est.) → ~mid-Mar. A German classic about the "grey men" who steal people's time; ages 10+. Could later be re-read in German
 3. Next: open, and it's the one that lands 40. The Monday re-plan asks me ~2 weeks before it's needed. Room for more, but more read-alouds don't need to count toward a bigger number
@@ -91,9 +98,9 @@ Filled by the scheduled task from Dec 31, 2026. One row per open day task.
 
 #### Week log
 
-- #🗓️/2026/12/18 Plan set: 31 reading (Middlemarch first and protected, 10 started + GSB The Fifth Child → Ivan Denisovich), 10–11 audio, Fallacy Detective + Momo read-aloud, German book on its own 15-min track → ~44 books
-- #🗓️/2026/12/26 (Jason) The Elements of Style moved in from the 2026 sprint as reading #2, after How to Know a Person (~Jan 7); Middlemarch ~Feb 11 → ~Feb 14, still well inside Mar 31; later dates +~3 days; projected ~45
-- #🗓️/2026/12/26 (Jason) 40 is the target, not ~45: slack goes to a harder book instead. **War and Peace** (Maude, 573k, already in Reader) gets its own weekend lane at 70 min, Jan 2 → ~Sep 5; weekdays carry the reading track. The last 7 GSB novels (Middle Passage → Ivan Denisovich, ~370k) move to 2028. Middlemarch on weekdays only → ~Mar 11, inside Mar 31. Reading track done ~Dec 3; projected 40 with a third read-aloud
+- \#🗓️/2026/12/18 Plan set: 31 reading (Middlemarch first and protected, 10 started + GSB The Fifth Child → Ivan Denisovich), 10–11 audio, Fallacy Detective + Momo read-aloud, German book on its own 15-min track → ~44 books
+- \#🗓️/2026/12/26 (Jason) The Elements of Style moved in from the 2026 sprint as reading #2, after How to Know a Person (~Jan 7); Middlemarch ~Feb 11 → ~Feb 14, still well inside Mar 31; later dates +~3 days; projected ~45
+- \#🗓️/2026/12/26 (Jason) 40 is the target, not ~45: slack goes to a harder book instead. **War and Peace** (Maude, 573k, already in Reader) gets its own weekend lane at 70 min, Jan 2 → ~Sep 5; weekdays carry the reading track. The last 7 GSB novels (Middle Passage → Ivan Denisovich, ~370k) move to 2028. Middlemarch on weekdays only → ~Mar 11, inside Mar 31. Reading track done ~Dec 3; projected 40 with a third read-aloud
 
 ## Finished Books
 

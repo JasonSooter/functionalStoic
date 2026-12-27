@@ -1,16 +1,20 @@
 ---
 publish: true
-title: Föhrenwald
-created: 2026-12-12
-modified: 2026-12-13T02:18:15.788Z
-published: 2026-12-13T02:18:15.788Z
 aliases:
   - Föhrenwald DP camp
   - DP-Lager Föhrenwald
   - Waldram
+title: Föhrenwald
+created: 2026-12-12
+modified: 2026-12-13T02:18:16.000Z
+published: 2026-12-13T02:18:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Föhrenwald.svg
 books:
-  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach\
-    \ 1945"
+  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945"
 categories:
   - "[[Places]]"
 color: purple
@@ -20,10 +24,6 @@ icon: book
 location:
   - 47.9003
   - 11.4449
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Bavaria]]"
 image: Attachments/Places/Föhrenwald.svg
 ---
@@ -39,6 +39,7 @@ Former displaced persons camp south of Munich, now the Waldram district of Wolfr
 | Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 | Markus Nesselrodt | subject | The last Jewish DP camp (1952–1957); Rachel Salamander recalls growing up in its Wehrmacht barracks |
 
 ## Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 — Bundeszentrale für politische Bildung (2021)
+
 Source: [Original](https://www.bpb.de/system/files/dokument_pdf/IzPB_348_Juedisches-Leben-in-Deutschland-nach-1945_barrierefrei-NEU.pdf) · [Readwise highlight](https://read.readwise.io/read/01m9pjwx2t8y27krfk9z08mjgk)
 
 > Die verbliebenen jüdischen DPs zogen 1952 in ein Lager im bayerischen Föhrenwald, das bis 1957 existierte.

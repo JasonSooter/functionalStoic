@@ -1,15 +1,19 @@
 ---
 publish: true
-title: Frankfurt
-created: 2025-06-08
-modified: 2026-12-13T02:16:20.232Z
-published: 2026-12-13T02:16:20.232Z
 aliases:
   - Frankfurt am Main
+title: Frankfurt
+created: 2025-06-08
+modified: 2026-12-13T02:16:20.000Z
+published: 2026-12-13T02:16:20.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Frankfurt.svg
 books:
   - "[[The Girl Who Drew Butterflies]]"
-  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach\
-    \ 1945"
+  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945"
 categories:
   - "[[Places]]"
 color: purple
@@ -20,10 +24,6 @@ image: Attachments/Places/Frankfurt.svg
 location:
   - 50.1106
   - 8.6822
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Frankfurt
@@ -31,12 +31,13 @@ tags:
 Frankfurt am Main, Hesse, Germany; see the Travel note [[Germany]]. It is the birthplace of the naturalist Maria Sibylla Merian in _The Girl Who Drew Butterflies_, and in the bpb booklet on Jewish life after 1945 the city where the Zentralrat der Juden was founded.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[The Girl Who Drew Butterflies]] | Joyce Sidman | setting | Maria Merian's birthplace: her father's printshop and her stepfather Jacob Marrel's studio, where she raises silkworms. |
 | Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 | Andrea Sinn | turning point | 1946 plaque at the Börneplatz synagogue site; the Zentralrat der Juden founded here, July 1950 |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=50.1106&mlon=8.6822#map=11/50.1106/8.6822) · [Google Maps](https://www.google.com/maps/search/?api=1&query=50.1106,8.6822)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=50.1106\&mlon=8.6822#map=11/50.1106/8.6822) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=50.1106,8.6822)
 
 ## Sub-places
 
@@ -47,6 +48,7 @@ Frankfurt am Main, Hesse, Germany; see the Travel note [[Germany]]. It is the bi
 - [[The German city (Apeirogon)]]
 
 ## The Girl Who Drew Butterflies — Joyce Sidman (2018)
+
 Source: [[The Girl Who Drew Butterflies]] · [Original](https://openlibrary.org/works/OL19731743W)
 
 > Her father, Matthäus Merian the Elder, ran a thriving Frankfurt publishing shop, staffed by Maria’s older half brothers and sisters from an earlier marriage.
@@ -56,6 +58,7 @@ Source: [[The Girl Who Drew Butterflies]] · [Original](https://openlibrary.org/
 - **Why it matters:** Frankfurt is where both her art and her lifelong study of metamorphosis begin.
 
 ## Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 — Bundeszentrale für politische Bildung (2021)
+
 Source: [Original](https://www.bpb.de/system/files/dokument_pdf/IzPB_348_Juedisches-Leben-in-Deutschland-nach-1945_barrierefrei-NEU.pdf) · [Readwise highlight](https://read.readwise.io/read/01m9pjx13pr5ph905vc342v43v)
 
 > Nach mehreren Vorbereitungstreffen kamen am 19. Juli 1950 insgesamt 25 Vertreter der bis Ende der 1950er-Jahre in Deutschland tätigen DP-Komitees und der in Landesverbänden zusammengeschlossenen jüdischen Gemeinden zu einer entscheidenden Sitzung nach Frankfurt am Main zusammen und gründeten dort den Zentralrat der Juden in Deutschland.

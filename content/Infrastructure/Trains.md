@@ -2,14 +2,15 @@
 publish: true
 title: Trains
 created: 2026-09-26T05:11:47.000Z
-modified: 2026-12-12T20:43:04.000Z
-published: 2026-12-12T20:43:04.000Z
-date created: 2025-02-23T20:36:45-07:00
-date modified: 2026-10-18T17:02:53+02:00
-linter-yaml-title-alias: Trains
+modified: 2026-12-12T20:43:04.981Z
+published: 2026-12-12T20:43:04.981Z
 tags:
   - infrastructure
   - infrastructure/trains
+socialImage: Attachments/Site Headers/Trains Hero.jpg
+date created: 2025-02-23T20:36:45-07:00
+date modified: 2026-10-18T17:02:53+02:00
+linter-yaml-title-alias: Trains
 image: Attachments/Site Headers/Trains Hero.jpg
 ---
 
@@ -36,7 +37,6 @@ A big part of why we moved to Germany: a country where the train is a real alter
 
 > [!question] Title
 > Contents
-> 
 
 ## Content
 

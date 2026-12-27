@@ -2,18 +2,18 @@
 publish: true
 title: Provence
 created: 2026-10-20T01:38:52.000Z
-modified: 2026-12-17T02:15:20.918Z
-published: 2026-12-17T02:15:20.918Z
+modified: 2026-12-17T02:15:21.000Z
+published: 2026-12-17T02:15:21.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 ---
 
 # Provence

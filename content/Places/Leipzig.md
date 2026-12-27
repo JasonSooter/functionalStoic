@@ -1,9 +1,14 @@
 ---
 publish: true
 title: Leipzig
-created: 2026-11-17T02:16:39.000Z
-modified: 2026-12-21T02:13:18.054Z
-published: 2026-12-21T02:13:18.054Z
+created: 2026-12-17
+modified: 2026-12-21T02:13:18.000Z
+published: 2026-12-21T02:13:18.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Leipzig.svg
 aliases: []
 books:
   - "How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss"
@@ -17,10 +22,6 @@ icon: book
 location:
   - 51.34
   - 12.375
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Saxony]]"
 image: Attachments/Places/Leipzig.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Leipzig.svg
 City in [[Saxony]], eastern Germany. In Adam Fletcher's How to Be German, a job offer here is how he came to Germany; it is also the hub for two quarters in the BBSR's 15-minute-city report.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss | Adam Fletcher | turning point | A phone call offering a job in Leipzig, a city he couldn't place, starts his life in Germany in 2007. |
 
 ## Sub-places
+
 - [[Leutzsch]]
 - [[Waldstraßenviertel]]
 

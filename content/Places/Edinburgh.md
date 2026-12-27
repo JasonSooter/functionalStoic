@@ -1,9 +1,14 @@
 ---
 publish: true
 title: Edinburgh
-created: 2026-10-21T02:06:49.000Z
-modified: 2026-12-23T02:14:35.563Z
-published: 2026-12-23T02:14:35.563Z
+created: 2026-12-22
+modified: 2026-12-23T02:14:36.000Z
+published: 2026-12-23T02:14:36.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Edinburgh.svg
 aliases: []
 books:
   - I Tried To Disappear For Three Days
@@ -16,10 +21,6 @@ icon: video
 location:
   - 55.9533
   - -3.1892
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Scotland]]"
 image: Attachments/Places/Edinburgh.svg
 ---
@@ -29,15 +30,18 @@ image: Attachments/Places/Edinburgh.svg
 Capital of [[Scotland]]; in the reading, the city where a no-phone, cash-only journey across the UK nearly falls apart.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | I Tried To Disappear For Three Days | Proton | journey waypoint | No phone, no card: a library sign-up breaks his anonymity and every hotel wants a card. |
 
 ## Sub-places
+
 - [[Nor Loch]]
 - [[University of Edinburgh]]
 
 ## I Tried To Disappear For Three Days — Proton (2026)
+
 Source: [Original](https://www.youtube.com/watch?v=-afUWnMAwVU) · [Readwise highlight](https://read.readwise.io/read/01magapmbxgedgqpse75x7tb3n)
 
 > Now, I'm going into Edinburgh.

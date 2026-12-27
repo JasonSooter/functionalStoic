@@ -2,8 +2,13 @@
 publish: true
 title: Tower Bridge
 created: 2026-12-22
-modified: 2026-12-23T02:14:35.543Z
-published: 2026-12-23T02:14:35.543Z
+modified: 2026-12-23T02:14:36.000Z
+published: 2026-12-23T02:14:36.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Tower Bridge.svg
 aliases: []
 books:
   - I Tried To Disappear For Three Days
@@ -16,10 +21,6 @@ icon: video
 location:
   - 51.5056
   - -0.0753
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[London]]"
 image: Attachments/Places/Tower Bridge.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Tower Bridge.svg
 Bascule bridge over the Thames by the Tower of London in [[London]], the finish line of a three-day attempt to cross the UK without being tracked.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | I Tried To Disappear For Three Days | Proton | journey waypoint | Finish of the untracked 700-mile trip, reached by canal towpath to dodge London's cameras. |
 
 ## I Tried To Disappear For Three Days — Proton (2026)
+
 Source: [Original](https://www.youtube.com/watch?v=-afUWnMAwVU) · [Readwise highlight](https://read.readwise.io/read/01magapcdh5z7s9cq08td5d5gv)
 
 > There she is. Beautiful Tower Bridge.

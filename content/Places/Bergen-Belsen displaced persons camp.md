@@ -1,16 +1,20 @@
 ---
 publish: true
-title: Bergen-Belsen displaced persons camp
-created: 2026-12-12
-modified: 2026-12-13T02:18:15.764Z
-published: 2026-12-13T02:18:15.764Z
 aliases:
   - Bergen-Belsen DP camp
   - Jüdisches DP-Camp Bergen-Belsen
   - Bergen-Hohne
+title: Bergen-Belsen displaced persons camp
+created: 2026-12-12
+modified: 2026-12-13T02:18:16.000Z
+published: 2026-12-13T02:18:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bergen-Belsen displaced persons camp.svg
 books:
-  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach\
-    \ 1945"
+  - "Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945"
 categories:
   - "[[Places]]"
 color: purple
@@ -20,10 +24,6 @@ icon: book
 location:
   - 52.7644
   - 9.9167
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Lower Saxony]]"
 image: Attachments/Places/Bergen-Belsen displaced persons camp.svg
 ---
@@ -39,6 +39,7 @@ Post-war camp for Holocaust survivors in former army barracks at Bergen-Hohne, n
 | Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 | Markus Nesselrodt | subject | About 12,000 survivors in barracks near the former camp: the largest Jewish DP camp, despite British policy |
 
 ## Informationen zur politischen Bildung/izpb: Jüdisches Leben in Deutschland nach 1945 — Bundeszentrale für politische Bildung (2021)
+
 Source: [Original](https://www.bpb.de/system/files/dokument_pdf/IzPB_348_Juedisches-Leben-in-Deutschland-nach-1945_barrierefrei-NEU.pdf) · [Readwise highlight](https://read.readwise.io/read/01m9pjwvdjtcnyhp74cq7zxnrd)
 
 > Tatsächlich gelangten jüdische Überlebende trotz der restriktiven britischen DP-Politik in das "jüdische DP-Camp Bergen-Belsen", das nahe dem ehemaligen KZ in Kasernengebäuden auf dem ehemaligen Truppenübungsplatz Bergen-Hohne entstanden war und mit rund 12000 Bewohnerinnen und Bewohnern das größte jüdische DP-Lager in ganz Deutschland war.

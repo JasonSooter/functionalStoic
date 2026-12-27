@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Pyrenees
-created: 2026-12-17
-modified: 2026-12-18T02:16:16.208Z
-published: 2026-12-18T02:16:16.208Z
 aliases:
   - Vignemale
+title: Pyrenees
+created: 2026-12-17
+modified: 2026-12-18T02:16:16.000Z
+published: 2026-12-18T02:16:16.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Pyrenees.svg
 books:
   - Oh but mountains!
 categories:
@@ -18,10 +23,6 @@ icon: newspaper
 location:
   - 42.7767
   - -0.1431
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Pyrenees.svg
 ---
 
@@ -30,11 +31,13 @@ image: Attachments/Places/Pyrenees.svg
 Mountain range between France and Spain. It shows up in Letters of Note's mountain issue through Victor Hugo's 1843 letter describing the range to his daughter.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Oh but mountains! | Shaun Usher (Letters of Note) | subject | Victor Hugo, taking the waters, tells his daughter the Pyrenees are "one great collapsed building". |
 
 ## Oh but mountains! — Shaun Usher (2026)
+
 Source: [Original](https://news.lettersofnote.com/p/oh-but-mountains)
 
 > The Pyrenees are full of these strange blocks of stone that resemble collapsed buildings. The Pyrenees themselves, for that matter, are nothing but one great collapsed building.
