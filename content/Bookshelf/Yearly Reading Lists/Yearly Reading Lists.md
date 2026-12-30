@@ -2,17 +2,17 @@
 publish: true
 title: Yearly Reading Lists
 created: 2024-11-30T03:20:41.171Z
-modified: 2026-12-27T15:01:04.000Z
-published: 2026-12-27T15:01:04.000Z
+modified: 2026-12-30T04:18:27.911Z
+published: 2026-12-30T04:18:27.911Z
 date created: 2024-11-30T04:20:41+01:00
 date modified: 2026-10-18T17:02:53+02:00
 tags:
-image: Attachments/Site Headers/Book Counts/Yearly Reading Lists Hero 2026-38.jpg
+image: Attachments/Site Headers/Book Counts/Yearly Reading Lists Hero 2026-39.jpg
 ---
 
 # Yearly Reading Lists
 
-![[Attachments/Site Headers/Book Counts/Yearly Reading Lists Hero 2026-38.jpg]] ^hero
+![[Attachments/Site Headers/Book Counts/Yearly Reading Lists Hero 2026-39.jpg]] ^hero
 
 - [[Books Read in 2020]]
 - [[Books Read in 2021]]

@@ -2,18 +2,18 @@
 publish: true
 title: Books Read in 2026
 created: 2026-12-27T11:39:34.000Z
-modified: 2026-12-29T04:20:15.561Z
-published: 2026-12-29T04:20:15.561Z
+modified: 2026-12-30T04:20:54.187Z
+published: 2026-12-30T04:20:54.187Z
 date created: 2025-11-30T18:32:03+01:00
 date modified: 2026-12-13T18:04:52+01:00
 aliases:
   - 40 Books in 2026
-image: Attachments/Site Headers/Book Counts/Books Read in 2026 Hero 38.jpg
+image: Attachments/Site Headers/Book Counts/Books Read in 2026 Hero 39.jpg
 ---
 
 # Books Read in 2026
 
-![[Attachments/Site Headers/Book Counts/Books Read in 2026 Hero 38.jpg]] ^hero
+![[Attachments/Site Headers/Book Counts/Books Read in 2026 Hero 39.jpg]] ^hero
 
 ## Goal
 
@@ -23,28 +23,28 @@ Read 40 Books in 2026
 
 #🗓️/2026/11/30 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). One Superlist task per day in the _Books_ list, label `reading`.
 
-**Status (#🗓️/2026/12/29):** 38/40 · **~45 min reading + ~39 min listening today (Tue Dec 29)** · **4 days behind, zero slack: #39 Wed Dec 30, #40 Thu Dec 31**. Monday had no reading or listening (Hour of the Star still 65.1%, How They Get You still 70%, unmoved since Dec 24). Hour of the Star 65.1→83.5% today, done Wed Dec 30 (#39, ~40 min); How They Get You now needs ~39 min a day (over the ~30-min lunch slot), 80/90/100% Tue–Thu, done **Thu Dec 31** (#40). One more missed day misses 40 unless another day doubles up; any extra listening while off work buys slack back. Re-planned every morning from Reader and Readwise Books actuals.
+**Status (#🗓️/2026/12/30):** 39/40 · **~58 min listening today (Wed Dec 30)** · **reading track done; #40 is 4 days behind the Dec 27 plan, zero slack**. Hour of the Star finished Tue Dec 29 (#39, a day ahead of yesterday's plan). How They Get You is the last book: still 70% (unmoved since Dec 24), ~1h56m left → 85% today, 100% **Thu Dec 31** (#40), ~58 min a day. Any extra listening today makes Thursday easier; a missed day can't be absorbed. Re-planned every morning from Reader and Readwise Books actuals.
 
 **Rules:** finish before starting; when a new book is needed, take the shortest good one (the [[Great Short Books]] / [[Chess Story]] lane). Three tracks a day: reading (45 min weekday mornings, ~2h20 weekends), ~30 min listening at lunch, ~14 min family read-aloud. Reading percentages are Reader progress; audio percentages are estimates from the listening schedule.
 
-**Reading track** (9,722 words left on Dec 29, ~114 wpm, through Wed Dec 30):
+**Reading track** (done):
 1. ✅ German Men Sit Down to Pee — finished #🗓️/2026/12/02 (book #30)
 2. ✅ [[Nathaniel's Nutmeg]] — finished #🗓️/2026/12/06 (book #32), archived
 3. ✅ [[The Pleasures of Reading in an Age of Distraction]] — finished #🗓️/2026/12/12 (book #33), archived
 4. ✅ Non-Things — Byung-Chul Han — finished #🗓️/2026/12/16 (book #34), archived (see [[Byung-Chul Han]])
 5. ✅ How to Be German in 50 Easy Steps — finished #🗓️/2026/12/20 (book #36), archived
-6. The Hour of the Star — Clarice Lispector, 65.1%, ~9.7k words left (Reader count, incl. Tóibín intro + translator's afterword), a Great Short Books entry and 🇧🇷 for the around-the-world challenge → 83.5% Tue, done **Wed Dec 30** (#39, ~1h25 over two mornings). ✅ In Reader (Later)
+6. ✅ The Hour of the Star — Clarice Lispector — finished #🗓️/2026/12/29 (book #39), archived. A Great Short Books entry and 🇧🇷 for the around-the-world challenge
 7. ~~The Elements of Style~~ — moved to 2027 (Jason, #🗓️/2026/12/26); opens the 2027 reading queue
 8. ✅ Ensorcelled — Eliot Peper — finished #🗓️/2026/12/19 (book #35), read out of order, archived. Replaced Outside Lies Magic (38k words), which is in _Paused for the sprint_
 
-**Listening track** (lunch, ~30 min; weekend slots freed by the reading track):
+**Listening track** (lunch, ~30 min; now ~58 min a day to finish):
 1. ✅ Fluent Forever — finished #🗓️/2026/12/05 on schedule (book #31). (The Reader ebook is for reference only.)
 2. ✅ Evil Under the Sun — finished #🗓️/2026/12/23 (book #37)
-3. How They Get You (Kohler) — 70% in Readwise Books (unmoved since Dec 24), ~1h56m left · **#40**: 80% Tue → 90% Wed → 100% **Thu Dec 31** (#40, ~39 min a day). No slack left: one skipped day misses 40 unless another day doubles up
+3. How They Get You (Kohler) — 70% in Readwise Books (unmoved since Dec 24), ~1h56m left · **#40**: 85% Wed → 100% **Thu Dec 31** (#40, ~58 min a day). No slack left
 
 **Family read-aloud:** ✅ [[My Family and Other Animals]] — finished #🗓️/2026/12/24 on Christmas Eve (book #38, a day ahead of the Christmas Day plan), archived. No read-aloud Tue–Thu Dec 8–10, as planned
 
-**Buffer (Dec 28–31):** fully used, Mon lost: Tue–Wed carry the end of Hour of the Star (#39 Wed), Tue–Thu carry ~39 min a day of How They Get You (#40 on Dec 31). No #41 stretch: a 41st book counts for 2027. In Patagonia (Chatwin) is barely started, so it moves to 2027.
+**Buffer (Dec 28–31):** fully used: Hour of the Star took Mon–Tue (#39 Tue), How They Get You takes Wed–Thu at ~58 min a day (#40 on Dec 31). No #41 stretch: a 41st book counts for 2027. In Patagonia (Chatwin) is barely started, so it moves to 2027.
 
 **Deliberately left out:** Great Short Books itself (86k words left, works better as a menu than as a book to count), [[Wanderlust - A History of Walking]] (82k left), [[Middlemarch]] (210k left). Candide and Animal Farm are already read.
 
@@ -81,9 +81,9 @@ Read 40 Books in 2026
 | Sat Dec 26 | Hour of the Star 28.5→**100%** (actual 35.8%, ~18 min); 🎧 How They Get You 70→**78%** (actual 70%) | 38 | [task](https://app.superlist.com/tasks/fceb4b85-af93-47fb-aafc-f165caf0d5ef) |
 | Sun Dec 27 | Hour of the Star 35.8→**100%** (actual 65.1%, ~72 min); 🎧 How They Get You 70→**93%** (actual 70%) | 38 | [task](https://app.superlist.com/tasks/9a1deb8c-fb55-45c5-a6d9-6b2bb1e932d2) |
 | Mon Dec 28 | 🛟 Buffer · Hour of the Star 65.1→**83.5%** (actual 65.1%, no reading); 🎧 How They Get You 70→**78%** (actual 70%) | 38 | [task](https://app.superlist.com/tasks/165bf24e-ce68-4b8d-8708-076661e47167) |
-| Tue Dec 29 | 🛟 Buffer · Hour of the Star 65.1→**83.5%** (~45 min); 🎧 How They Get You 70→**80%** (~39 min) | 38 | [task](https://app.superlist.com/tasks/2a50540c-4874-407f-9e53-9cc6ed50cc3d) |
-| Wed Dec 30 | 🛟 Buffer · Hour of the Star 83.5→**100%** ✅ (~40 min); 🎧 How They Get You 80→**90%** (~39 min) | 39 | [task](https://app.superlist.com/tasks/93678145-f5b5-4fd0-ab29-d6526df0bc9a) |
-| Thu Dec 31 | 🛟 Buffer · 🎧 How They Get You 90→**100%** ✅ (~39 min) | 40 | [task](https://app.superlist.com/tasks/3760f4fd-f0c3-460c-aab7-1b9f48a3d166) |
+| Tue Dec 29 | 🛟 Buffer · Hour of the Star 65.1→**83.5%** (actual 100% ✅, archived, a day early); 🎧 How They Get You 70→**80%** (actual 70%) | 39 | [task](https://app.superlist.com/tasks/2a50540c-4874-407f-9e53-9cc6ed50cc3d) |
+| Wed Dec 30 | 🛟 Buffer · 🎧 How They Get You 70→**85%** (~58 min) | 39 | [task](https://app.superlist.com/tasks/93678145-f5b5-4fd0-ab29-d6526df0bc9a) |
+| Thu Dec 31 | 🛟 Buffer · 🎧 How They Get You 85→**100%** ✅ (~58 min) | 40 | [task](https://app.superlist.com/tasks/3760f4fd-f0c3-460c-aab7-1b9f48a3d166) |
 
 #### Progress Log
 
@@ -121,6 +121,7 @@ Read 40 Books in 2026
 - #🗓️/2026/12/27 38/40 · Hour of the Star 35.8% · 🎧 How They Get You 70% · 1 day behind · Sat read ~18 min (Hour of the Star 28.5→35.8%, ~15.9k words short) and no listening; 17.9k words left fit under today's 3h cap → Hour of the Star 35.8→100% today (~2h37, #39, was Sat); How They Get You 70→93% today (~1h30) and 93→100% Mon Dec 28 (~27 min, #40, was Sun); Dec 29–31 still buffer; Readwise Books matches the note at 38
 - #🗓️/2026/12/28 38/40 · Hour of the Star 65.1% · 🎧 How They Get You 70% · 3 days behind, zero slack · Sun read ~72 min (Hour of the Star 35.8→65.1%, ~8.2k words) but no listening (How They Get You unmoved since Dec 24); weekend over, so weekday budgets apply: Hour of the Star 65.1→83.5% today, done Tue Dec 29 (#39, was Sun); How They Get You ~30 min/day 78/85.5/93/100% Mon–Thu, done **Thu Dec 31** (#40, was Mon); whole buffer now used; Readwise Books matches the note at 38
 - #🗓️/2026/12/29 38/40 · Hour of the Star 65.1% · 🎧 How They Get You 70% · 4 days behind, zero slack · no reading or listening Mon (both unchanged; How They Get You stuck since Dec 24); Hour of the Star 65.1→83.5% today, done **Wed Dec 30** (#39, was Tue); How They Get You's 30 points now spread over 3 days instead of 4, ~39 min/day (over the 30-min lunch slot), 80/90/100% Tue–Thu, still done **Thu Dec 31** (#40); one more missed day misses 40 without doubling up; Readwise Books matches the note at 38
+- #🗓️/2026/12/30 39/40 · Hour of the Star ✅ (#39, Dec 29) · 🎧 How They Get You 70% · 4 days behind, zero slack · Tue read Hour of the Star 65.1→100% in one go (a day ahead of plan), archived, marked finished in Readwise Books; no listening again (How They Get You stuck at 70% since Dec 24), so its 30 points now split over 2 days: 85% today, 100% **Thu Dec 31** (#40), ~58 min a day; heroes → 39 books; Readwise Books matches the note at 39
 
 ## Resources
 
@@ -168,21 +169,20 @@ Read 40 Books in 2026
 
 38. #🗓️/2026/12/24 [[My Family and Other Animals]] by Gerald Durrell (family read-aloud) #📚/status/finished
 
+39. #🗓️/2026/12/29 [The Hour of the Star](https://openlibrary.org/search?q=The+Hour+of+the+Star+Lispector) by Clarice Lispector #📚/status/finished
+
 ## Currently Reading
 
 #🗓️/2026/11/30 Pruned to the six books in [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]]. Everything else that was open is under _Up Next → Paused for the sprint_.
 
-1. The Hour of the Star by Clarice Lispector #📚/status/currently-reading #media-type/ebook #priority/1 — sprint: done Wed Dec 30 (#39)
-	- A [[Great Short Books]] entry, 77pp (New Directions, Benjamin Moser translation). 🇧🇷 for the around-the-world challenge
-	- ✅ In Reader (Later). ~28k words by Reader's count, with the Tóibín introduction and translator's afterword. 65.1% on Dec 29
-2. How They Get You by Chris Kohler #📚/status/currently-reading #media-type/audio — 70% on Dec 29 (Readwise Books), ~1h56m left
-	- #40 since Elements moved to 2027: ~39 min a day, done Thu Dec 31 (#40)
+1. How They Get You by Chris Kohler #📚/status/currently-reading #media-type/audio — 70% on Dec 30 (Readwise Books), ~1h56m left
+	- #40 since Elements moved to 2027: ~58 min a day, 85% Wed, done Thu Dec 31 (#40)
 
 ## Up Next
 
 ### Sprint Queue (December)
 
-Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/29: Hour of the Star finishes Wed Dec 30 as #39, How They Get You Thu Dec 31 as #40).
+Start each one only after the book before it is finished. Dates from [[#Sprint to 40 (Nov 30 → Dec 31)|Sprint to 40]] (re-planned #🗓️/2026/12/30: Hour of the Star finished Tue Dec 29 as #39, How They Get You Thu Dec 31 as #40).
 
 Empty. #🗓️/2026/12/26 The Elements of Style moved to _2027_ (Jason).
 
