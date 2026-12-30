@@ -2,8 +2,8 @@
 publish: true
 title: Rio de Janeiro
 created: 2016-08-19
-modified: 2026-12-28T02:13:15.817Z
-published: 2026-12-28T02:13:15.817Z
+modified: 2026-12-30T02:12:56.172Z
+published: 2026-12-30T02:12:56.172Z
 aliases: []
 books:
   - Want to Be a Better Designer? Travel.
@@ -43,6 +43,8 @@ City on Guanabara Bay in south-eastern Brazil. A designer flies there one-way to
 - [[Centro Brasileiro de Pesquisas Físicas]]
 - [[Copacabana]]
 - [[Lapa (Rio de Janeiro)]]
+- [[Mangue (Rio de Janeiro)]]
+- [[Olaria (Rio de Janeiro)]]
 - [[Praça Mauá]]
 - [[Rua do Acre]]
 

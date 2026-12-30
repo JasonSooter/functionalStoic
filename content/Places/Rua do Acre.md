@@ -2,8 +2,8 @@
 publish: true
 title: Rua do Acre
 created: 2026-12-26
-modified: 2026-12-28T02:13:27.417Z
-published: 2026-12-28T02:13:27.417Z
+modified: 2026-12-30T02:13:24.965Z
+published: 2026-12-30T02:13:24.965Z
 aliases:
   - Acre Street
   - Rua Acre
@@ -44,4 +44,3 @@ Source: [Original](https://openlibrary.org/works/OL1002120W) · [Readwise highli
 - **Role:** setting
 - **In the book:** After her aunt dies, the northeastern girl lives in a room of an old colonial house on Acre Street with four salesgirls from the Lojas Americanas. The narrator dwells on the street's sweat-stinking summers, its fat rats, the cargo-ship whistles and the roosters that remind her of the backlands; "Acre Street for living, Lavradio Street for working, the docks to hang out on Sundays." At night cars rarely pass, and she likes it best when they honk; on one Sunday by the port she sees a rainbow.
 - **Why it matters:** The street gives the novel its texture of urban poverty: the girl is a dispensable cog in the port's import-export warehouses, and its few consolations (a rooster, a ship's whistle) are all she has. Set elsewhere, her loneliness would lose its gritty, specific frame.
-- **Read so far:** about 65% (still reading).

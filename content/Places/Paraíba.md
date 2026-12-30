@@ -2,8 +2,8 @@
 publish: true
 title: Paraíba
 created: 2026-12-26
-modified: 2026-12-28T02:14:40.800Z
-published: 2026-12-28T02:14:40.800Z
+modified: 2026-12-30T02:13:15.044Z
+published: 2026-12-30T02:13:15.044Z
 aliases: []
 books:
   - The Hour of the Star
@@ -45,4 +45,3 @@ Source: [Original](https://openlibrary.org/works/OL1002120W) · [Readwise highli
 - **Role:** backdrop
 - **In the book:** The narrator traces Olímpico's hardness to the Paraíba backlands; he arrived in Rio with only a tin of perfumed Vaseline and a comb bought at a Paraíba market. He insists that "in the backlands of Paraíba a promise is also a great question of honor" and boasts that he will be a congressman for the state.
 - **Why it matters:** Like Macabéa's [[Alagoas]], his northeastern origin defines him, but where her backlands left her frail and passive, his made him ambitious and brutal. The pairing of the two migrants is central to their doomed romance.
-- **Read so far:** about 65% (still reading).

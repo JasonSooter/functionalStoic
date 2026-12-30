@@ -2,8 +2,8 @@
 publish: true
 title: Praça Mauá
 created: 2026-12-26
-modified: 2026-12-28T02:14:40.776Z
-published: 2026-12-28T02:14:40.776Z
+modified: 2026-12-30T02:13:10.340Z
+published: 2026-12-30T02:13:10.340Z
 aliases:
   - Mauá Square
 books:
@@ -42,4 +42,3 @@ Source: [Original](https://openlibrary.org/works/OL1002120W) · [Readwise highli
 - **Role:** journey waypoint
 - **In the book:** Leaving her gloomy office at dusk, the northeastern girl gets lost in the crowd and waits for her bus in Mauá Square, exposed to the cold wind. The cargo ships at the quay make her long, only sometimes, "for who knows what".
 - **Why it matters:** A small scene, but one of the few moments where the city offers her something beyond drudgery: the ships hint at a wider world she cannot name. It belongs to the same port geography as her room on [[Rua do Acre]] and her Sunday walks by the docks.
-- **Read so far:** about 65% (still reading).
