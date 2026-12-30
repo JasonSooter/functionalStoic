@@ -1,17 +1,12 @@
 ---
 publish: true
+title: Middlebury College
+created: 2016-07-28
+modified: 2026-12-30T05:13:23.498Z
+published: 2026-12-30T05:13:23.498Z
 aliases:
   - Middlebury College
   - Middlebury Language Schools
-title: Middlebury College
-created: 2016-07-28
-modified: 2026-11-29T02:12:42.000Z
-published: 2026-11-29T02:12:42.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Middlebury College.svg
 books:
   - "[[The Soul of an Octopus]]"
   - Schools Are Failing To Develop Students With Moral Identities
@@ -27,6 +22,10 @@ image: Attachments/Places/Middlebury College.svg
 location:
   - 44.0089
   - -73.1772
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 within: "[[Vermont]]"
 ---
 
@@ -42,10 +41,9 @@ Liberal arts college in Middlebury, Vermont, home of the Middlebury Language Sch
 | Schools Are Failing To Develop Students With Moral Identities | Paul Barnwell | setting | The author recalls a freshman seminar at Middlebury where reading Kozol and wrestling with personal responsibility and injustice shaped… |
 | [[Fluent Forever]] | Gabriel Wyner | turning point | The immersion pledges where Wyner became fluent in German and French, and his model no-English immersion program |
 
-📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.0089\&mlon=-73.1772#map=10/44.0089/-73.1772) · [Google Maps](https://www.google.com/maps/search/?api=1\&query=44.0089,-73.1772)
+📍 [OpenStreetMap](https://www.openstreetmap.org/?mlat=44.0089&mlon=-73.1772#map=10/44.0089/-73.1772) · [Google Maps](https://www.google.com/maps/search/?api=1&query=44.0089,-73.1772)
 
 ## The Soul of an Octopus — Sy Montgomery (2015)
-
 Source: [[The Soul of an Octopus]] · [Original](https://openlibrary.org/books/OL27182716M/The_Soul_of_an_Octopus) · [Readwise highlight](https://read.readwise.io/read/01m5fmt5hysbqppzkqkrzsvq1e)
 
 > Alexa was a pre-veterinary student at Middlebury College’s newly created octopus lab in Vermont.
@@ -55,7 +53,6 @@ Source: [[The Soul of an Octopus]] · [Original](https://openlibrary.org/books/O
 - **Why it matters:** A secondhand anecdote the narrator relays, but it dwells on the place and illustrates octopus intelligence in a research setting. Minor to the narrative route.
 
 ## Schools Are Failing To Develop Students With Moral Identities — Paul Barnwell (2016)
-
 Source: [Original](https://www.theatlantic.com/education/archive/2016/07/students-broken-moral-compasses/492866/) · [Readwise highlight](https://read.readwise.io/read/01m5jx8222dx8vf4q8r0vzmca4)
 
 > A couple years later, I signed up for a freshman seminar in college titled “Education and Social Inequality” at Middlebury College in Vermont.
@@ -73,4 +70,3 @@ Source: [[Fluent Forever]] · [[Bookshelf/Highlights & Notes/Books/Fluent Foreve
 - **Role:** turning point
 - **In the book:** In June 2004 Wyner was an engineer who sang. Without a word of German, he signed a seven-week German-only pledge at an immersion program for opera singers in Vermont, and five weeks in he decided to become an opera singer. He came back to Middlebury, took German again and reached fluency. Later he crammed French with picture flash cards. He held his first-ever French conversation at the Middlebury entrance interview, was moved up to the advanced class and was fluent by August. Ch. 7 holds Middlebury up as his favourite kind of immersion program. Forty to two hundred people at a secluded campus sign a no-English contract and speak only the target language for seven to eight weeks. The resources list calls these "the most intensive immersive language courses". The epilogue adds that CIA recruiters turn up every time he attends.
 - **Why it matters:** The book's origin story happens here. The Language Schools' beginner classes, taught entirely in the target language, gave him his second key, "don't translate", and the French summer proved his method. Middlebury is also his model of what immersion should be. Set anywhere else, the method would lose its proving ground, though the argument would stand.
-- **Read so far:** about 65% (still reading).
