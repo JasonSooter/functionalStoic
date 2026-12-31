@@ -2,8 +2,8 @@
 publish: true
 title: Books Read in 2027
 created: 2026-12-18T08:48:35.000Z
-modified: 2026-12-31T04:46:50.205Z
-published: 2026-12-31T04:46:50.205Z
+modified: 2026-12-31T04:55:02.025Z
+published: 2026-12-31T04:55:02.025Z
 aliases:
   - 40 Books in 2027
 image: Attachments/Site Headers/Book Counts/Books Read in 2027 Hero 00.jpg
@@ -142,3 +142,24 @@ See _Listening track_ above.
 _German: How to Speak and Write It_ by Joseph Rosenberg, [Reader](https://read.readwise.io/read/01kn5v91p8467dr594v7z2wr6t). 9.2% on #🗓️/2026/12/18, ~273k words left. 15 min every day; needs ~50 wpm to finish by Dec 31. Run by its own scheduled task, which owns this section.
 
 ### German log
+
+- #🗓️/2026/12/31 10.7% · plan: 15 min/day at ~50 wpm → projected finish Fri Dec 24, 2027
+
+### Next 14 days
+
+| Day | Target | Superlist |
+|---|---|---|
+| Fri Jan 1 | 10.7→**10.9%** | [task](https://app.superlist.com/tasks/3f20b24c-2c54-426e-95f0-bd393b10c821) |
+| Sat Jan 2 | 10.9→**11.2%** | [task](https://app.superlist.com/tasks/8065e8ef-48ad-4ff2-9b8d-ce0b23dc9181) |
+| Sun Jan 3 | 11.2→**11.4%** | [task](https://app.superlist.com/tasks/62229e74-bee0-4acd-8611-7983b01e1ccb) |
+| Mon Jan 4 | 11.4→**11.7%** | [task](https://app.superlist.com/tasks/5eab8766-2979-464a-9f81-9b82a43f1717) |
+| Tue Jan 5 | 11.7→**11.9%** | [task](https://app.superlist.com/tasks/65e7058c-a810-4591-97a6-5b540f35c1bb) |
+| Wed Jan 6 | 11.9→**12.2%** | [task](https://app.superlist.com/tasks/6cd9a11d-6531-4064-af94-1c06cb4233e4) |
+| Thu Jan 7 | 12.2→**12.4%** | [task](https://app.superlist.com/tasks/4872f6fd-93dd-45f3-aa9c-10c1ef9b1a1f) |
+| Fri Jan 8 | 12.4→**12.7%** | [task](https://app.superlist.com/tasks/2a629a29-ffe3-4e25-b600-3c807958d7d5) |
+| Sat Jan 9 | 12.7→**12.9%** | [task](https://app.superlist.com/tasks/53826a0a-7249-4906-91cd-084ece7f7522) |
+| Sun Jan 10 | 12.9→**13.2%** | [task](https://app.superlist.com/tasks/80e5132f-4c0c-457c-9704-103efc2ee2fd) |
+| Mon Jan 11 | 13.2→**13.4%** | [task](https://app.superlist.com/tasks/d818f677-9f53-4881-9569-20d51df8745f) |
+| Tue Jan 12 | 13.4→**13.7%** | [task](https://app.superlist.com/tasks/f14be463-fd96-494f-8757-695932618650) |
+| Wed Jan 13 | 13.7→**13.9%** | [task](https://app.superlist.com/tasks/5f0c8876-bb4a-49f5-bc0c-0be9e74cade7) |
+| Thu Jan 14 | 13.9→**14.2%** | [task](https://app.superlist.com/tasks/c35b5e03-f78d-4bad-9a1d-7de6d87dda1b) |
