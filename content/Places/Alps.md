@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - The Alps
 title: Alps
 created: 2026-12-17
-modified: 2026-12-18T02:16:16.000Z
-published: 2026-12-18T02:16:16.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
-socialImage: Attachments/Places/Alps.svg
+modified: 2026-12-31T02:14:27.097Z
+published: 2026-12-31T02:14:27.097Z
+aliases:
+  - The Alps
 books:
   - Oh but mountains!
 categories:
@@ -23,6 +18,10 @@ icon: newspaper
 location:
   - 46.58
   - 8.62
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 image: Attachments/Places/Alps.svg
 ---
 
@@ -31,13 +30,14 @@ image: Attachments/Places/Alps.svg
 Mountain range across central Europe. In Letters of Note's mountain issue, Gustave Flaubert complains to Turgenev from an Alpine hotel that the Alps are "too big to be of any use to us".
 
 ## At a glance
-
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Oh but mountains! | Shaun Usher (Letters of Note) | subject | Sent to the mountains for his nerves, Flaubert writes that he is "bored on a gigantic scale". |
 
-## Oh but mountains! — Shaun Usher (2026)
+## Sub-places
+- [[Mont Blanc]]
 
+## Oh but mountains! — Shaun Usher (2026)
 Source: [Original](https://news.lettersofnote.com/p/oh-but-mountains)
 
 > The Alps, moreover, are out of proportion to us as individuals. They are too big to be of any use to us.
