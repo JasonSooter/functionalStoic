@@ -1,12 +1,11 @@
 ---
 publish: true
-aliases:
-  - 40 Books in 2027
 title: Books Read in 2027
 created: 2026-12-18T08:48:35.000Z
-modified: 2026-12-27T11:38:30.768Z
-published: 2026-12-27T11:38:30.768Z
-socialImage: Attachments/Site Headers/Book Counts/Books Read in 2027 Hero 00.jpg
+modified: 2026-12-31T04:46:50.205Z
+published: 2026-12-31T04:46:50.205Z
+aliases:
+  - 40 Books in 2027
 image: Attachments/Site Headers/Book Counts/Books Read in 2027 Hero 00.jpg
 ---
 
@@ -20,9 +19,9 @@ Read 40 Books in 2027
 
 ### Plan for 2027
 
-\#🗓️/2026/12/18 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). Run by the _📚 Read 40 in 2027_ scheduled task: every morning it closes yesterday's Superlist task and keeps the next 14 days of tasks filled (_Books_ list, label `reading`); every Monday it re-plans from Reader and rewrites this section.
+#🗓️/2026/12/18 Planned with #source/ai/claude ([chat](https://claude.ai/code/session_01RCTYJ91LQBor2yAWaATCoM)). Run by the _📚 Read 40 in 2027_ scheduled task: every morning it closes yesterday's Superlist task and keeps the next 14 days of tasks filled (_Books_ list, label `reading`); every Monday it re-plans from Reader and rewrites this section.
 
-**Status (#🗓️/2026/12/26):** 0/40 · starts Fri Jan 1 · **45 min weekday mornings (reading track), 70 min weekend mornings (War and Peace)** · projected **40** · Middlemarch done ~Mar 11 (hard deadline Mar 31) · War and Peace done ~Sep 5 · reading track done ~Dec 3, ~2 weeks of slack before Dec 15.
+**Status (#🗓️/2026/12/31):** 0/40 · starts Fri Jan 1 · **45 min weekday mornings (reading track), 70 min weekend mornings (War and Peace)** · projected **40** (38 planned finishes + German + a third read-aloud) · Middlemarch done ~Mar 10 (hard deadline Mar 31, on track) · War and Peace done ~Sep 5 (deadline Oct 31, on track) · reading track done ~Dec 7, ~8 days of slack before Dec 15 (on track).
 
 **Goal (Jason, #🗓️/2026/12/26):** 40 is the number, not a floor to beat. Slack goes to longer or harder books and to buffer, not to a higher count.
 
@@ -30,56 +29,53 @@ Read 40 Books in 2027
 
 **Pace:** ~114 wpm reading, ~150 wpm aloud. Weekdays 45 min = 5,130 words. Weekends 70 min = 7,980 words go to War and Peace until it's done, then to the reading track (max of 60 min or what's needed to finish by Dec 15, capped at 2h). Middlemarch is protected: if it is projected past Mar 31, weekend time moves from War and Peace to Middlemarch until it's back on track.
 
-**War and Peace lane** (weekend mornings, #🗓️/2026/12/26): Tolstoy, Louise & Aylmer Maude translation (Standard Ebooks), 572,949 words, 0%. [Reader](https://read.readwise.io/read/01hzm5p81qbtj0f2xzjkx1y963) (id 01hzm5p81qbtj0f2xzjkx1y963). Starts Sat Jan 2 at ~7,980 words per weekend day (~1–2 of its 361 short chapters a sitting) → done **~Sep 5**. Must finish by Oct 31; if it slips, weekends grow (up to 2h) before anything else moves.
+**War and Peace lane** (weekend mornings, #🗓️/2026/12/31): Tolstoy, Louise & Aylmer Maude translation (Standard Ebooks), 572,949 words, 0% (572,949 left). [Reader](https://read.readwise.io/read/01hzm5p81qbtj0f2xzjkx1y963) (id 01hzm5p81qbtj0f2xzjkx1y963). Starts Sat Jan 2 at ~7,980 words per weekend day (~1–2 of its 361 short chapters a sitting) → done **~Sep 5**. Must finish by Oct 31; if it slips, weekends grow (up to 2h) before anything else moves.
 
-**Reading track** (weekdays; weekends too once War and Peace is done; ~1.43M words: How to Know a Person and Elements, then Middlemarch, then the 10 started books and the next 13 _Great Short Books_ novels, alternating):
-
-1. [[How to Know a Person]]: 75%, ~22k left → ~Jan 7
-2. The Elements of Style (Strunk & White): 0%, 17.5k → ~Jan 12. Moved from the 2026 sprint (#🗓️/2026/12/26). [Reader](https://read.readwise.io/read/01m3c0q3jf7yxv3b8vp8w6a1jj) (id 01m3c0q3jf7yxv3b8vp8w6a1jj)
-3. ⭐ [[Middlemarch]]: 34%, ~213k left → ~Mar 11 (weekdays only). **Protected:** must finish by Mar 31 at the latest. [Reader](https://read.readwise.io/read/01jq2g7g432bvsx4e3058k9ggk)
-4. 📘 The Fifth Child (Doris Lessing): GSB entry 24.4→25.7%, then the novel (~37k, est.) → ~Mar 22. ⚠️ not in Reader or Calibre
-5. Outside Lies Magic (John R. Stilgoe): 0%, 38k → ~Apr 1
-6. 📘 The Ghost Writer (Philip Roth): GSB 25.7→27.1%, ~50k (est.) → ~Apr 15. ⚠️ not in Reader
-7. 📘 The Great Gatsby: GSB 27.1→28.6%, ~50k (est.) → ~Apr 29. In Calibre, not yet in Reader
-8. Untangled (Lisa Damour): ~95k (est.) → ~May 25. ⚠️ not in Reader
-9. 📘 The House on Mango Street (Sandra Cisneros): GSB 29.9→31.2%, ~31k (est.) → ~Jun 3
-10. 📘 If Beale Street Could Talk (James Baldwin): GSB 31.2→32.7%, ~55k (est.) → ~Jun 18
-11. [[Wanderlust - A History of Walking]]: 41%, ~83k left → ~Jul 12
-12. 📘 If This Is a Man (Primo Levi): GSB 32.7→34.2%, ~46k (est.) → ~Jul 23
-13. 📘 July's People (Nadine Gordimer): GSB 34.2→35.4%, ~45k (est.) → ~Aug 5
-14. [[Feminist City]]: 11%, ~57k left → ~Aug 20
-15. 📘 The Lathe of Heaven (Ursula K. Le Guin): GSB 35.4→36.8%, ~52k (est.) → ~Sep 5
-16. 📘 Lord of the Flies: GSB 36.8→38.1%, ~57k (est.) → ~Sep 16 (weekends rejoin the reading track from here)
+**Reading track** (weekdays; weekends too once War and Peace is done; ~1.43M words: How to Know a Person and Elements, then Middlemarch, then the 10 started books and the next 13 _Great Short Books_ novels, alternating; Reader actuals #🗓️/2026/12/31):
+1. [[How to Know a Person]]: 75.8%, ~20.9k left → ~Jan 7. [Reader](https://read.readwise.io/read/01hx8j324bmxwgwybhxwjw8kt5) (id 01hx8j324bmxwgwybhxwjw8kt5)
+2. The Elements of Style (Strunk & White): 10.4%, ~15.7k left → ~Jan 12. Moved from the 2026 sprint (#🗓️/2026/12/26). [Reader](https://read.readwise.io/read/01m3c0q3jf7yxv3b8vp8w6a1jj) (id 01m3c0q3jf7yxv3b8vp8w6a1jj)
+3. ⭐ [[Middlemarch]]: 34.7%, ~210.9k left → ~Mar 10 (weekdays only, starts Jan 12). **Protected:** must finish by Mar 31 at the latest. [Reader](https://read.readwise.io/read/01jq2g7g432bvsx4e3058k9ggk)
+4. 📘 The Fifth Child (Doris Lessing): GSB entry 24.4→25.7% (guide already at 25.4%), then the novel (~37k, est.) → ~Mar 19. ⚠️ not in Reader or Calibre
+5. Outside Lies Magic (John R. Stilgoe): 0%, 38,001 → ~Mar 30. [Reader](https://read.readwise.io/read/01kgct590kxxrzqbv8t28t5b75) (id 01kgct590kxxrzqbv8t28t5b75)
+6. 📘 The Ghost Writer (Philip Roth): GSB 25.7→27.1%, ~50k (est.) → ~Apr 13. ⚠️ not in Reader
+7. 📘 The Great Gatsby: GSB 27.1→28.6%, ~50k (est.) → ~Apr 28. In Calibre, not yet in Reader
+8. Untangled (Lisa Damour): ~95k (est.) → ~May 24. ⚠️ not in Reader
+9. 📘 The House on Mango Street (Sandra Cisneros): GSB 29.9→31.2%, ~31k (est.) → ~Jun 1
+10. 📘 If Beale Street Could Talk (James Baldwin): GSB 31.2→32.7%, ~55k (est.) → ~Jun 16
+11. [[Wanderlust - A History of Walking]]: 41%, ~83k left → ~Jul 9
+12. 📘 If This Is a Man (Primo Levi): GSB 32.7→34.2%, ~46k (est.) → ~Jul 22
+13. 📘 July's People (Nadine Gordimer): GSB 34.2→35.4%, ~45k (est.) → ~Aug 4
+14. [[Feminist City]]: 11%, ~57k left → ~Aug 19
+15. 📘 The Lathe of Heaven (Ursula K. Le Guin): GSB 35.4→36.8%, ~52k (est.) → ~Sep 3
+16. 📘 Lord of the Flies: GSB 36.8→38.1%, ~57k (est.) → ~Sep 15 (weekends rejoin the reading track from Sep 11)
 17. A Philosophy of Walking (Frédéric Gros): 5%, ~57k left → ~Sep 25
-18. 📘 The Lost Daughter (Elena Ferrante): GSB 38.1→39.3%, ~39k (est.) → ~Oct 2
-19. 📘 The Lover (Marguerite Duras): GSB 39.3→40.6%, ~33k (est.) → ~Oct 8
-20. The Way Around (Nicholas Triolo): 6%, ~46k left → ~Oct 16
-21. 📘 Lucy (Jamaica Kincaid): GSB 40.6→41.8%, ~46k (est.) → ~Oct 24
-22. 📘 Maus I (Art Spiegelman): GSB 41.8→43.0%, graphic novel, ~25k (est.) → ~Oct 28
-23. Revolutions (Hannah Ross): 17%, ~89k left → ~Nov 12
-24. Of Thorn & Briar (Paul Lamb): 3%, ~73k left → ~Nov 24
-25. Everything Is Tuberculosis (John Green): 2%, ~52k left → ~Dec 3
-    (est.) = Davis's page count × 280 words. Replaced with Reader's word count once the book is in Reader. Dates assume no missed days. The Monday re-plan moves them.
+18. 📘 The Lost Daughter (Elena Ferrante): GSB 38.1→39.3%, ~39k (est.) → ~Oct 3
+19. 📘 The Lover (Marguerite Duras): GSB 39.3→40.6%, ~33k (est.) → ~Oct 9
+20. The Way Around (Nicholas Triolo): 6%, ~46k left → ~Oct 17
+21. 📘 Lucy (Jamaica Kincaid): GSB 40.6→41.8%, ~46k (est.) → ~Oct 25
+22. 📘 Maus I (Art Spiegelman): GSB 41.8→43.0%, graphic novel, ~25k (est.) → ~Oct 30
+23. Revolutions (Hannah Ross): 17%, ~89k left → ~Nov 15
+24. Of Thorn & Briar (Paul Lamb): 3%, ~73k left → ~Nov 28
+25. Everything Is Tuberculosis (John Green): 2%, ~52k left → ~Dec 7
+(est.) = Davis's page count × 280 words. Replaced with Reader's word count once the book is in Reader. Dates assume no missed days. The Monday re-plan moves them.
 
 **Listening track** (weekday lunch, ~30 min ≈ 2.5 h/week, ~116 h planned; durations are estimates until checked):
-
-1. How They Get You (Chris Kohler): only if it isn't finished in 2026. Planned as 2026's #40 (Sun Dec 27, 2026)
-2. In Patagonia (Bruce Chatwin): 8h27, barely started
-3. Entangled Life (Merlin Sheldrake): ~10h, started
-4. Hot and Bothered: ~8h, started
-5. Braiding Sweetgrass (Robin Wall Kimmerer): ~16h40, started
-6. You're Not Listening (Kate Murphy): ~8h
-7. The Code of the Woosters (P. G. Wodehouse): ~7h. Source to check
-8. The Joy Luck Club (Amy Tan): ~11h
-9. Eager (Ben Goldfarb): ~12h. Source to check
-10. The Correspondent (Virginia Evans): ~9h. Source to check
-11. Nexus (Yuval Noah Harari): ~18h
+1. How They Get You (Chris Kohler): only if it isn't finished in 2026. Planned as 2026's #40 (Thu Dec 31, 2026, 93% that morning); if it slips, it goes first here
+2. In Patagonia (Bruce Chatwin): 8h27, barely started → ~Jan 25
+3. Entangled Life (Merlin Sheldrake): ~10h, started → ~Feb 22
+4. Hot and Bothered: ~8h, started → ~Mar 16
+5. Braiding Sweetgrass (Robin Wall Kimmerer): ~16h40, started → ~May 3
+6. You're Not Listening (Kate Murphy): ~8h → ~May 25
+7. The Code of the Woosters (P. G. Wodehouse): ~7h. Source to check → ~Jun 14
+8. The Joy Luck Club (Amy Tan): ~11h → ~Jul 14
+9. Eager (Ben Goldfarb): ~12h. Source to check → ~Aug 17
+10. The Correspondent (Virginia Evans): ~9h. Source to check → ~Sep 10
+11. Nexus (Yuval Noah Harari): ~18h → ~Nov 1
 
 **Family read-aloud** (evenings, ~14 min):
-
-1. The Fallacy Detective (Nathaniel & Hans Bluedorn): starts Sat Dec 26, 2026, ~1 lesson a night → ~early Feb. ⚠️ not in Reader, so it's tracked by lesson
-2. Momo (Michael Ende): ~65k words (est.) → ~mid-Mar. A German classic about the "grey men" who steal people's time; ages 10+. Could later be re-read in German
-3. Next: open, and it's the one that lands 40. The Monday re-plan asks me ~2 weeks before it's needed. Room for more, but more read-alouds don't need to count toward a bigger number
+1. The Fallacy Detective (Nathaniel & Hans Bluedorn): started Sat Dec 26, 2026, ~1 lesson a night. **38 lessons** (4th/workbook edition, _Thirty-Eight Lessons on How to Recognize Bad Reasoning_, plus The Fallacy Detective Game at the end); lessons 1–6 assumed done Dec 26–31 → L7 Jan 1, L38 **~Feb 1**. ⚠️ not in Reader, so it's tracked by lesson
+2. Momo (Michael Ende): ~65k words (est.) → ~Feb 2 → **~Mar 4**. A German classic about the "grey men" who steal people's time; ages 10+. Could later be re-read in German
+3. Next: open, and it's the one that lands 40. Needed from ~Mar 5; the Monday re-plan asks me ~2 weeks before (mid-Feb). Room for more, but more read-alouds don't need to count toward a bigger number
 
 **German track:** _German: How to Speak and Write It_, 9.2% (~273k words left), 15 min every day. Run by its own scheduled task (_🇩🇪 German: How to Speak and Write It — daily 15 min_) in the 🇩🇪 Learn German Superlist list. It still counts here when finished.
 
@@ -95,27 +91,43 @@ Filled by the scheduled task from Dec 31, 2026. One row per open day task.
 
 | Day | Plan | Count | Superlist |
 |---|---|---|---|
+| Fri Jan 1 | How to Know a Person 75.8→**81.7%**; 🎧 In Patagonia →**6%**; Fallacy Detective L7 | 0 | [task](https://app.superlist.com/tasks/4e58839d-2e2a-4831-a372-82d98e46fb90) |
+| Sat Jan 2 | War and Peace 0.0→**1.4%**; Fallacy Detective L8 | 0 | [task](https://app.superlist.com/tasks/1d0b381d-6639-43b7-afeb-13995744b21a) |
+| Sun Jan 3 | War and Peace 1.4→**2.8%**; Fallacy Detective L9 | 0 | [task](https://app.superlist.com/tasks/6430d508-97c8-4587-ac76-f04c21d76b16) |
+| Mon Jan 4 | How to Know a Person 81.7→**87.6%**; 🎧 In Patagonia →**12%**; Fallacy Detective L10 | 0 | [task](https://app.superlist.com/tasks/a7b81726-9cb3-4b5e-8dd7-7cb9c048c1ea) |
+| Tue Jan 5 | How to Know a Person 87.6→**93.6%**; 🎧 In Patagonia →**18%**; Fallacy Detective L11 | 0 | [task](https://app.superlist.com/tasks/3479c78e-2d8a-497e-8ae3-76c4fb834d20) |
+| Wed Jan 6 | How to Know a Person 93.6→**99.5%**; 🎧 In Patagonia →**24%**; Fallacy Detective L12 | 0 | [task](https://app.superlist.com/tasks/93f72611-24db-4d10-8d93-50defdf95659) |
+| Thu Jan 7 | How to Know a Person 99.5→**100.0%** ✅, Elements of Style 10.4→**37.3%**; 🎧 In Patagonia →**30%**; Fallacy Detective L13 | 1 | [task](https://app.superlist.com/tasks/54c4c087-6590-4596-bd03-dfa9bc2378ee) |
+| Fri Jan 8 | Elements of Style 37.3→**66.6%**; 🎧 In Patagonia →**36%**; Fallacy Detective L14 | 1 | [task](https://app.superlist.com/tasks/b5cb1c79-5b8b-4226-920c-a9e7befe718f) |
+| Sat Jan 9 | War and Peace 2.8→**4.2%**; Fallacy Detective L15 | 1 | [task](https://app.superlist.com/tasks/fb2ab042-3136-4be7-8f66-f7b25c399e32) |
+| Sun Jan 10 | War and Peace 4.2→**5.6%**; Fallacy Detective L16 | 1 | [task](https://app.superlist.com/tasks/eb404e78-ac07-4ef3-ae4a-5424a3870e4a) |
+| Mon Jan 11 | Elements of Style 66.6→**95.9%**; 🎧 In Patagonia →**41%**; Fallacy Detective L17 | 1 | [task](https://app.superlist.com/tasks/33e3e063-27c9-4cce-8407-2e2fe7d6a9b5) |
+| Tue Jan 12 | Elements of Style 95.9→**100.0%** ✅, Middlemarch 34.7→**36.1%**; 🎧 In Patagonia →**47%**; Fallacy Detective L18 | 2 | [task](https://app.superlist.com/tasks/64d4d703-de29-49f6-8ce1-03f335ae207a) |
+| Wed Jan 13 | Middlemarch 36.1→**37.6%**; 🎧 In Patagonia →**53%**; Fallacy Detective L19 | 2 | [task](https://app.superlist.com/tasks/09c23323-25eb-4672-a110-af59e6aa224a) |
+| Thu Jan 14 | Middlemarch 37.6→**39.2%**; 🎧 In Patagonia →**59%**; Fallacy Detective L20 | 2 | [task](https://app.superlist.com/tasks/d6200cfa-760a-4f00-bb00-a540caa5f1d8) |
 
 #### Week log
 
-- \#🗓️/2026/12/18 Plan set: 31 reading (Middlemarch first and protected, 10 started + GSB The Fifth Child → Ivan Denisovich), 10–11 audio, Fallacy Detective + Momo read-aloud, German book on its own 15-min track → ~44 books
-- \#🗓️/2026/12/26 (Jason) The Elements of Style moved in from the 2026 sprint as reading #2, after How to Know a Person (~Jan 7); Middlemarch ~Feb 11 → ~Feb 14, still well inside Mar 31; later dates +~3 days; projected ~45
-- \#🗓️/2026/12/26 (Jason) 40 is the target, not ~45: slack goes to a harder book instead. **War and Peace** (Maude, 573k, already in Reader) gets its own weekend lane at 70 min, Jan 2 → ~Sep 5; weekdays carry the reading track. The last 7 GSB novels (Middle Passage → Ivan Denisovich, ~370k) move to 2028. Middlemarch on weekdays only → ~Mar 11, inside Mar 31. Reading track done ~Dec 3; projected 40 with a third read-aloud
+- #🗓️/2026/12/18 Plan set: 31 reading (Middlemarch first and protected, 10 started + GSB The Fifth Child → Ivan Denisovich), 10–11 audio, Fallacy Detective + Momo read-aloud, German book on its own 15-min track → ~44 books
+- #🗓️/2026/12/26 (Jason) The Elements of Style moved in from the 2026 sprint as reading #2, after How to Know a Person (~Jan 7); Middlemarch ~Feb 11 → ~Feb 14, still well inside Mar 31; later dates +~3 days; projected ~45
+- #🗓️/2026/12/26 (Jason) 40 is the target, not ~45: slack goes to a harder book instead. **War and Peace** (Maude, 573k, already in Reader) gets its own weekend lane at 70 min, Jan 2 → ~Sep 5; weekdays carry the reading track. The last 7 GSB novels (Middle Passage → Ivan Denisovich, ~370k) move to 2028. Middlemarch on weekdays only → ~Mar 11, inside Mar 31. Reading track done ~Dec 3; projected 40 with a third read-aloud
+- #🗓️/2026/12/31 0/40 · How to Know a Person 75.8% · Elements 10.4% · Middlemarch 34.7% · War and Peace 0% · on track · setup: 14 day tasks Jan 1–14 in Superlist; Elements already read 0→10.4% in Dec, How to Know a Person read 75→75.8%; Fallacy Detective has 38 lessons → done ~Feb 1, Momo ~Mar 4; Middlemarch ~Mar 11 → ~Mar 10; reading track ~Dec 3 → ~Dec 7 with re-measured word counts (Wanderlust, Feminist City and the other started books are counted from their remaining words); projected 40
 
 ## Finished Books
 
 ## Currently Reading
 
-1. [[How to Know a Person]] #📚/status/currently-reading #media-type/ebook — 2027: done ~Jan 4
+1. [[How to Know a Person]] #📚/status/currently-reading #media-type/ebook — 75.8% on Dec 31, done ~Jan 7
 2. [[Great Short Books]] #📚/status/currently-reading #media-type/ebook — read entry by entry with each novel; finishes in 2028
 3. German: How to Speak and Write It #📚/status/currently-reading #media-type/ebook — 15-min daily track
-4. The Fallacy Detective #📚/status/currently-reading #media-type/family — from Dec 26, 2026
+4. The Fallacy Detective #📚/status/currently-reading #media-type/family — from Dec 26, 2026; 38 lessons, L7 on Jan 1 → done ~Feb 1
+5. [[War and Peace]] #📚/status/currently-reading #media-type/ebook — weekend lane from Sat Jan 2, 70 min a weekend morning → ~Sep 5
 
 ## Up Next
 
 ### Reading queue
 
-Order and dates live in _Plan for 2027_ above. Weekdays next: The Elements of Style #📚/status/to-read #media-type/ebook #priority/1 (~Jan 8 → ~Jan 12), then ⭐ [[Middlemarch]] #📚/status/to-read #priority/1 (Jan 12 → ~Mar 11, deadline Mar 31). Weekends: [[War and Peace]] #📚/status/to-read #media-type/ebook #priority/1 from Sat Jan 2 (→ ~Sep 5).
+Order and dates live in _Plan for 2027_ above. Weekdays next: The Elements of Style #📚/status/to-read #media-type/ebook #priority/1 (~Jan 7 → ~Jan 12), then ⭐ [[Middlemarch]] #📚/status/to-read #priority/1 (Jan 12 → ~Mar 10, deadline Mar 31). Weekends: War and Peace is now under _Currently Reading_ (from Sat Jan 2, → ~Sep 5).
 
 ### Listening queue
 
