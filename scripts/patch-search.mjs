@@ -1,11 +1,15 @@
 #!/usr/bin/env node
-// Make the installed search plugin load its index on demand.
+// Make the installed search plugin fast.
 //
 // As published, quartz-community/search waits for the whole content index on
 // every page and builds a full-text index of every note in the reader's
 // browser, whether or not they search: seconds of work on a phone. This edits
-// the plugin's built files so that happens when search is opened, reading the
-// note text from static/searchIndex.json (scripts/optimize-build.mjs).
+// the plugin's built files so that:
+//   - nothing happens until search is opened (or its button pointed at)
+//   - titles and tags, which the page already has, can be searched at once
+//   - the note text (static/searchIndex.json, from scripts/optimize-build.mjs)
+//     joins in when it arrives, without building an index: FlexSearch is
+//     replaced by scripts/search-engine.mjs
 //
 // The edits match code shapes, not minified names. If one no longer matches
 // exactly once (a new plugin version), the build fails: update the patterns,
@@ -16,8 +20,12 @@
 
 import fs from "node:fs"
 import path from "node:path"
+import { createSearchEngine } from "./search-engine.mjs"
 
-// The code sits inside a template literal: no backticks, backslashes or "${".
+// The plugin keeps its browser script in a template literal, so code put there
+// needs these escaped.
+const escape = (code) => code.replace(/[\\`]|\$\{/g, "\\$&")
+
 export function patchSearch(source) {
   const replaceOnce = (what, pattern, replacement) => {
     const count = [...source.matchAll(new RegExp(pattern, "g"))].length
@@ -25,28 +33,35 @@ export function patchSearch(source) {
     source = source.replace(pattern, replacement)
   }
 
-  // Add the note text to the shared index, which the build leaves it out of.
-  // Without the file (`--serve`, which doesn't split the index) the text is
-  // still in the shared index; if the download fails, titles and tags work.
+  let engine
   replaceOnce(
-    "fetch content index",
-    /async function (\w+)\(\)\{return await fetchData\}/,
-    (_, name) =>
-      `async function ${name}(){let d=await fetchData;try{let r=await fetch(new URL("searchIndex.json",window.quartzStaticUrl));` +
-      `if(r.ok){let t=await r.json();for(let k in t)if(d[k])d[k].content=t[k]}}` +
-      `catch(e){console.warn("[Search] Could not load the note text",e)}return d}`,
+    "FlexSearch index",
+    /(\w+)=new \w+\.Document\(\{encode:\w+,document:\{[^{}]*index:\[(?:\{[^{}]*\},?)+\]\}\}\)/,
+    (_, name) => {
+      engine = name
+      return `${name}=(${escape(createSearchEngine.toString())})()`
+    },
   )
 
-  // Build the index once, however many callers are waiting for it.
+  // Set up titles and tags once, however many callers are waiting, then fetch
+  // the note text and repeat the current search with it. Without the file
+  // (`--serve`, which doesn't split the index) the text is already there; if
+  // the download fails, titles and tags still work.
   let init
   replaceOnce(
     "init index",
-    /async function (\w+)\(\)\{(\w+)\|\|\((\w+=await \w+\(\),await \w+\(\),\2=!0)\)\}/,
-    (_, name, _flag, body) => {
+    /async function (\w+)\(\)\{(\w+)\|\|\((\w+)(=await \w+\(\),await \w+\(\),\2=!0)\)\}/,
+    (_, name, _flag, notes, rest) => {
       init = name
       return (
-        `var searchReady;function ${name}(){if(!searchReady){let h=document.documentElement;h.dataset.searchLoading="";` +
-        `searchReady=(async()=>{${body}})().finally(()=>{delete h.dataset.searchLoading})}return searchReady}`
+        `var searchReady;function ${name}(){return searchReady||(searchReady=(async()=>{${notes}${rest};searchText()})())}` +
+        `async function searchText(){let h=document.documentElement;h.dataset.searchLoading="";` +
+        `try{let r=await fetch(new URL("searchIndex.json",window.quartzStaticUrl));` +
+        `if(r.ok){let t=await r.json();for(let k in t)if(${notes}[k])${notes}[k].content=t[k];${engine}.setText(t)}}` +
+        `catch(e){console.warn("[Search] Could not load the note text",e)}delete h.dataset.searchLoading;` +
+        `let b=document.querySelector(".search-container.active .search-bar");` +
+        `if(b&&b.value)b.dispatchEvent(new Event("input",{bubbles:true}))}` +
+        `document.addEventListener("pointerover",e=>{e.target.closest&&e.target.closest(".search-button")&&${name}()},{passive:true});`
       )
     },
   )
@@ -61,7 +76,7 @@ export function patchSearch(source) {
     },
   )
 
-  // Opening search starts the load; typing waits for it, then reads the box.
+  // Opening search starts the set-up; typing waits for titles, then reads the box.
   replaceOnce(
     "show search",
     /(\w+=(\w+)=>\{)(\w+=\2,(\w+)&&\(\4\.style\.zIndex="9999"\))/,
@@ -83,4 +98,4 @@ for (const file of ["dist/index.js", "dist/components/index.js"]) {
   if (!fs.existsSync(original)) fs.copyFileSync(target, original)
   fs.writeFileSync(target, patchSearch(fs.readFileSync(original, "utf8")))
 }
-console.log("patch-search: search loads its index on demand")
+console.log("patch-search: search runs on demand, without an index")

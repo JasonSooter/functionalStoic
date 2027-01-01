@@ -237,6 +237,11 @@ li.section-li > .section > ul.tags {
   display: none;
 }
 
+// Keeps the proportions of images with a width and height (optimize-build.mjs).
+article img[data-sized] {
+  height: auto;
+}
+
 // Photo-led notes (opt in with `cssclasses: [photo-led]`): center each image and
 // the italic caption written on the line directly beneath it. With no blank line
 // between them, Markdown puts both in one paragraph — `<p><img><em>caption</em></p>`
@@ -260,6 +265,12 @@ article.photo-led p:has(> img, > .image-embed) {
     max-width: 100%;
     max-height: 75vh;
     height: auto;
+
+    // optimize-build.mjs gives images their width and height so the page doesn't
+    // jump; here a height limit applies, so the width has to follow.
+    &[data-sized] {
+      width: auto;
+    }
   }
 
   // base.scss lifts `p > img + em` by 1rem to tuck it under an image's bottom
@@ -340,10 +351,10 @@ body[data-slug="tags/index"] .center > .popover-hint > :not(article) {
   display: none;
 }
 
-// Search loads its index when it is first opened (scripts/patch-search.mjs), which
-// can take a few seconds on a phone.
+// Search finds titles at once; the text of the notes is still on its way
+// (scripts/patch-search.mjs).
 html[data-search-loading] .search > .search-container.active > .search-space::after {
-  content: "Loading search…";
+  content: "Searching inside notes…";
   display: block;
   text-align: center;
   color: var(--dark);

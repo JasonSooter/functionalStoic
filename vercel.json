@@ -163,7 +163,7 @@
       ]
     },
     {
-      "source": "/static/cards/:file(.+-[0-9a-f]{8}\\.webp)",
+      "source": "/static/:dir(cards|images)/:file(.+-[0-9a-f]{8}\\.webp)",
       "headers": [
         {
           "key": "Cache-Control",

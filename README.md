@@ -37,12 +37,12 @@ npm run build -- --serve
 
 Pages load only what they show. Most of it is configuration (`prefetch: hover`, local fonts, the explorer's `sortFn`) and plugins that load on demand; two build steps do the rest:
 
-- `scripts/patch-search.mjs` edits the installed search plugin so it loads and builds its index when search is opened, not on every page. It matches the plugin's built code and **fails the build** if a new plugin version no longer fits: update the patterns, or drop the script if the plugin does this itself by then.
-- `scripts/optimize-build.mjs` runs after Quartz. It moves the note text from `static/contentIndex.json` (loaded by every page) to `static/searchIndex.json` (loaded by search), and swaps the card images on `/`, `/blog` and `/notes` for 800px WebP copies in `static/cards/`, and joins the nine stylesheets into one.
+- `scripts/patch-search.mjs` edits the installed search plugin so nothing happens until search is opened. Titles and tags can then be searched at once, and the note text joins in when it has downloaded. The plugin's FlexSearch index, which took seconds to build on a phone, is replaced by `scripts/search-engine.mjs`, which scans the text for each query (tests: `node --test scripts/search-engine.test.mjs`). The patch matches the plugin's built code and **fails the build** if a new plugin version no longer fits: update the patterns, or drop the script if the plugin is fast by itself by then.
+- `scripts/optimize-build.mjs` runs after Quartz. It moves the note text from `static/contentIndex.json` (loaded by every page) to `static/searchIndex.json` (loaded by search), makes WebP copies of the card images (`static/cards/`) and of the images in notes (`static/images/`, two sizes), and joins the nine stylesheets into one. The originals stay published for link previews. Converted images are cached in `node_modules/.cache/note-images`.
 
 Every pull request runs Lighthouse on its own build (`.github/workflows/lighthouse.yml`), simulating a phone, and fails past the limits in `lighthouserc.json`. The reports are attached to the run. To run it locally after `npm run build`: `npx @lhci/cli@0.18.0 autorun`. Google Analytics only loads on the live host, so it isn't counted.
 
-`npm run build -- --serve` skips the second step, so a local preview has full-size card images and one large content index; search still works.
+`npm run build -- --serve` skips the second step, so a local preview has full-size images and one large content index; search still works.
 
 ## Crawlers
 

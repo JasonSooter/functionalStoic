@@ -28,6 +28,9 @@ jobs:
         with:
           node-version-file: .node-version
 
+      - name: Test the search engine
+        run: node --test scripts/search-engine.test.mjs
+
       # The same folder Vercel keeps between builds: the Quartz engine, its
       # plugins and the rendered preview images.
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
