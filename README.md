@@ -8,11 +8,12 @@ The content and configuration of [jasonsooter.com](https://www.jasonsooter.com),
 | `quartz.config.yaml` | Site configuration |
 | `quartz.lock.json` | Plugin pins (read from beside the config) |
 | `plugins/` | Local plugins, referenced as `./plugins/<name>` |
-| `quartz/static/`, `quartz/styles/custom.scss` | Overrides copied over Quartz's own files before each build |
+| `quartz/static/`, `quartz/styles/*.scss` | Overrides copied over Quartz's own files before each build, including the site's fonts (`static/fonts/`, declared in `styles/fonts.scss`) |
 | `bibliography.bib` | Bibliography for the citations plugin |
 | `.quartz-version` | The Quartz release to build with; Renovate opens a PR for each new release |
 | `scripts/vercel-install.sh`, `scripts/vercel-build.sh` | Fetch the engine, apply the overrides, build to `public/` |
 | `scripts/render-place-previews.mjs`, `fonts/` | Render the link-preview PNG for each SVG page image (the place heroes) that has none, cached by SVG hash; see `fonts/README.md` |
+| `scripts/patch-search.mjs`, `scripts/optimize-build.mjs` | Keep pages light; see [Performance](#performance) |
 | `root/` | Files served from the site root that Quartz doesn't generate (`robots.txt`), copied into `public/` after the build |
 | `firewall/config.json`, `scripts/apply-firewall.sh` | The Vercel Firewall configuration (crawler blocking); see below |
 
@@ -31,6 +32,17 @@ To serve while editing, pass Quartz's flags through the build script (a plain `n
 npm run install-quartz
 npm run build -- --serve
 ```
+
+## Performance
+
+Pages load only what they show. Most of it is configuration (`prefetch: hover`, local fonts, the explorer's `sortFn`) and plugins that load on demand; two build steps do the rest:
+
+- `scripts/patch-search.mjs` edits the installed search plugin so it loads and builds its index when search is opened, not on every page. It matches the plugin's built code and **fails the build** if a new plugin version no longer fits: update the patterns, or drop the script if the plugin does this itself by then.
+- `scripts/optimize-build.mjs` runs after Quartz. It moves the note text from `static/contentIndex.json` (loaded by every page) to `static/searchIndex.json` (loaded by search), and swaps the card images on `/`, `/blog` and `/notes` for 800px WebP copies in `static/cards/`, and joins the nine stylesheets into one.
+
+Every pull request runs Lighthouse on its own build (`.github/workflows/lighthouse.yml`), simulating a phone, and fails past the limits in `lighthouserc.json`. The reports are attached to the run. To run it locally after `npm run build`: `npx @lhci/cli@0.18.0 autorun`. Google Analytics only loads on the live host, so it isn't counted.
+
+`npm run build -- --serve` skips the second step, so a local preview has full-size card images and one large content index; search still works.
 
 ## Crawlers
 

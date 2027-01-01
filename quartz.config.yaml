@@ -4,6 +4,9 @@ configuration:
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
+  # Only fetch pages ahead for links pointed at or touched. The default fetches every
+  # link on screen, and the header links to /map, the heaviest page on the site.
+  prefetch: hover
   # Google Analytics is loaded by plugins/site-nav (googleAnalyticsId).
   analytics: null
   locale: en-US
@@ -22,7 +25,8 @@ configuration:
     - "**/*Weekly Review*"
     - "**/*Year-End Review*"
   theme:
-    fontOrigin: googleFonts
+    # The font files are in quartz/static/fonts, declared in quartz/styles/fonts.scss.
+    fontOrigin: local
     cdnCaching: true
     typography:
       header: Space Grotesk
@@ -186,6 +190,9 @@ plugins:
     # stringifies filterFn and rebuilds it in the browser, so a string works here.
     options:
       filterFn: '(node) => node.slugSegment !== "tags" && !["about", "map", "notes", "questions"].includes(node.slug)'
+      # The default order (folders first, then by name), with one shared collator:
+      # the default's localeCompare took most of the page's script time.
+      sortFn: '(a, b) => a.isFolder !== b.isFolder ? (a.isFolder ? -1 : 1) : (window.explorerCollator ??= new Intl.Collator(undefined, { numeric: true, sensitivity: "base" })).compare(a.displayName || "", b.displayName || "")'
     layout:
       position: left
       priority: 50

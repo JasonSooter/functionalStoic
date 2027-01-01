@@ -15,3 +15,7 @@ quartz/cli/tui/dist/
 
 # Quartz engine, fetched at the version in .quartz-version (scripts/vercel-install.sh)
 .quartz-engine/
+
+# Lighthouse CI output
+.lighthouseci/
+lighthouse-reports/

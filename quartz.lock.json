@@ -178,7 +178,7 @@
     "quartz-graph": {
       "source": "github:JasonSooter/quartz-graph",
       "resolved": "https://github.com/JasonSooter/quartz-graph.git",
-      "commit": "68b542dcf89419d5825e0f0c34b310f7036b9577",
+      "commit": "79b3aa7ba269f1612ca0fa17007de284fd93ac41",
       "installedAt": "2026-10-22T20:30:00.000Z"
     },
     "quartz-og-image": {
