@@ -5,8 +5,8 @@
 #
 # A few things still resolve against the folder Quartz runs from, not the
 # config's folder, so they are copied into the engine first:
-#   - quartz/static/*, quartz/styles/custom.scss: favicon, social image,
-#     hero images and custom styles, over Quartz's own (the GitHub Action
+#   - quartz/static/*, quartz/styles/*.scss: favicon, social image, hero
+#     images, fonts and custom styles, over Quartz's own (the GitHub Action
 #     copies the same two paths)
 #   - plugins/: local plugins, listed in the config as ./plugins/<name>
 #   - bibliography.bib: the citations plugin's bibliographyFile
@@ -23,7 +23,7 @@ ENGINE=.quartz-engine
 CACHE=node_modules/.cache/quartz-engine
 
 cp -R quartz/static/. "$ENGINE/quartz/static/"
-cp quartz/styles/custom.scss "$ENGINE/quartz/styles/custom.scss"
+cp quartz/styles/*.scss "$ENGINE/quartz/styles/"
 rm -rf "$ENGINE/plugins"
 cp -R plugins "$ENGINE/plugins"
 cp bibliography.bib "$ENGINE/bibliography.bib"
@@ -58,10 +58,16 @@ else
   rm -f .quartz/plugins/.lockhash
 fi
 
+# Search loads its index when opened, not on every page.
+node "$SITE/scripts/patch-search.mjs" .quartz/plugins/search
+
 # Extra arguments go to `quartz build`, e.g. `npm run build -- --serve` to
 # preview locally; the engine then stays in .quartz-engine/ after you stop it.
 npx quartz build --config "$SITE/quartz.config.yaml" -d "$SITE/content" -o "$SITE/public" "$@"
 cd "$SITE"
+
+# Split the search text from the content index and shrink card images.
+node scripts/optimize-build.mjs public "$ENGINE"
 
 # Files served from the site root that Quartz doesn't generate (robots.txt).
 cp -R root/. public/

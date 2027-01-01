@@ -107,7 +107,10 @@ function NoteCard({ page, from, locale }) {
   )
 }
 
-function PostCard({ page, from, locale }) {
+// `first` marks the card at the top of the list, usually the largest thing on
+// screen: its image loads right away instead of lazily. scripts/optimize-build.mjs
+// swaps every card image for a small WebP after the build.
+function PostCard({ page, from, locale, first }) {
   const href = resolveRelative(from, page.slug)
   const tags = (page.frontmatter?.tags ?? []).filter((t) => t !== "blog")
   return h(
@@ -117,7 +120,11 @@ function PostCard({ page, from, locale }) {
       "a",
       { href, class: "internal post-card-image", tabindex: "-1", "aria-hidden": "true" },
       coverOf(page)
-        ? h("img", { src: previewSrc(page, from), alt: "", loading: "lazy" })
+        ? h("img", {
+            src: previewSrc(page, from),
+            alt: "",
+            ...(first ? { fetchpriority: "high" } : { loading: "lazy" }),
+          })
         : h("span", { class: "post-card-placeholder" }, page.frontmatter?.title),
     ),
     h(
@@ -436,7 +443,9 @@ export const BlogExtras = (userOpts) => {
         h(
           "ul",
           { class: "post-cards" },
-          posts.slice(0, opts.postLimit).map((page) => h(PostCard, { page, from: slug, locale })),
+          posts
+            .slice(0, opts.postLimit)
+            .map((page, i) => h(PostCard, { page, from: slug, locale, first: i === 0 })),
         ),
         notes.length > 0 &&
           h(
@@ -512,7 +521,7 @@ export const BlogExtras = (userOpts) => {
         h(
           "ul",
           { class: "post-cards" },
-          posts.map((page) => h(PostCard, { page, from: slug, locale })),
+          posts.map((page, i) => h(PostCard, { page, from: slug, locale, first: i === 0 })),
         ),
       )
     }

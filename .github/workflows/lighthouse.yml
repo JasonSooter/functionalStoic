@@ -1,0 +1,54 @@
+name: Lighthouse
+
+# Builds the site and checks that the home page and a note still load quickly
+# on a simulated phone. Limits are in lighthouserc.json.
+#
+# It tests its own build rather than the Vercel preview: the firewall blocks
+# automated browsers. Publishing from the vault goes straight to main, so only
+# code pull requests run this.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+
+      # The same folder Vercel keeps between builds: the Quartz engine, its
+      # plugins and the rendered preview images.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: node_modules/.cache
+          key: quartz-${{ runner.os }}-${{ hashFiles('.quartz-version', 'quartz.lock.json') }}-${{ github.run_id }}
+          restore-keys: |
+            quartz-${{ runner.os }}-${{ hashFiles('.quartz-version', 'quartz.lock.json') }}-
+            quartz-${{ runner.os }}-
+
+      - run: npm run install-quartz
+      - run: npm run build
+
+      - name: Run Lighthouse
+        run: npx --yes @lhci/cli@0.18.0 autorun
+
+      - name: Keep the reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lighthouse-reports
+          path: lighthouse-reports
+          if-no-files-found: ignore
+          retention-days: 14
