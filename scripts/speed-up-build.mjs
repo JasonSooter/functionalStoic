@@ -59,6 +59,9 @@ const RECENT = ["dist/index.js", "dist/components/index.js"].map((file) => ({
     const pages = sorted.get(allFiles);`,
 }))
 
+// Ends every file this script has patched.
+const MARK = "\n// patched by scripts/speed-up-build.mjs\n"
+
 const [engine] = process.argv.slice(2)
 if (!engine) throw new Error("usage: speed-up-build.mjs <quartz engine dir>")
 for (const { file, from, to } of [LINKS, ...RECENT]) {
@@ -68,15 +71,17 @@ for (const { file, from, to } of [LINKS, ...RECENT]) {
     console.warn(`speed-up-build: ${file} not found; the build will be slower`)
     continue
   }
-  // The original code in place means a fresh install, perhaps of a newer version.
-  if (fs.readFileSync(target, "utf8").includes(from) || !fs.existsSync(original))
-    fs.copyFileSync(target, original)
+  // Anything but our own patched file is a fresh install, perhaps of a newer
+  // version: never put an older copy back over it.
+  const current = fs.readFileSync(target, "utf8")
+  const patched = current.endsWith(MARK) || current.includes(to)
+  if (!patched || !fs.existsSync(original)) fs.writeFileSync(original, current)
   const source = fs.readFileSync(original, "utf8")
   if (source.split(from).length !== 2) {
     console.warn(`speed-up-build: ${file} has changed; left as it is, the build will be slower`)
     fs.writeFileSync(target, source)
     continue
   }
-  fs.writeFileSync(target, source.replace(from, () => to))
+  fs.writeFileSync(target, source.replace(from, () => to) + MARK)
   console.log(`speed-up-build: patched ${file}`)
 }
