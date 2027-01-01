@@ -156,10 +156,12 @@ async function makeNoteImage(file) {
 async function shrinkNoteImages(page) {
   const html = fs.readFileSync(page, "utf8")
   let count = 0
+  let seen = 0 // every image, also those left alone: only the first loads eagerly
   let out = ""
   let last = 0
   for (const block of html.matchAll(ARTICLE)) {
     for (const tag of block[0].matchAll(/<img\b[^>]*>/g)) {
+      const first = seen++ === 0
       const src = tag[0].match(/\bsrc="([^"]+)"/)?.[1]
       const file = src && localFile(page, src)
       const image = file && (await noteImageFor(file))
@@ -174,7 +176,7 @@ async function shrinkNoteImages(page) {
       }
       // A size set in the note (`![[photo.jpg|320]]`) stays as it is.
       if (!/\swidth=/.test(img)) add(`width="${width}" height="${height}" data-sized`)
-      if (count > 0 && !/\sloading=/.test(img)) add('loading="lazy"')
+      if (!first && !/\sloading=/.test(img)) add('loading="lazy"')
       const at = block.index + tag.index
       out += html.slice(last, at) + img
       last = at + tag[0].length
