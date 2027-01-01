@@ -60,6 +60,8 @@ fi
 
 # Search loads its index when opened, not on every page.
 node "$SITE/scripts/patch-search.mjs" .quartz/plugins/search
+# Two functions that took most of the build remember their answers.
+node "$SITE/scripts/speed-up-build.mjs" .
 
 # Extra arguments go to `quartz build`, e.g. `npm run build -- --serve` to
 # preview locally; the engine then stays in .quartz-engine/ after you stop it.

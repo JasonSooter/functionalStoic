@@ -44,6 +44,10 @@ Every pull request runs Lighthouse on its own build (`.github/workflows/lighthou
 
 `npm run build -- --serve` skips the second step, so a local preview has full-size images and one large content index; search still works.
 
+### Build time
+
+Quartz rebuilds every note each time. `scripts/speed-up-build.mjs` patches two functions, in the recent-notes plugin and in link resolution, that redid work over all notes for every page or link; it cut a local build from over four minutes to about one. If a new version changes either function, the script leaves it alone and prints a warning, so look for `speed-up-build:` in the log if builds get slow again.
+
 ## Crawlers
 
 The site is closed to crawlers: search engines, AI crawlers, SEO tools and scraping libraries. Link-preview fetchers (Facebook/iMessage, X, Slack, LinkedIn, Discord, Telegram, WhatsApp…) are still let in, so a shared link keeps its preview. Three layers:
