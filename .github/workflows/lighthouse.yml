@@ -1,7 +1,7 @@
 name: Lighthouse
 
-# Builds the site and checks that the home page and a note still load quickly
-# on a simulated phone. Limits are in lighthouserc.json.
+# Builds the site and checks that the home page, a note and the map still load
+# quickly on a simulated phone. Limits are in lighthouserc.json.
 #
 # It tests its own build rather than the Vercel preview: the firewall blocks
 # automated browsers. Publishing from the vault goes straight to main, so only

@@ -172,13 +172,13 @@
     "quartz-geo-map": {
       "source": "github:JasonSooter/quartz-geo-map",
       "resolved": "https://github.com/JasonSooter/quartz-geo-map.git",
-      "commit": "27d2b1dda546e794de39dc93088aea784841b903",
+      "commit": "fd8fcb2fa19b4d25abd98b3cb3de20beeb26918f",
       "installedAt": "2026-10-31T12:00:00.000Z"
     },
     "quartz-graph": {
       "source": "github:JasonSooter/quartz-graph",
       "resolved": "https://github.com/JasonSooter/quartz-graph.git",
-      "commit": "79b3aa7ba269f1612ca0fa17007de284fd93ac41",
+      "commit": "d21558918468709eb4c27eee264b1dcfe524d372",
       "installedAt": "2026-10-22T20:30:00.000Z"
     },
     "quartz-og-image": {

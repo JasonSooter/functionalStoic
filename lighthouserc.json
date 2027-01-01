@@ -2,17 +2,77 @@
   "ci": {
     "collect": {
       "staticDistDir": "./public",
-      "url": ["http://localhost/index.html", "http://localhost/places/berlin.html"],
+      "url": [
+        "http://localhost/index.html",
+        "http://localhost/places/berlin.html",
+        "http://localhost/map.html"
+      ],
       "numberOfRuns": 3,
-      "settings": { "onlyCategories": ["performance"] }
-    },
-    "assert": {
-      "assertions": {
-        "categories:performance": ["error", { "minScore": 0.9, "aggregationMethod": "median" }],
-        "total-byte-weight": ["error", { "maxNumericValue": 700000, "aggregationMethod": "median" }],
-        "cumulative-layout-shift": ["error", { "maxNumericValue": 0.1, "aggregationMethod": "median" }]
+      "settings": {
+        "onlyCategories": [
+          "performance"
+        ]
       }
     },
-    "upload": { "target": "filesystem", "outputDir": "./lighthouse-reports" }
+    "assert": {
+      "assertMatrix": [
+        {
+          "matchingUrlPattern": ".*/(index|places/berlin)\\.html$",
+          "assertions": {
+            "categories:performance": [
+              "error",
+              {
+                "minScore": 0.9,
+                "aggregationMethod": "median"
+              }
+            ],
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 700000,
+                "aggregationMethod": "median"
+              }
+            ],
+            "cumulative-layout-shift": [
+              "error",
+              {
+                "maxNumericValue": 0.1,
+                "aggregationMethod": "median"
+              }
+            ]
+          }
+        },
+        {
+          "matchingUrlPattern": ".*/map\\.html$",
+          "assertions": {
+            "categories:performance": [
+              "error",
+              {
+                "minScore": 0.8,
+                "aggregationMethod": "median"
+              }
+            ],
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 3500000,
+                "aggregationMethod": "median"
+              }
+            ],
+            "cumulative-layout-shift": [
+              "error",
+              {
+                "maxNumericValue": 0.1,
+                "aggregationMethod": "median"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "upload": {
+      "target": "filesystem",
+      "outputDir": "./lighthouse-reports"
+    }
   }
 }
