@@ -11,6 +11,7 @@ The content and configuration of [jasonsooter.com](https://www.jasonsooter.com),
 | `quartz/static/`, `quartz/styles/*.scss` | Overrides copied over Quartz's own files before each build, including the site's fonts (`static/fonts/`, declared in `styles/fonts.scss`) |
 | `bibliography.bib` | Bibliography for the citations plugin |
 | `.quartz-version` | The Quartz release to build with; Renovate opens a PR for each new release |
+| `renovate.json` | What Renovate updates: the Quartz release, and the GitHub Actions in `.github/workflows` (weekly, grouped) |
 | `scripts/vercel-install.sh`, `scripts/vercel-build.sh` | Fetch the engine, apply the overrides, build to `public/` |
 | `scripts/render-place-previews.mjs`, `fonts/` | Render the link-preview PNG for each SVG page image (the place heroes) that has none, cached by SVG hash; see `fonts/README.md` |
 | `scripts/patch-search.mjs`, `scripts/optimize-build.mjs` | Keep pages light; see [Performance](#performance) |

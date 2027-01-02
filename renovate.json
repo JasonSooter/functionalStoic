@@ -1,12 +1,13 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Only the Quartz engine pin in .quartz-version is managed here: each new jackyzha0/quartz release opens a PR that bumps it, with a Vercel preview to check. Plugin pins live in quartz.lock.json and are updated with `npx quartz plugin install --config ../quartz.config.yaml --latest` (see README.md).",
+  "description": "Two things are managed here. The Quartz engine pin in .quartz-version: each new jackyzha0/quartz release opens a PR that bumps it, with a Vercel preview to check. The GitHub Actions pinned by commit in .github/workflows: grouped and checked weekly. Plugin pins live in quartz.lock.json and are updated with `npx quartz plugin install --config ../quartz.config.yaml --latest` (see README.md).",
   "extends": [
     "config:recommended",
     ":semanticCommits"
   ],
   "enabledManagers": [
-    "custom.regex"
+    "custom.regex",
+    "github-actions"
   ],
   "customManagers": [
     {
@@ -30,6 +31,19 @@
       "semanticCommitType": "chore",
       "semanticCommitScope": "quartz",
       "commitMessageTopic": "Quartz engine",
+      "automerge": false
+    },
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "groupName": "GitHub Actions",
+      "extends": [
+        "schedule:weekly"
+      ],
+      "semanticCommitType": "chore",
+      "semanticCommitScope": "ci",
+      "pinDigests": true,
       "automerge": false
     }
   ]
