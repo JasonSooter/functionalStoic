@@ -2,8 +2,8 @@
 publish: true
 title: Port of Hamburg
 created: 2026-11-26
-modified: 2026-12-30T05:13:33.402Z
-published: 2026-12-30T05:13:33.402Z
+modified: 2027-01-02T02:14:02.533Z
+published: 2027-01-02T02:14:02.533Z
 aliases:
   - Hamburger Hafen
   - Hamburg harbour
@@ -43,4 +43,4 @@ Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://r
 - **Role:** subject
 - **In the book:** Just before the First Lesson, an illustrated passage titled "Im Hamburger Hafen" describes the port: Germany's largest commercial harbour and one of the main ports of the continent, on the lower Elbe and Alster about 100 km from the North Sea, reached by ships at high tide, in a city of over a million that is also an important industrial centre. The First Lesson then houses its invented Schulz family in Hamburg.
 - **Why it matters:** It is the learner's first real German text, so the port is literally where the course begins; the choice presents Germany through its trade and industry. Any city could have served as a reading exercise, but Hamburg also anchors the lessons' fictional family.
-- **Read so far:** about 10% (still reading).
+- **Read so far:** about 13% (still reading).

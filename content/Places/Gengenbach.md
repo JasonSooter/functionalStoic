@@ -2,8 +2,8 @@
 publish: true
 title: Gengenbach
 created: 2026-12-06
-modified: 2026-12-30T05:14:09.627Z
-published: 2026-12-30T05:14:09.627Z
+modified: 2027-01-02T02:14:16.744Z
+published: 2027-01-02T02:14:16.744Z
 aliases: []
 books:
   - "[[German - How to Speak and Write It]]"
@@ -41,4 +41,4 @@ Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://r
 - **Role:** subject
 - **In the book:** Under the heading "Wo die Zeit still steht" ("Where time stands still"), a photograph comes with a short German caption (translated at the back of the book): the market square of a small Black Forest town, a bell tower rising over the town gate at the end of the square, long morning shadows, and half-timbering and high gables as the mark of the Black Forest house. Car and bicycle, it adds, hardly fit the medieval picture.
 - **Why it matters:** Like [[Dinkelsbühl]], it is one of the course's picture readings of old-town Germany, chosen for its picturesque, unchanged look.
-- **Read so far:** about 10% (still reading).
+- **Read so far:** about 13% (still reading).

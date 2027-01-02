@@ -2,8 +2,8 @@
 publish: true
 title: Bacharach
 created: 2026-11-26
-modified: 2026-12-30T05:14:47.900Z
-published: 2026-12-30T05:14:47.900Z
+modified: 2027-01-02T02:14:21.365Z
+published: 2027-01-02T02:14:21.365Z
 aliases: []
 books:
   - "[[German - How to Speak and Write It]]"
@@ -41,4 +41,4 @@ Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://r
 - **Role:** subject
 - **In the book:** The frontispiece, captioned "The Rhine—chief waterway of Germany", introduces the river for its importance as a commercial waterway serving a vast industrial area and for its "far-famed romantic beauty", which give it "a special place in German life". The photograph looks down from the terraced vineyards above Bacharach into the 80-mile gorge.
 - **Why it matters:** It is the first image of German life the course offers, pairing industry and romance in one view. Bacharach is incidental as a town but specific as the vantage point.
-- **Read so far:** about 10% (still reading).
+- **Read so far:** about 13% (still reading).

@@ -2,8 +2,8 @@
 publish: true
 title: Bernese Oberland
 created: 2026-12-13
-modified: 2026-12-30T05:13:53.399Z
-published: 2026-12-30T05:13:53.399Z
+modified: 2027-01-02T02:14:12.579Z
+published: 2027-01-02T02:14:12.579Z
 aliases:
   - Berner Oberland
 books:
@@ -47,4 +47,4 @@ Source: [[German - How to Speak and Write It]] · [Original](https://www.goodrea
 - **Role:** setting
 - **In the book:** Under the heading "Nach schwerer Arbeit schmeckt das Essen umso besser" ("After hard work the food tastes all the better"), a photograph from the Bernese Oberland shows a farm family eating lunch together with the farmhands. The caption adds that the food seems to taste good to them because they have worked in the fields and on the mountain slopes since early morning. It closes the fourth lesson, just before the fifth begins.
 - **Why it matters:** Minor: a picture reading that widens the course's German-speaking world beyond Germany to rural Switzerland. Any Alpine farm would serve; the caption names the region, not a village.
-- **Read so far:** about 10% (still reading).
+- **Read so far:** about 13% (still reading).

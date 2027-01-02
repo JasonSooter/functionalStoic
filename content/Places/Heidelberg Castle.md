@@ -2,8 +2,8 @@
 publish: true
 title: Heidelberg Castle
 created: 2026-11-26
-modified: 2026-12-30T05:13:44.779Z
-published: 2026-12-30T05:13:44.779Z
+modified: 2027-01-02T02:14:06.774Z
+published: 2027-01-02T02:14:06.774Z
 aliases:
   - Heidelberger Schloss
   - Schloss Heidelberg
@@ -43,4 +43,4 @@ Source: [[German - How to Speak and Write It]] · [Readwise highlight](https://r
 - **Role:** subject
 - **In the book:** In the front matter, a plate captioned "Heidelberg and its 13th-century castle" shows the town on the Neckar near the Rhine, praised for nearly six hundred years as a seat of learning and for its preserved medieval buildings, with the ruined castle named as one of Germany's chief monuments.
 - **Why it matters:** One of the book's illustrations of "characteristic aspects" of German life, it stands for German learning and history before the lessons begin. It is a picture caption, not a scene, so its weight is modest.
-- **Read so far:** about 10% (still reading).
+- **Read so far:** about 13% (still reading).

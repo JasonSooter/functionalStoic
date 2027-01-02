@@ -2,8 +2,8 @@
 publish: true
 title: Books Read in 2026
 created: 2026-12-27T11:39:34.000Z
-modified: 2026-12-31T17:11:45.063Z
-published: 2026-12-31T17:11:45.063Z
+modified: 2026-12-31T22:33:39.000Z
+published: 2026-12-31T22:33:39.000Z
 aliases:
   - 40 Books in 2026
 date created: 2025-11-30T18:32:03+01:00
@@ -13,8 +13,7 @@ image: Attachments/Site Headers/Book Counts/Books Read in 2026 Hero 40.jpg
 
 # Books Read in 2026
 
-![[Attachments/Site Headers/Book Counts/Books Read in 2026 Hero 40.jpg]] ^hero
-
+![[Attachments/Site Headers/Book Counts/Books Read in 2026 Hero 40.jpg]] 
 ## Goal
 
 Read 40 Books in 2026

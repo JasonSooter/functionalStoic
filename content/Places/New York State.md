@@ -2,18 +2,18 @@
 publish: true
 title: New York State
 created: 2026-10-20T22:55:57.000Z
-modified: 2026-11-27T17:20:08.000Z
-published: 2026-11-27T17:20:08.000Z
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
+modified: 2027-01-02T02:13:39.398Z
+published: 2027-01-02T02:13:39.398Z
 aliases: []
 books: []
 categories:
   - "[[Places]]"
 color: purple
 icon: book
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
 ---
 
 # New York State
@@ -51,4 +51,5 @@ US state; see also [[New York City]].
 - [[Tree-Ring Lab (Lamont-Doherty)]]
 - [[Utica, New York]]
 - [[Village of Hamburg, New York]]
+- [[Ward Pound Ridge Reservation]]
 - [[Waterford Flight]]
