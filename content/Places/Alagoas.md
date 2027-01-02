@@ -2,8 +2,13 @@
 publish: true
 title: Alagoas
 created: 2026-12-26
-modified: 2026-12-30T02:13:20.173Z
-published: 2026-12-30T02:13:20.173Z
+modified: 2026-12-30T02:13:20.000Z
+published: 2026-12-30T02:13:20.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Alagoas.svg
 aliases: []
 books:
   - The Hour of the Star
@@ -17,10 +22,6 @@ icon: book
 location:
   - -9.65
   - -36.6833
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Brazil]]"
 image: Attachments/Places/Alagoas.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Alagoas.svg
 State in north-eastern [[Brazil]], with Maceió as its capital and a dry sertão inland. Its backlands are where the heroine of Clarice Lispector's The Hour of the Star comes from.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Hour of the Star | Clarice Lispector | backdrop | The girl is born in the Alagoas backlands, orphaned by its fevers and raised by a harsh aunt in Maceió. |
 
 ## Sub-places
+
 _None yet._
 
 ## The Hour of the Star — Clarice Lispector (1977)

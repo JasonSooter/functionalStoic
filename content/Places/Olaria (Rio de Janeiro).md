@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Olaria (Rio de Janeiro)
-created: 2026-12-29
-modified: 2026-12-30T02:14:33.231Z
-published: 2026-12-30T02:14:33.231Z
 aliases:
   - Olaria
+title: Olaria (Rio de Janeiro)
+created: 2026-12-29
+modified: 2026-12-30T02:14:33.000Z
+published: 2026-12-30T02:14:33.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Olaria (Rio de Janeiro).svg
 books:
   - The Hour of the Star
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - -22.8467
   - -43.2731
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rio de Janeiro]]"
 image: Attachments/Places/Olaria (Rio de Janeiro).svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Olaria (Rio de Janeiro).svg
 Neighbourhood in the North Zone of [[Rio de Janeiro]]. In Clarice Lispector's The Hour of the Star it is where Macabéa takes her first taxi to see the fortune-teller Madame Carlota, and where she is run over on leaving.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Hour of the Star | Clarice Lispector | turning point | Macabéa takes a taxi to the fortune-teller in Olaria, hears of a rich foreigner, and is hit by a Mercedes in the alley outside. |
 
 ## The Hour of the Star — Clarice Lispector (1977)
+
 Source: [Original](https://openlibrary.org/works/OL1002120W) · [Readwise highlight](https://read.readwise.io/read/01mb2bgqz4agy8chg09w81pyc2)
 
 > So for the first time in her life she took a taxi and went to Olaria. I suspect that desperation is what made her so daring, even though she didn't know she was desperate, she was on her last legs, face-down in the dirt.

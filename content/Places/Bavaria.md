@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Bavaria
-created: 2026-12-20
-modified: 2027-01-02T02:13:35.521Z
-published: 2027-01-02T02:13:35.521Z
 aliases:
   - Bayern
+title: Bavaria
+created: 2026-12-20
+modified: 2027-01-02T02:13:36.000Z
+published: 2027-01-02T02:13:36.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Bavaria.svg
 books:
   - "How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss"
 categories:
@@ -18,10 +23,6 @@ icon: book
 location:
   - 49
   - 11.5
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 image: Attachments/Places/Bavaria.svg
 ---
 
@@ -30,6 +31,7 @@ image: Attachments/Places/Bavaria.svg
 Germany's south-eastern state; see the Travel note [[Germany]]. In Adam Fletcher's How to Be German it gets a step of its own, as the region the rest of the country loves to mock.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss | Adam Fletcher | subject | Step 34, "Hate Bavaria": the rich, loud corner blamed for 91% of the stereotypes about Germans. |
@@ -58,6 +60,7 @@ Germany's south-eastern state; see the Travel note [[Germany]]. In Adam Fletcher
 - [[Würzburg]]
 
 ## How to Be German in 50 Easy Steps: A Guide From Apfelsaftschorle to Tschüss — Adam Fletcher (2013)
+
 Source: [Original](https://openlibrary.org/works/OL33675574W) · [Readwise highlight](https://read.readwise.io/read/01mab5y5t208509jtd8vqf5e12)
 
 > Every pantomime needs its villain. For Germany, the wicked witch is Bavaria.

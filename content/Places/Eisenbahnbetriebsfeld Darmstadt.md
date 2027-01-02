@@ -1,12 +1,17 @@
 ---
 publish: true
-title: Eisenbahnbetriebsfeld Darmstadt
-created: 2026-12-27
-modified: 2026-12-28T02:14:40.820Z
-published: 2026-12-28T02:14:40.820Z
 aliases:
   - TU Darmstadt railway operations lab
   - the world's most useful model railway
+title: Eisenbahnbetriebsfeld Darmstadt
+created: 2026-12-27
+modified: 2026-12-28T02:14:41.000Z
+published: 2026-12-28T02:14:41.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Eisenbahnbetriebsfeld Darmstadt.svg
 books:
   - The world's most useful model railway
 categories:
@@ -18,10 +23,6 @@ icon: video
 location:
   - 49.88
   - 8.6256
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Darmstadt]]"
 image: Attachments/Places/Eisenbahnbetriebsfeld Darmstadt.svg
 ---
@@ -31,11 +32,13 @@ image: Attachments/Places/Eisenbahnbetriebsfeld Darmstadt.svg
 Railway-operations training facility of the Technical University of Darmstadt, on Mainzer Straße in [[Darmstadt]]. Tom Scott visits its 1.2 km model layout, where real Deutsche Bahn signallers train and sit their exams.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The world's most useful model railway | Tom Scott | setting | Tom routes model trains through mechanical, relay and computer interlockings on the lab where real signallers are trained. |
 
 ## The world's most useful model railway — Tom Scott
+
 Source: [Original](https://www.youtube.com/watch?v=6TLcaJdsRr0) · [Readwise highlight](https://read.readwise.io/read/01max6qezgjjep3gvk0c0kmn2n)
 
 > Here in Darmstadt, Germany,there is the world's most useful model railway.

@@ -24,7 +24,6 @@ image: Attachments/Site Headers/Hobbies Hero.jpg
 - [[Hobbies/Cycling/Bikepacking.md|Bikepacking]]
 - [[Hobbies/Bird Log.md|Bird Log]]
 - [[Hobbies/Birding.md|Birding]]
-- [[Hobbies/Cycling/Birthday Age-in-Miles Ride.md|Birthday Age-in-Miles Ride]]
 - [[Hobbies/Cycling/Brompton Bike.md|Brompton Bike]]
 - [[Hobbies/Camping.md|Camping]]
 - [[Hobbies/Cycling/Coffeeneuring/Coffeeneuring.md|Coffeeneuring]]

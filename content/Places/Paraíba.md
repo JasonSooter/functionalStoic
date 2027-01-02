@@ -2,8 +2,13 @@
 publish: true
 title: Paraíba
 created: 2026-12-26
-modified: 2026-12-30T02:13:15.044Z
-published: 2026-12-30T02:13:15.044Z
+modified: 2026-12-30T02:13:15.000Z
+published: 2026-12-30T02:13:15.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Paraíba.svg
 aliases: []
 books:
   - The Hour of the Star
@@ -17,10 +22,6 @@ icon: book
 location:
   - -7.1667
   - -36.8333
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Brazil]]"
 image: Attachments/Places/Paraíba.svg
 ---
@@ -30,14 +31,17 @@ image: Attachments/Places/Paraíba.svg
 State in north-eastern [[Brazil]], with a drought-cracked sertão inland. In Clarice Lispector's The Hour of the Star it is the backlands home of Olímpico, Macabéa's boyfriend.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Hour of the Star | Clarice Lispector | backdrop | Olímpico's toughness comes from the drought-cracked backlands of Paraíba, where he dreams of becoming a congressman. |
 
 ## Sub-places
+
 _None yet._
 
 ## The Hour of the Star — Clarice Lispector (1977)
+
 Source: [Original](https://openlibrary.org/works/OL1002120W) · [Readwise highlight](https://read.readwise.io/read/01max6qa4d8a0bnkq0jv67yghw)
 
 > He came from the backlands of Paraíba and had a toughness that came from the passion for his wild land cracked by drought.

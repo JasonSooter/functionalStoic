@@ -2,8 +2,13 @@
 publish: true
 title: Oberammergau
 created: 2027-01-01
-modified: 2027-01-02T02:15:29.417Z
-published: 2027-01-02T02:15:29.417Z
+modified: 2027-01-02T02:15:29.000Z
+published: 2027-01-02T02:15:29.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Oberammergau.svg
 aliases: []
 books:
   - "[[German - How to Speak and Write It]]"
@@ -16,10 +21,6 @@ icon: book
 location:
   - 47.5981
   - 11.0669
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Bavaria]]"
 image: Attachments/Places/Oberammergau.svg
 ---
@@ -29,11 +30,13 @@ image: Attachments/Places/Oberammergau.svg
 Village in the Ammer valley of Upper [[Bavaria]], below the Alps. In _German: How to Speak and Write It_ it is the subject of a picture reading about its woodcarving school and its Passion Play.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | [[German - How to Speak and Write It\|German: How to Speak and Write It]] | Joseph Rosenberg | subject | Picture reading on the Alpine village of woodcarvers, famous for the Passion Play its people stage every ten years. |
 
 ## German: How to Speak and Write It — Joseph Rosenberg (1962)
+
 Source: [[German - How to Speak and Write It]] · [Original](https://openlibrary.org/works/OL6057784W) · [Readwise highlight](https://read.readwise.io/read/01mba2qzc21mb3vpra4jr2mt7y)
 
 > Oberammergau ist ein Dorf in Oberbayern, in dem sich eine Schule für Holzschnitzerei befindet.

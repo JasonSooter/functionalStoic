@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Mont Blanc
-created: 2026-12-30
-modified: 2026-12-31T02:16:43.666Z
-published: 2026-12-31T02:16:43.666Z
 aliases:
   - Monte Bianco
+title: Mont Blanc
+created: 2026-12-30
+modified: 2026-12-31T02:16:44.000Z
+published: 2026-12-31T02:16:44.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mont Blanc.svg
 books:
   - "Woman with Altitude: Zurück in die Zukunft / Back to the Future"
 categories:
@@ -17,10 +22,6 @@ icon: book
 location:
   - 45.8328
   - 6.865
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Alps]]"
 image: Attachments/Places/Mont Blanc.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Mont Blanc.svg
 Highest mountain in the Alps, on the border of France and Italy. Elise Wortley climbed it in hand-made hobnailed boots to recreate Henriette d'Angeville's ascent of 1838.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Woman with Altitude: Zurück in die Zukunft / Back to the Future | Sissi Pärsch | journey waypoint | Wortley repeats d'Angeville's 1838 ascent in hobnailed boots that soak up the wet snow. |
 
 ## Woman with Altitude: Zurück in die Zukunft / Back to the Future — Sissi Pärsch (2026)
+
 Source: [Readwise highlight](https://read.readwise.io/read/01mb4xzqwm18bdqg2emkzt0xer)
 
 > Henriette d’Angeville erreichte 1838 als erste Frau ohne Hilfe den Gipfel des Mont Blanc.

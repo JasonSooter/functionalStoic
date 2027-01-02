@@ -1,14 +1,10 @@
 ---
 publish: true
 title: First Major Mountain Ride
-created: 2020-06-06
-modified: 2027-01-02T07:19:40.134Z
-published: 2027-01-02T07:19:40.134Z
-linter-yaml-title-alias: First Major Mountain Ride
-date created: 2026-10-16T21:17:04+02:00
-date modified: 2026-10-16T21:17:04+02:00
-date: 2020-06-06
 description: Horsetooth Reservoir - 3 Dams Ride
+created: 2020-06-06
+modified: 2020-06-06
+published: 2020-06-06
 tags:
   - blog
   - cycling
@@ -16,6 +12,11 @@ tags:
   - fort-collins
 cssclasses:
   - photo-led
+socialImage: Attachments/Blog/Horsetooth Reservoir.png
+linter-yaml-title-alias: First Major Mountain Ride
+date created: 2026-10-16T21:17:04+02:00
+date modified: 2026-10-16T21:17:04+02:00
+date: 2020-06-06
 image: Attachments/Blog/Horsetooth Reservoir.png
 ---
 

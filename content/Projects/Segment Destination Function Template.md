@@ -1,17 +1,17 @@
 ---
 publish: true
 title: Segment Destination Function Template
+description: Template to build your next Segment destination function — Jest, ESLint, Prettier, Husky and GitHub Actions.
 created: 2026-10-18T15:14:15.509Z
-modified: 2027-01-02T07:19:40.922Z
-published: 2027-01-02T07:19:40.922Z
+modified: 2027-01-02T07:19:41.000Z
+published: 2027-01-02T07:19:41.000Z
+tags:
+  - project
+socialImage: Attachments/Technical/Segment Functions.png
 linter-yaml-title-alias: Segment Destination Function Template
 date created: 2026-10-18T17:14:15+02:00
 date modified: 2026-10-18T17:14:15+02:00
-description: Template to build your next Segment destination function — Jest, ESLint,
-  Prettier, Husky and GitHub Actions.
 image: Attachments/Technical/Segment Functions.png
-tags:
-  - project
 ---
 
 # Segment Destination Function Template

@@ -3,14 +3,14 @@ publish: true
 aliases: Investment Philosphy
 title: Investment Philosophy
 created: 2026-11-12T16:12:43.000Z
-modified: 2026-12-04T13:39:55.000Z
-published: 2026-12-04T13:39:55.000Z
+modified: 2027-01-02T15:16:01.000Z
+published: 2027-01-02T15:16:01.000Z
 tags:
   - source/ai/claude
   - finance
   - investing
 date created: 2026-11-12T17:12:43+01:00
-date modified: 2026-12-03T19:20:00+01:00
+date modified: 2027-01-02T16:20:00+01:00
 ---
 
 # Investment Philosophy
@@ -19,6 +19,8 @@ date modified: 2026-12-03T19:20:00+01:00
 > Stay globally diversified and boring, but stop letting market-cap weighting pile ever more of the portfolio into the most expensive market on earth. **VT remains the core.** Around it, the portfolio now tilts **away from US stocks and toward cheap international value**, phased in gradually so that being early (again) is survivable. **One mix, in every account.**
 
 ## Changelog
+
+- **2027-01-02: GMO November 2026 reviewed; no change.** US Large is still negative (−6.1% a year after inflation in GMO's normal-rate case, −3.1% with low rates), so the revisit trigger isn't hit. International deep value is less cheap than in September (+4.0% → +2.8%) but still well above international large (−0.9%) and US large. Emerging value (+5.9%) and Japan small value (+5.8%) are now GMO's top equity forecasts; this portfolio holds emerging markets only through VT and VXUS. That's a watch item, not a change. January rebalance: every fund in the 401k and Roth IRA was within the ±2-point band, so no trades.
 
 - **2026-12-04: taxable drifts to target slowly.** Counting the long-held VT position, the taxable account is about 77% VT. Rather than sell VT (taxed) or over-tilt the 401k to compensate, all new taxable money goes to VXUS, VDV and AVDV in proportion to their gaps, and the account reaches 50/35/7.5/7.5 over years.
 
@@ -62,7 +64,7 @@ pie showData
     "AVDV" : 7.5
 ```
 
-**Why the same mix everywhere:** one portfolio to reason about, one set of targets, one rebalance checklist. Each account (401k Traditional, 401k Roth, taxable) holds the same mix and is rebalanced on its own. The result is about 31% US across everything.
+**Why the same mix everywhere:** one portfolio to reason about, one set of targets, one rebalance checklist. Each account (401k Traditional, 401k Roth, Roth IRA, taxable) holds the same mix and is rebalanced on its own. At target, each account is about 31% US. **The whole portfolio isn't there yet:** in Jan 2027 it was about 41% US, because the taxable account is still about 83% VT (about 51% US) and the hold-only HSA is almost all VT. The gap closes only as new money reaches the taxable account.
 
 ### 401k (Traditional and Roth)
 
@@ -72,7 +74,7 @@ Trades inside it are tax-free in the US and, under the US–Germany treaty, Germ
 
 - **Same target mix as the 401k** (from Dec 2026), funded with stock sale proceeds. Bought at a US broker and transferred in, since EU retail rules restrict buying US-domiciled ETFs directly.
 - **Never sell to rebalance; only buy.** Selling here triggers German capital-gains tax (Abgeltungsteuer), so drift is corrected entirely by directing new money (ongoing stock sales and income) to whatever is underweight. Each deposit is split across the underweight funds in proportion to how far each is below target.
-- **It starts far from target, and that's accepted.** The taxable money is mostly a long-held VT position, so in Dec 2026 it sits at roughly 77% VT. Reaching 50% by buying alone needs a few hundred thousand dollars of new money, which means years, not months. I chose that over selling VT and paying the tax, or over-tilting the 401k to compensate. VT is the core, not a mistake, so being overweight in it is the cheapest kind of drift to live with.
+- **It starts far from target, and that's accepted.** The taxable money is mostly a long-held VT position, so in Dec 2026 it sat at roughly 77% VT, and after the former US account was merged in (Dec 2026) it sits at about 83%. Reaching 50% by buying alone needs a few hundred thousand dollars of new money, which means years, not months. I chose that over selling VT and paying the tax, or over-tilting the 401k to compensate. VT is the core, not a mistake, so being overweight in it is the cheapest kind of drift to live with.
 - **The cost I'm accepting:** four funds instead of one means three more lines on both the US and German tax returns. One consistent portfolio is worth it.
 
 ## The Funds and Their Roles
@@ -225,22 +227,22 @@ xychart-beta
 
 ## How Exposure Shifts
 
-The 401k transition is phased: one third now, one third in a month, one third with the January rebalance. If the call is early (Grantham's usual failure mode), I'll have regretted moving everything on one day less.
+The 401k transition was planned in three steps: one third on Nov 12, one third a month later, one third with the January rebalance. In practice, steps 2 and 3 were done together on Dec 4, 2026, when the 401k and the Roth IRA were rebalanced to the full target mix. Phasing still limited the regret window to about three weeks.
 
 ```mermaid
 timeline
     title 401k transition: 100% VT → 50/35/7.5/7.5
-    Nov 12 2026 : Step 1 done : US share ~62% → ~52%
-    Dec 14 2026 : Step 2 : US share → ~41%
-    Jan 4 2027 : Step 3 + annual rebalance : US share → ~31%
+    Nov 12 2026 : Step 1 : US share ~62% → ~52%
+    Dec 4 2026 : Steps 2 + 3 together : 401k and Roth IRA at target : US share → ~31%
+    Jan 2027 : Annual rebalance : all funds within ±2 points : no trades
 ```
 
 ```mermaid
 xychart-beta
     title "Approx. US share of the 401k (%)"
-    x-axis ["Before", "After step 1", "After step 2", "After step 3"]
+    x-axis ["Before", "After step 1", "After steps 2 + 3"]
     y-axis "US stocks %" 0 --> 70
-    bar [62, 52, 41, 31]
+    bar [62, 52, 31]
 ```
 
 _US share assumes VT is ~62% US (approximate)._
@@ -249,17 +251,30 @@ _US share assumes VT is ~62% US (approximate)._
 
 Jeremy Grantham (GMO co-founder) told The Diary of a CEO in June 2026 to own no US stocks, calling the AI boom the largest bubble in US history with room for a ~70% fall. His alternative is broad world-ex-US or emerging-market index funds ([IBTimes](https://www.ibtimes.co.uk/jeremy-grantham-us-stock-market-bubble-warning-1805599)). His own family money is mostly in international developed-market value, plus emerging markets ([Barron's](https://www.itiger.com/hans/news/2595725599)).
 
-The engine is GMO's **7-year asset-class forecasts**, which assume valuations and profit margins drift back toward normal. As of Sep 30, 2026, after inflation per year ([GMO](https://www.gmo.com/globalassets/articles/gmo-7-year-asset-class-forecast/2026/gmo-7-year-asset-class-forecastsep26.pdf)):
+The engine is GMO's **7-year asset-class forecasts**, which assume valuations and profit margins drift back toward normal. GMO publishes two cases: a **normal** interest-rate environment (its base case) and a **low**-rate one. As of Nov 30, 2026, in real terms (after inflation) per year ([GMO, Nov 2026](https://www.gmo.com/contentassets/65d39cdc3f6c4685b7878be5633bed5b/gmo-7-year-asset-class-forecastnov26.pdf)):
 
 ```mermaid
 xychart-beta
-    title "GMO 7-yr real return forecast, base case (%/yr)"
-    x-axis ["US Large", "US Small", "Intl Large", "Intl Small", "Emerging", "Intl Deep Value", "EM Value", "Japan Sm Value"]
-    y-axis "Real return %/yr" -8 --> 6
-    bar [-7.3, -5.1, -0.9, 1.3, 0.2, 4.0, 4.2, 5.4]
+    title "GMO 7-yr real return forecast, Nov 2026 (%/yr): normal (bars), low-rate (line)"
+    x-axis ["US Large", "US Small", "US Deep Val", "Intl Large", "Intl Small", "Intl Deep Val", "Japan Sm Val", "Emerging", "EM Value"]
+    y-axis "Real return %/yr" -8 --> 8
+    bar [-6.1, -4.6, -1.1, -0.9, 1.3, 2.8, 5.8, 3.3, 5.9]
+    line [-3.1, -1.7, 0.8, 1.5, 3.7, 4.2, 7.4, 4.8, 6.8]
 ```
 
-_I matched the labels to the chart's order myself, so treat this as my reading, not GMO's table._
+| Real return %/yr (normal case) | Sep 2026 | Nov 2026 | Nov, low-rate |
+|---|---|---|---|
+| US Large | −7.3 | −6.1 | −3.1 |
+| US Deep Value | +1.0 | −1.1 | +0.8 |
+| Intl Large | −0.9 | −0.9 | +1.5 |
+| Intl Deep Value | +4.0 | +2.8 | +4.2 |
+| Japan Small Value | +5.4 | +5.8 | +7.4 |
+| Emerging | +0.2 | +3.3 | +4.8 |
+| Emerging Value | +4.2 | +5.9 | +6.8 |
+
+_For comparison, GMO's bond forecasts in Nov 2026 were US Bonds +3.0, inflation-linked +3.3 and cash +1.7._ The PDF gives the numbers without labels; they map onto the chart's 13 categories in order, normal case first. ([Sep 2026 PDF](https://www.gmo.com/globalassets/articles/gmo-7-year-asset-class-forecast/2026/gmo-7-year-asset-class-forecastsep26.pdf))
+
+**How I read the Nov 2026 update:** US Large is still deeply negative in both cases, so nothing here triggers a revisit. International deep value has become less cheap (+4.0 → +2.8), which is what a value rally looks like from the inside, but it's still far ahead of international large and US stocks. The big movers are emerging markets and emerging value, which this portfolio holds only inside VT and VXUS (no dedicated fund). That's a watch item. It's also part of the open Munger question below: either own the value thesis meaningfully or don't.
 
 **Two things that shaped the allocation:**
 

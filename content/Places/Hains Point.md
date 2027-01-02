@@ -1,11 +1,16 @@
 ---
 publish: true
-title: Hains Point
-created: 2026-12-30
-modified: 2026-12-31T02:17:30.701Z
-published: 2026-12-31T02:17:30.701Z
 aliases:
   - East Potomac Park
+title: Hains Point
+created: 2026-12-30
+modified: 2026-12-31T02:17:31.000Z
+published: 2026-12-31T02:17:31.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Hains Point.svg
 books:
   - Hains Point is for Everyone
 categories:
@@ -17,10 +22,6 @@ icon: newspaper
 location:
   - 38.8577
   - -77.0224
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Washington DC]]"
 image: Attachments/Places/Hains Point.svg
 ---
@@ -30,11 +31,13 @@ image: Attachments/Places/Hains Point.svg
 Southern tip of East Potomac Park in Washington, D.C., between the Washington Channel and the Potomac. A cycling blogger argues that it should stay a park for everyone rather than become a golf-only course.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | Hains Point is for Everyone | MG (Chasing Mailboxes) | subject | A cyclist's public letter against turning the multi-use park and its 3.2-mile loop road into a golf-only course. |
 
 ## Hains Point is for Everyone — MG (2026)
+
 Source: [Original](https://chasingmailboxes.com/2026/12/21/hains-point-is-for-everyone/) · [Readwise highlight](https://read.readwise.io/read/01mb4xznf78e484z82mypm7d9j)
 
 > Hains Point is a divine spot all year, and shines during cherry blossom season. You can ride under a poofy canopy of blossoms unlike. Eagles, hawks, and osprey can regularly be spotted there. Sunset views are unmatched.

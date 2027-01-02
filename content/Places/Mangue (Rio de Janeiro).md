@@ -1,29 +1,29 @@
 ---
 publish: true
-title: Mangue (Rio de Janeiro)
-created: 2026-12-29
-modified: 2026-12-30T02:14:33.255Z
-published: 2026-12-30T02:14:33.255Z
 aliases:
   - the Mangue
   - Zona do Mangue
+title: Mangue (Rio de Janeiro)
+created: 2026-12-29
+modified: 2026-12-30T02:14:33.000Z
+published: 2026-12-30T02:14:33.000Z
+tags:
+  - places
+  - place/literary
+  - source/ai/claude
+socialImage: Attachments/Places/Mangue (Rio de Janeiro).svg
 books:
   - The Hour of the Star
 categories:
   - "[[Places]]"
 color: purple
 coordinates: -22.91,-43.2025
-geo_note: approximate (Cidade Nova neighbourhood, near Central and Leopoldina stations
-  where the former Mangue district lay)
+geo_note: approximate (Cidade Nova neighbourhood, near Central and Leopoldina stations where the former Mangue district lay)
 geo_source: Wikipedia (en)
 icon: book
 location:
   - -22.91
   - -43.2025
-tags:
-  - places
-  - place/literary
-  - source/ai/claude
 within: "[[Rio de Janeiro]]"
 image: Attachments/Places/Mangue (Rio de Janeiro).svg
 ---
@@ -33,11 +33,13 @@ image: Attachments/Places/Mangue (Rio de Janeiro).svg
 Former red-light district of central [[Rio de Janeiro]], near the Central and Leopoldina stations, largely demolished from the 1940s. In Clarice Lispector's The Hour of the Star the fortune-teller Madame Carlota looks back fondly on her years working there.
 
 ## At a glance
+
 | Source | Author | Role | In one line |
 |---|---|---|---|
 | The Hour of the Star | Clarice Lispector | backdrop | Madame Carlota reminisces about the Mangue in its heyday, two hundred houses then and only half a dozen now. |
 
 ## The Hour of the Star — Clarice Lispector (1977)
+
 Source: [Original](https://openlibrary.org/works/OL1002120W) · [Readwise highlight](https://read.readwise.io/read/01mb2bgsen9btnesejf6v08r3y)
 
 > Oh how I miss the district! I knew the Mangue at its best which was frequented by true gentleman. Besides the going rate, I earned lots of tips. I heard the Mangue is done for, that there are only half a dozen houses left.
