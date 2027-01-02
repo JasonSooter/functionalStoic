@@ -2,8 +2,8 @@
 publish: true
 title: Books Read in 2027
 created: 2026-12-18T08:48:35.000Z
-modified: 2027-01-01T22:45:04.579Z
-published: 2027-01-01T22:45:04.579Z
+modified: 2027-01-02T06:34:41.660Z
+published: 2027-01-02T06:34:41.660Z
 aliases:
   - 40 Books in 2027
 image: Attachments/Site Headers/Book Counts/Books Read in 2027 Hero 00.jpg
@@ -91,7 +91,6 @@ Filled by the scheduled task from Dec 31, 2026. One row per open day task.
 
 | Day | Plan | Count | Superlist |
 |---|---|---|---|
-| Fri Jan 1 | How to Know a Person 25.3→**31.2%**; 🎧 In Patagonia →**13.1%** (actual); Fallacy Detective L4 (cont.) | 0 | [task](https://app.superlist.com/tasks/4e58839d-2e2a-4831-a372-82d98e46fb90) |
 | Sat Jan 2 | War and Peace 0.0→**1.4%**; Fallacy Detective L4 | 0 | [task](https://app.superlist.com/tasks/1d0b381d-6639-43b7-afeb-13995744b21a) |
 | Sun Jan 3 | War and Peace 1.4→**2.8%**; Fallacy Detective L5 | 0 | [task](https://app.superlist.com/tasks/6430d508-97c8-4587-ac76-f04c21d76b16) |
 | Mon Jan 4 | How to Know a Person 31.2→**37.2%**; 🎧 In Patagonia →**19.0%**; Fallacy Detective L6 | 0 | [task](https://app.superlist.com/tasks/a7b81726-9cb3-4b5e-8dd7-7cb9c048c1ea) |
@@ -105,6 +104,7 @@ Filled by the scheduled task from Dec 31, 2026. One row per open day task.
 | Tue Jan 12 | How to Know a Person 66.8→**72.8%**; 🎧 In Patagonia →**54.4%**; Fallacy Detective L14 | 0 | [task](https://app.superlist.com/tasks/64d4d703-de29-49f6-8ce1-03f335ae207a) |
 | Wed Jan 13 | How to Know a Person 72.8→**78.7%**; 🎧 In Patagonia →**60.3%**; Fallacy Detective L15 | 0 | [task](https://app.superlist.com/tasks/09c23323-25eb-4672-a110-af59e6aa224a) |
 | Thu Jan 14 | How to Know a Person 78.7→**84.6%**; 🎧 In Patagonia →**66.2%**; Fallacy Detective L16 | 0 | [task](https://app.superlist.com/tasks/d6200cfa-760a-4f00-bb00-a540caa5f1d8) |
+| Fri Jan 15 | How to Know a Person 84.6→**90.5%**; 🎧 In Patagonia →**72.1%**; Fallacy Detective L17 | 0 | [task](https://app.superlist.com/tasks/d300ec2b-5812-48e3-91a1-38ecbefe3085) |
 
 #### Week log
 
@@ -116,6 +116,8 @@ Filled by the scheduled task from Dec 31, 2026. One row per open day task.
 - #🗓️/2027/01/01 (Jason) Audiobookshelf now syncs listening sessions into Readwise Books, so audio is tracked from real progress: In Patagonia 13.1% after ~67 min today (plan had 6%) → done ~Jan 25 → ~Jan 22; Jan 4–14 audio targets raised. Reader `shortlist` tag cleaned up to mirror _Currently Reading_ (24 untagged; War and Peace + In Patagonia epub tagged; Education System pamphlet → `shortlist-article`)
 - #🗓️/2027/01/01 (Jason) The Fallacy Detective now in Reader (57,866 words) and tracked by %; we're on Lesson 4 (the L1–6-by-Dec-31 assumption was 3 lessons ahead), so L4 finishes Sat Jan 2, one lesson a night → done ~Feb 1 → ~Feb 5; Momo ~Feb 6 → ~Mar 8; third read-aloud needed from ~Mar 9
 - #🗓️/2027/01/01 0/40 · How to Know a Person 31.3% · Elements 10.4% · Middlemarch 34.7% · War and Peace 0% · In Patagonia 13.1% · Fallacy Detective L4 · on track · full re-plan from actuals (Jason asked to fix inaccuracies): reading track ~Dec 14 at 60-min weekends (not ~Dec 17; the earlier ~75-min weekend estimate was wrong), all dates from #4 on recomputed (+~10 days vs Dec 31), Reader ids added for the started books, listening dates from real In Patagonia progress (Nexus ~Oct 29), Rules updated for Books/Reader tracking, German line refreshed
+
+- #🗓️/2027/01/02 (Jason) 📘 The Great Gatsby epub added to Reader to have it ready, not started: [Reader](https://read.readwise.io/read/01mb91pcs2px46g3qakzsjrpwc) (id 01mb91pcs2px46g3qakzsjrpwc, 50,297 words, matches the ~50k estimate, so no date change); Readwise Books copy (16535200) moved from currently reading to want to read. Fold the id into reading-track #7 on the next Monday re-plan.
 
 ## Finished Books
 
@@ -152,11 +154,12 @@ _German: How to Speak and Write It_ by Joseph Rosenberg, [Reader](https://read.r
 
 - #🗓️/2026/12/31 10.7% · plan: 15 min/day at ~50 wpm → projected finish Fri Dec 24, 2027
 
+- #🗓️/2027/01/02 13.2% · +2.5% (~7.6k words) on Jan 1 vs 0.2% planned · at 50 wpm from here → ~Thu Dec 16, 2027 (pace re-measured Mon)
+
 ### Next 14 days
 
 | Day | Target | Superlist |
 |---|---|---|
-| Fri Jan 1 | 10.7→**10.9%** | [task](https://app.superlist.com/tasks/3f20b24c-2c54-426e-95f0-bd393b10c821) |
 | Sat Jan 2 | 10.9→**11.2%** | [task](https://app.superlist.com/tasks/8065e8ef-48ad-4ff2-9b8d-ce0b23dc9181) |
 | Sun Jan 3 | 11.2→**11.4%** | [task](https://app.superlist.com/tasks/62229e74-bee0-4acd-8611-7983b01e1ccb) |
 | Mon Jan 4 | 11.4→**11.7%** | [task](https://app.superlist.com/tasks/5eab8766-2979-464a-9f81-9b82a43f1717) |
@@ -170,3 +173,4 @@ _German: How to Speak and Write It_ by Joseph Rosenberg, [Reader](https://read.r
 | Tue Jan 12 | 13.4→**13.7%** | [task](https://app.superlist.com/tasks/f14be463-fd96-494f-8757-695932618650) |
 | Wed Jan 13 | 13.7→**13.9%** | [task](https://app.superlist.com/tasks/5f0c8876-bb4a-49f5-bc0c-0be9e74cade7) |
 | Thu Jan 14 | 13.9→**14.2%** | [task](https://app.superlist.com/tasks/c35b5e03-f78d-4bad-9a1d-7de6d87dda1b) |
+| Fri Jan 15 | 16.5→**16.7%** | [task](https://app.superlist.com/tasks/f8c1fce3-da80-4c8d-8b45-4d165c7ca7cd) |
