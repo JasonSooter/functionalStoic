@@ -10,7 +10,7 @@
 //    static/cards/, named by content hash. Attachments stay as they are for the
 //    notes themselves and for link previews.
 // 3. Shrink the images in notes. Articles show the original photos, up to 3 MB
-//    each. Give each image WebP copies in static/images/ at two sizes for the
+//    each. Give each image WebP copies in static/images/ at three sizes for the
 //    browser to choose from, its width and height so the page doesn't jump, and
 //    lazy loading for all but the first.
 // 4. Join the stylesheets. Quartz links nine on every page, most of them under
@@ -52,9 +52,9 @@ const CACHE_DIR = path.resolve("node_modules", ".cache", "note-images")
 // Bump after changing how images are converted.
 const IMAGE_VERSION = "1"
 
-/** `source` as a WebP at most `width` wide. */
-async function toWebp(source, width) {
-  const key = createHash("sha256").update(`${IMAGE_VERSION}:${width}:`).update(source).digest("hex")
+/** `source` as a WebP at most `width` wide. Animations have a quality of their own. */
+async function toWebp(source, width, quality = 80) {
+  const key = createHash("sha256").update(`${IMAGE_VERSION}:${width}:${quality}:`).update(source).digest("hex")
   const cached = path.join(CACHE_DIR, `${key}.webp`)
   if (fs.existsSync(cached)) return fs.readFileSync(cached)
   const animated = source.subarray(0, 3).toString() === "GIF"
@@ -62,7 +62,7 @@ async function toWebp(source, width) {
   const image = sharp(source, animated ? { animated, limitInputPixels: false } : {})
   const webp = await (animated ? image : image.rotate())
     .resize({ width, withoutEnlargement: true })
-    .webp(animated ? { quality: 70, effort: 3 } : { quality: 80 })
+    .webp(animated ? { quality: 70, effort: 3 } : { quality })
     .toBuffer()
   fs.mkdirSync(CACHE_DIR, { recursive: true })
   fs.writeFileSync(`${cached}.tmp`, webp)
@@ -122,9 +122,17 @@ async function shrinkCards(page) {
   return sources.size
 }
 
-// The reading column is 52rem; 1600 covers it on 2x screens, 800 covers phones.
+// The reading column is 52rem: one copy fills it, and 1600 covers it on 2x
+// screens. 1200 is for phones and for photo-led notes on 2x screens.
 const COLUMN = 832
-const NOTE_WIDTHS = [800, 1600]
+const NOTE_WIDTHS = [COLUMN, 1200, 1600]
+// The larger copies are for dense screens, where photos hide more compression.
+// Not for PNGs: those are often screenshots, and text shows it.
+const DENSE_PHOTO_QUALITY = 70
+// Photo-led notes limit their images' height (styles/custom.scss), so a portrait
+// photo is much narrower than the column.
+const PHOTO_LED = /^<article class="[^"]*\bphoto-led\b/
+const PHOTO_LED_HEIGHT = 75 // vh
 const ARTICLE = /<article\b[\s\S]*?<\/article>|<figure class="hero-image"[\s\S]*?<\/figure>/g
 const noteImages = new Map()
 
@@ -143,12 +151,14 @@ async function makeNoteImage(file) {
   const copies = []
   // A small image needs one copy; a second would be the same size.
   for (const max of width <= COLUMN ? [COLUMN] : NOTE_WIDTHS) {
-    const webp = await toWebp(source, max)
+    const dense = max > COLUMN && /\.jpe?g$/i.test(file)
+    const webp = await toWebp(source, max, dense ? DENSE_PHOTO_QUALITY : undefined)
     if (webp.length >= source.length) continue
     // From the site root: search previews and popovers show notes inside other
     // pages, and only correct relative `src`, not `srcset`.
     const url = `/${publishImage("images", file, webp).split("/").map(encodeURIComponent).join("/")}`
     copies.push([url, Math.min(width, max)])
+    if (width <= max) break // the next would be the same size
   }
   return { width, height, copies }
 }
@@ -160,6 +170,7 @@ async function shrinkNoteImages(page) {
   let out = ""
   let last = 0
   for (const block of html.matchAll(ARTICLE)) {
+    const photoLed = PHOTO_LED.test(block[0])
     for (const tag of block[0].matchAll(/<img\b[^>]*>/g)) {
       const first = seen++ === 0
       const src = tag[0].match(/\bsrc="([^"]+)"/)?.[1]
@@ -172,7 +183,9 @@ async function shrinkNoteImages(page) {
       if (copies.length > 0) img = img.replace(`src="${src}"`, () => `src="${copies.at(-1)[0]}"`)
       if (copies.length > 1) {
         add(`srcset="${copies.map(([url, w]) => `${url} ${w}w`).join(", ")}"`)
-        add(`sizes="(max-width: ${COLUMN}px) 100vw, ${COLUMN}px"`)
+        const limits = ["100vw", `${COLUMN}px`]
+        if (photoLed) limits.push(`${((PHOTO_LED_HEIGHT * width) / height).toFixed(1)}vh`)
+        add(`sizes="min(${limits.join(", ")})"`)
       }
       // A size set in the note (`![[photo.jpg|320]]`) stays as it is.
       if (!/\swidth=/.test(img)) add(`width="${width}" height="${height}" data-sized`)
