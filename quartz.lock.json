@@ -88,7 +88,7 @@
     "encrypted-pages": {
       "source": "github:quartz-community/encrypted-pages",
       "resolved": "https://github.com/quartz-community/encrypted-pages.git",
-      "commit": "89e88af565dfaa9ab2d9c99677b82394ea7be356",
+      "commit": "4580af90e6d4eb3e6dc3f8d1be83188f68a8f19b",
       "installedAt": "2026-07-08T19:10:22.478Z"
     },
     "explicit-publish": {

@@ -9,7 +9,8 @@
 //   - titles and tags, which the page already has, can be searched at once
 //   - the note text (static/searchIndex.json, from scripts/optimize-build.mjs)
 //     joins in when it arrives, without building an index: FlexSearch is
-//     replaced by scripts/search-engine.mjs
+//     replaced by scripts/search-engine.mjs and its code, two thirds of the
+//     script, is left out
 //
 // The edits match code shapes, not minified names. If one no longer matches
 // exactly once (a new plugin version), the build fails: update the patterns,
@@ -42,6 +43,21 @@ export function patchSearch(source) {
       return `${name}=(${escape(createSearchEngine.toString())})()`
     },
   )
+
+  // FlexSearch comes first in the browser script, up to the object holding its
+  // exports. Nothing uses that any more, unless the plugin starts using more of
+  // it than the index.
+  let library
+  replaceOnce(
+    "FlexSearch code",
+    /var \w+=Object\.create;(?:\\[\s\S]|[^`\\])*?\bvar (\w+)=\{Index:\w+,Charset:[^{}]*Language:\{\}\};/,
+    (_, name) => {
+      library = name
+      return ""
+    },
+  )
+  if (new RegExp(`(?<![\\w$.])${library.replaceAll("$", "\\$")}\\.(?:Document|Index|Encoder|Charset)\\b`).test(source))
+    throw new Error("patch-search: FlexSearch is still used")
 
   // Set up titles and tags once, however many callers are waiting, then fetch
   // the note text and repeat the current search with it. Without the file
